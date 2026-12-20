@@ -1,0 +1,51 @@
+{
+ "v36": {
+  "addr": "0xBDF7d8888990DDfA0e23fb9448920c40a4C93341",
+  "page": "0x68f5F110170AB45F78dBbcE215beEb36a9eEc016",
+  "hash": "0xfe811c3b55c1aa4907a4ebda3da0e6190b702a83f5b170b13b5cfe80bfab7a4c",
+  "pageHash": "0x2c08f5fef6997bf46458ea1c4757b6bacc829db417d93feccddbe47d7a3d0a03"
+ },
+ "v39": {
+  "transaction": "0xfbe7f94f5bb98495ea89cc63f89854df5be804c0d0027eb6f0f9e93fd4e1246b",
+  "block": 26670085,
+  "components": {
+   "Router": {
+    "address": "0x7A4DCD9FFF3e8F5672f66E0a7310A574677F536B",
+    "runtimeHash": "0x024985864fe4e9042b7386ba2753ec50fab75706ac00eba224045bc4690d9975"
+   },
+   "DraftCompiler": {
+    "address": "0x47dd84eF54CbCE2a9509a1BBB9a6eEC5D823F09A",
+    "runtimeHash": "0x5679b80ee9580ea14be58f9ed364d5f33415807d03d955e3601151a611e44590"
+   },
+   "ComposerPart1": {
+    "address": "0x337359Fe63011c94Fc3D7F1BADc2b9fE68e0b0FC",
+    "runtimeHash": "0x81953fe72149517d2c51fd1e628c21aa643cc14e4d9904206b156d601fbb0f64"
+   },
+   "ComposerPart2": {
+    "address": "0x46F258878bab6130DF3c10029349Be8eA7eDBe69",
+    "runtimeHash": "0xa13e546c3f51858f4909f3236af2880902ffd32dc070b3b2022897599a3a5f6c"
+   },
+   "Pipeline": {
+    "address": "0xbF7c1e48a0fC1a3B35d6381D513713Cec29aB98F",
+    "runtimeHash": "0x92932ddcafda59061434edf892eb3fca275149254def02f92ec25009b35dec7a"
+   }
+  }
+ },
+ "initHashes": {
+  "Bitcoin": "0x208c649d1f001d773a4015cea9368a329c833df78e2358619c2c110f5be1fab4",
+  "Knowledge": "0x2c058446b486b49870ee3633544b82677e8b1f90eebfbaba94bea037d4240ea4",
+  "World": "0x4a02c37eb6f0b2b394ad3725b9e327423d943b93e9e80936d091d09ba6ab4f22",
+  "Science": "0x4df32fd342998fc784d642a7b6b02e4faf52649c158b715190484e2b3daf2502",
+  "Verse": "0xbaa431a3989940f1623bc9525605aac8921e7dadb5d3457b3b0cfd200b240e81",
+  "Nature": "0x3e0b8dbd7c28858dcb8247094f032c4fd37f078a13f73c985d348f65f9be7e57",
+  "Ethereum": "0x11ac3373cedf620b83e0f564da18b39fe1b926e1b962fee4f3a64a21e42b49d7",
+  "Compute": "0x0e865b3f1ff21827f1e90426b256fa2e760e5f8c7e46134389f23e1e426b5a61",
+  "Probe": "0x0260bc1e7e303a2e7b0af708fe719d1e301d2a637a2fe664779156e001c0418e",
+  "Reason41": "0x2c2c52e2dde39f301721a8350f268d0e4281ac91c4faef9286d09a640108d03b",
+  "Guide39": "0x0ee561ff0c2f891659c86045672a6a87305a719a606d8fcd05a4cbf2f5d19db3",
+  "Composer38": "0xad7dcc29848cf46129eecf4550a07ff55b9fe9143cf8dcc7ada6f3ddb87d288a",
+  "Planner": "0xee8154f84ef3f83f72832641955a15f1e1eb328627f12ec8f9a18920bbbde8db",
+  "CodeExpert37": "0x6404fead61e064d5935b13fc402ab63d2f72faeb5a08f0e684ef152755c1ed02"
+ },
+ "ethereumTableHash": "0x291885cc1087cf66355728548e83bb8fcec3b45cf75250ad178023cda3240eb1"
+}

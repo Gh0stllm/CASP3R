@@ -1,0 +1,1703 @@
+[
+ {
+  "name": "Ethereum",
+  "aliases": [
+   "ethereum network",
+   "ethereum blockchain",
+   "etherium",
+   "etherum"
+  ],
+  "fact": "Ethereum is a public blockchain that lets people run programs under shared rules. Vitalik Buterin proposed it in 2013, and the network launched in 2015.",
+  "example": "Independent computers check each block so everyone can agree on the same record.",
+  "source": "https://ethereum.org/what-is-ethereum/"
+ },
+ {
+  "name": "ether",
+  "aliases": [
+   "eth",
+   "native currency of ethereum",
+   "ethereum currency"
+  ],
+  "fact": "Ether, abbreviated ETH, is the native currency of Ethereum. The protocol keeps track of ETH balances and uses the currency to reward validators.",
+  "example": "A validator puts ETH at stake when it takes on the job of checking blocks.",
+  "source": "https://ethereum.org/eth/"
+ },
+ {
+  "name": "Vitalik Buterin",
+  "aliases": [
+   "vitalik",
+   "buterin",
+   "ethereum founder",
+   "founder of ethereum"
+  ],
+  "fact": "Vitalik Buterin proposed Ethereum in 2013 and co-founded it with a team that included Gavin Wood and Joseph Lubin.",
+  "example": "Buterin wrote the original whitepaper. Changing the network today takes agreement among many independent participants.",
+  "source": "https://ethereum.org/what-is-ethereum/"
+ },
+ {
+  "name": "the Ethereum whitepaper",
+  "aliases": [
+   "ethereum whitepaper",
+   "ethereum vision",
+   "eth whitepaper"
+  ],
+  "fact": "Vitalik Buterin's Ethereum whitepaper proposed a general way to write rules for a blockchain. It describes the original vision, which predates the 2015 launch.",
+  "example": "One example is a registry that lets a person claim an unused name.",
+  "source": "https://ethereum.org/whitepaper/"
+ },
+ {
+  "name": "the Ethereum Yellow Paper",
+  "aliases": [
+   "ethereum yellow paper",
+   "gavin wood",
+   "eth yellow paper"
+  ],
+  "fact": "Gavin Wood wrote the Yellow Paper, a mathematical specification of Ethereum's original rules. It explains how the network moves from one state to the next.",
+  "example": "An implementer could use its formulas to check the result of processing a block.",
+  "source": "https://ethereum.github.io/yellowpaper/paper.pdf"
+ },
+ {
+  "name": "Frontier",
+  "aliases": [
+   "ethereum launch",
+   "ethereum genesis",
+   "ethereum release date",
+   "frontier launch"
+  ],
+  "fact": "Frontier was the first live release of Ethereum. The network launched on July 30, 2015, after a public testing phase called Olympic.",
+  "example": "Nodes started from the same initial record, called the genesis block, and built a shared history from there.",
+  "source": "https://ethereum.org/ethereum-forks/"
+ },
+ {
+  "name": "Homestead",
+  "aliases": [
+   "homestead upgrade",
+   "homestead fork"
+  ],
+  "fact": "Homestead was an early Ethereum upgrade that activated on March 14, 2016, at block 1,150,000. It changed some of the rules for creating contracts.",
+  "example": "It also introduced DELEGATECALL, a way for one contract to use another's code in its own context.",
+  "source": "https://ethereum.org/ethereum-forks/"
+ },
+ {
+  "name": "the DAO fork",
+  "aliases": [
+   "dao fork",
+   "ethereum classic",
+   "dao hard fork",
+   "2016 ethereum fork"
+  ],
+  "fact": "In July 2016, Ethereum changed its state after an exploit of The DAO. The change moved affected funds to a recovery contract.",
+  "example": "Some participants continued under the previous rules. That chain became Ethereum Classic, with its own subsequent history.",
+  "source": "https://ethereum.org/ethereum-forks/"
+ },
+ {
+  "name": "the Beacon Chain",
+  "aliases": [
+   "beacon chain",
+   "ethereum beacon chain",
+   "beacon chain genesis"
+  ],
+  "fact": "The Beacon Chain started on December 1, 2020, as Ethereum's proof-of-stake network. It ran alongside the original chain until the Merge.",
+  "example": "In that parallel phase, it tracked validators and their votes while miners still produced mainnet blocks.",
+  "source": "https://ethereum.org/roadmap/beacon-chain/"
+ },
+ {
+  "name": "the Merge",
+  "aliases": [
+   "merge",
+   "ethereum merge",
+   "paris upgrade",
+   "ethereum transition to proof of stake"
+  ],
+  "fact": "On September 15, 2022, the Merge joined Ethereum's existing execution layer to the Beacon Chain. Proof of stake replaced mining on mainnet.",
+  "example": "Balances, contracts and earlier blocks carried over. Holders did not need to exchange their ETH.",
+  "source": "https://ethereum.org/roadmap/merge/"
+ },
+ {
+  "name": "Shapella",
+  "aliases": [
+   "shanghai upgrade",
+   "capella upgrade",
+   "shapella upgrade",
+   "shanghai capella"
+  ],
+  "fact": "Shapella enabled Ethereum staking withdrawals on April 12, 2023. It paired Shanghai on the execution layer with Capella on the consensus layer.",
+  "example": "Once a withdrawal becomes eligible, a block can credit the ETH to an execution address.",
+  "source": "https://ethereum.org/ethereum-forks/"
+ },
+ {
+  "name": "Pectra",
+  "aliases": [
+   "pectra upgrade",
+   "prague electra",
+   "prague upgrade",
+   "electra upgrade"
+  ],
+  "fact": "Pectra combined Prague and Electra on May 7, 2025. These Ethereum upgrades changed how accounts can use code and how validators manage stake.",
+  "example": "For example, several validators can consolidate their stake into one compounding validator.",
+  "source": "https://ethereum.org/roadmap/pectra/"
+ },
+ {
+  "name": "ETH issuance",
+  "aliases": [
+   "ether issuance",
+   "ethereum issuance",
+   "issuance of eth",
+   "new ether"
+  ],
+  "fact": "Issuance creates new ETH as a reward for work that helps Ethereum reach consensus. Since the Merge, miners no longer receive newly issued ETH on mainnet.",
+  "example": "A validator can earn new ETH by voting correctly and on time, even without proposing a block.",
+  "source": "https://ethereum.org/roadmap/merge/issuance/"
+ },
+ {
+  "name": "ETH supply",
+  "aliases": [
+   "ether supply",
+   "ethereum supply",
+   "supply of eth",
+   "eth supply cap"
+  ],
+  "fact": "Ethereum has no fixed maximum number of ETH. Issuance adds ether to the supply and burning removes it permanently.",
+  "example": "If the network creates 100 ETH and burns 120 ETH over a period, those two changes together reduce supply by 20 ETH.",
+  "source": "https://ethereum.org/eth/"
+ },
+ {
+  "name": "Ethereum governance",
+  "aliases": [
+   "ethereum leadership",
+   "ethereum decision making",
+   "ethereum control",
+   "governance of ethereum"
+  ],
+  "fact": "Ethereum's protocol changes through public discussion, testing and adoption by the people who run the network. No individual can unilaterally change its rules.",
+  "example": "Developers can publish an upgrade, but node operators decide which software to run.",
+  "source": "https://ethereum.org/governance/"
+ },
+ {
+  "name": "Ethereum Improvement Proposals",
+  "aliases": [
+   "eip",
+   "eips",
+   "ethereum improvement proposal",
+   "eip process"
+  ],
+  "fact": "An Ethereum Improvement Proposal, or EIP, describes a proposed change or standard so others can evaluate it. Publication alone does not activate a rule.",
+  "example": "A core proposal can go through public review and testing before developers include it in an upgrade.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1"
+ },
+ {
+  "name": "Ethereum Mainnet",
+  "aliases": [
+   "mainnet",
+   "ethereum main network",
+   "eth mainnet"
+  ],
+  "fact": "Mainnet is Ethereum's primary public network. It has its own history and records the balances of real ETH.",
+  "example": "A developer can use the same address on mainnet and a test network, but funds on one network do not appear on the other.",
+  "source": "https://ethereum.org/developers/docs/networks/"
+ },
+ {
+  "name": "Ethereum testnets",
+  "aliases": [
+   "ethereum testnet",
+   "testnet",
+   "testnets",
+   "test networks"
+  ],
+  "fact": "Testnets are separate Ethereum networks where teams can rehearse changes before using them on mainnet. Each network keeps its own records.",
+  "example": "A team can test a new release using test ETH without changing any mainnet balances.",
+  "source": "https://ethereum.org/developers/docs/networks/"
+ },
+ {
+  "name": "consensus",
+  "aliases": [
+   "ethereum consensus",
+   "blockchain consensus",
+   "consensus mechanism"
+  ],
+  "fact": "Consensus lets independent Ethereum nodes agree on which valid blocks form their shared history, even when messages arrive in different orders.",
+  "example": "Validators vote on blocks, and nodes apply the same rules to decide which branch to follow.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/"
+ },
+ {
+  "name": "proof of work",
+  "aliases": [
+   "pow",
+   "ethereum mining",
+   "eth mining"
+  ],
+  "fact": "Proof of work was Ethereum's original system for producing blocks. Miners competed by spending computing power, and nodes checked the winning blocks.",
+  "example": "The Merge ended proof-of-work mining on Ethereum mainnet in September 2022.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pow/"
+ },
+ {
+  "name": "proof of stake",
+  "aliases": [
+   "pos",
+   "ethereum pos",
+   "ethereum proof of stake"
+  ],
+  "fact": "Ethereum's proof of stake uses validators who put ETH at risk. Their votes carry weight according to their effective stake.",
+  "example": "A validator that signs two conflicting blocks for one slot can lose ETH and be forced to leave the active set.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/"
+ },
+ {
+  "name": "staking",
+  "aliases": [
+   "eth staking",
+   "staking eth",
+   "ethereum staking",
+   "staking ether"
+  ],
+  "fact": "Staking commits ETH to Ethereum's consensus process. An individual validator needs at least 32 ETH to activate and has regular duties once active.",
+  "example": "The protocol rewards timely participation and can deduct ETH for missed duties or conflicting votes.",
+  "source": "https://ethereum.org/staking/"
+ },
+ {
+  "name": "validators",
+  "aliases": [
+   "validator",
+   "ethereum validator",
+   "ethereum validators"
+  ],
+  "fact": "Validators are participants that use staked ETH to help Ethereum agree on its history. They check proposed blocks, vote and sometimes propose blocks themselves.",
+  "example": "An active validator usually votes once per epoch, even if it has no block to propose.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/"
+ },
+ {
+  "name": "the activation queue",
+  "aliases": [
+   "activation queue",
+   "entry queue",
+   "validator activation",
+   "validator queue"
+  ],
+  "fact": "The activation queue limits how quickly new stake can join Ethereum's active validator set. Depositing enough ETH starts a process that takes time.",
+  "example": "If many deposits arrive together, new validators may wait several epochs for their first assigned duties.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/"
+ },
+ {
+  "name": "validator exits",
+  "aliases": [
+   "validator exit",
+   "voluntary exit",
+   "exit queue",
+   "validator withdrawal"
+  ],
+  "fact": "A voluntary exit takes a validator out of active service. Ethereum limits how quickly stake can leave, and withdrawal eligibility comes later.",
+  "example": "After an exit, the balance can still be waiting for the protocol to deliver it to the withdrawal address.",
+  "source": "https://ethereum.org/staking/withdrawals/"
+ },
+ {
+  "name": "withdrawal credentials",
+  "aliases": [
+   "withdrawal credential",
+   "validator withdrawal credentials",
+   "withdrawal address"
+  ],
+  "fact": "Withdrawal credentials are part of a validator's record. They specify the rules for withdrawing ETH and can identify the address that receives it.",
+  "example": "A validator uses its signing key to vote, while its withdrawal credentials govern payouts.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/keys/"
+ },
+ {
+  "name": "compounding validators",
+  "aliases": [
+   "compounding validator",
+   "type 2 validator",
+   "eip 7251"
+  ],
+  "fact": "A compounding validator can add earned ETH to its effective stake, up to 2,048 ETH. Pectra introduced this option while keeping the 32 ETH activation minimum.",
+  "example": "An eligible validator with 64 ETH can have the same voting weight as two with 32 ETH each.",
+  "source": "https://eips.ethereum.org/EIPS/eip-7251"
+ },
+ {
+  "name": "validator rewards",
+  "aliases": [
+   "staking rewards",
+   "validator reward",
+   "consensus rewards",
+   "attestation rewards"
+  ],
+  "fact": "Ethereum credits validators for timely, accurate votes, proposing blocks and serving on sync committees. Rewards depend in part on effective stake.",
+  "example": "A correct vote that arrives late can earn less than one that reaches the network promptly.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/"
+ },
+ {
+  "name": "slashing",
+  "aliases": [
+   "validator slashing",
+   "slashed validators",
+   "staking slashing"
+  ],
+  "fact": "Slashing forces a validator to exit and destroys part of its stake for breaking specific consensus rules. Ordinary downtime carries separate penalties.",
+  "example": "Signing two different block proposals for the same slot is an example of a slashable offense.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/"
+ },
+ {
+  "name": "the inactivity leak",
+  "aliases": [
+   "inactivity leak",
+   "inactivity penalties",
+   "inactivity penalty"
+  ],
+  "fact": "The inactivity leak increases penalties for inactive validators when Ethereum goes more than four epochs without finalizing a checkpoint.",
+  "example": "As inactive stake shrinks, active validators can regain the two-thirds voting weight needed to resume finality.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/"
+ },
+ {
+  "name": "blocks",
+  "aliases": [
+   "block",
+   "ethereum blocks",
+   "ethereum block"
+  ],
+  "fact": "A block groups an ordered set of updates to Ethereum's shared record. It points to its parent and commits to the state after the updates.",
+  "example": "Following the parent links from a recent block takes you back through the chain's history.",
+  "source": "https://ethereum.org/developers/docs/blocks/"
+ },
+ {
+  "name": "slots",
+  "aliases": [
+   "slot",
+   "ethereum slot",
+   "slot time",
+   "ethereum block time"
+  ],
+  "fact": "A slot is a 12-second opportunity for a validator to propose an Ethereum block. The network's clock keeps running even if a slot goes by empty.",
+  "example": "If a proposer misses a slot, two consecutive blocks can have timestamps 24 seconds apart.",
+  "source": "https://ethereum.org/developers/docs/blocks/"
+ },
+ {
+  "name": "epochs",
+  "aliases": [
+   "epoch",
+   "epoch length",
+   "ethereum epoch"
+  ],
+  "fact": "An Ethereum epoch groups 32 slots. At 12 seconds per slot, that is 6 minutes and 24 seconds, including any slots without a block.",
+  "example": "The protocol assigns each active validator a slot in the epoch for its regular vote.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/"
+ },
+ {
+  "name": "block proposers",
+  "aliases": [
+   "block proposer",
+   "proposer",
+   "ethereum proposer",
+   "block proposal"
+  ],
+  "fact": "Ethereum selects one validator per slot to propose a block. The validator signs the proposed block and shares it with peers for independent checks.",
+  "example": "Other nodes can reject an invalid proposal even if the selected validator signed it.",
+  "source": "https://ethereum.org/developers/docs/blocks/"
+ },
+ {
+  "name": "attestations",
+  "aliases": [
+   "attestation",
+   "validator vote",
+   "validator votes",
+   "attesting"
+  ],
+  "fact": "An attestation is a validator's signed vote. It names the block the validator sees at the head of the chain and two checkpoints used for finality.",
+  "example": "Validators can agree on the last checkpoint even while they see different recent blocks.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/attestations/"
+ },
+ {
+  "name": "validator committees",
+  "aliases": [
+   "validator committee",
+   "attestation committee",
+   "attestation committees",
+   "beacon committee"
+  ],
+  "fact": "Ethereum groups validators into committees to handle voting without broadcasting every individual vote to every node.",
+  "example": "Selected members combine matching votes into a compact aggregate that a proposer can include in a block.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/attestations/"
+ },
+ {
+  "name": "finality",
+  "aliases": [
+   "block finality",
+   "ethereum finality",
+   "finalized block",
+   "finalisation"
+  ],
+  "fact": "Finality means Ethereum has committed to a checkpoint and its history. Reversing it would require a major consensus failure with at least a third of stake subject to slashing.",
+  "example": "A new block may be visible for several minutes before it becomes final.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/"
+ },
+ {
+  "name": "checkpoints",
+  "aliases": [
+   "checkpoint",
+   "epoch checkpoint",
+   "justification",
+   "justified checkpoint"
+  ],
+  "fact": "A checkpoint marks an epoch boundary for Ethereum's finality votes. It refers to the block at the boundary or the latest earlier block if that slot was empty.",
+  "example": "Votes from at least two-thirds of active stake can justify a new checkpoint.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/attestations/"
+ },
+ {
+  "name": "fork choice",
+  "aliases": [
+   "fork choice rule",
+   "lmd ghost",
+   "chain head"
+  ],
+  "fact": "Fork choice is how Ethereum nodes pick a head when several valid branches exist. The LMD-GHOST rule uses validators' latest votes weighted by effective stake.",
+  "example": "A node can switch to another branch when it learns of votes supporting that branch.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/"
+ },
+ {
+  "name": "weak subjectivity",
+  "aliases": [
+   "weak subjectivity checkpoint",
+   "weak subjectivity period",
+   "checkpoint sync"
+  ],
+  "fact": "Weak subjectivity means a new Ethereum node or one offline for a long time needs a recent trusted checkpoint to identify the right history.",
+  "example": "A syncing node can start from that checkpoint and independently check the blocks that follow it.",
+  "source": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/weak-subjectivity/"
+ },
+ {
+  "name": "Ethereum clients",
+  "aliases": [
+   "ethereum client",
+   "client software",
+   "node software"
+  ],
+  "fact": "An Ethereum client is software that implements part of the protocol. Different teams write clients that follow the same rules and can work together.",
+  "example": "One node might pair Geth for execution with Lighthouse for consensus.",
+  "source": "https://ethereum.org/developers/docs/nodes-and-clients/"
+ },
+ {
+  "name": "nodes",
+  "aliases": [
+   "node",
+   "ethereum nodes",
+   "ethereum node",
+   "full node"
+  ],
+  "fact": "A node is a computer running Ethereum software and communicating with peers. A full node checks blocks for itself and can do that without staking ETH.",
+  "example": "A node can reject a block with an incorrect balance update even when its peers forward it.",
+  "source": "https://ethereum.org/developers/docs/nodes-and-clients/run-a-node/"
+ },
+ {
+  "name": "execution clients",
+  "aliases": [
+   "execution client",
+   "execution layer",
+   "execution engine",
+   "geth"
+  ],
+  "fact": "An execution client applies a block's operations to Ethereum's state and checks the outcome. It tracks information such as balances and contract data.",
+  "example": "Geth is one implementation. It can report an invalid block payload to its paired consensus client.",
+  "source": "https://ethereum.org/developers/docs/nodes-and-clients/"
+ },
+ {
+  "name": "consensus clients",
+  "aliases": [
+   "consensus client",
+   "consensus layer",
+   "beacon node",
+   "beacon client"
+  ],
+  "fact": "A consensus client follows Ethereum's proof-of-stake rules, processes validator votes and tracks the head of the chain.",
+  "example": "It can ask the execution client to check a proposed block's contents before accepting that block as the new head.",
+  "source": "https://geth.ethereum.org/docs/getting-started/consensus-clients"
+ },
+ {
+  "name": "the Engine API",
+  "aliases": [
+   "engine api",
+   "ethereum engine api"
+  ],
+  "fact": "The Engine API is the local interface between an Ethereum node's consensus and execution clients. They use it to coordinate block processing.",
+  "example": "The consensus client sends a proposed execution payload for validation and receives a status in return.",
+  "source": "https://ethereum.org/developers/docs/networking-layer/"
+ },
+ {
+  "name": "archive nodes",
+  "aliases": [
+   "archive node",
+   "archival node",
+   "archival nodes"
+  ],
+  "fact": "An archive node retains historical Ethereum state so it can answer questions about the past without replaying long stretches of the chain.",
+  "example": "A block explorer might use one to look up an address's ETH balance at block 4,000,000.",
+  "source": "https://ethereum.org/developers/docs/nodes-and-clients/"
+ },
+ {
+  "name": "light clients",
+  "aliases": [
+   "light client",
+   "light node",
+   "light nodes",
+   "ethereum light client"
+  ],
+  "fact": "An Ethereum light client follows the chain using compact summaries and proofs. This reduces how much information it needs to store and process.",
+  "example": "A phone can check a proof of an account balance against a state root in a verified header.",
+  "source": "https://ethereum.org/developers/docs/nodes-and-clients/light-clients/"
+ },
+ {
+  "name": "client diversity",
+  "aliases": [
+   "ethereum client diversity",
+   "client diversity in ethereum",
+   "minority clients"
+  ],
+  "fact": "Client diversity means the network uses several independent implementations of the same protocol. It reduces the impact of a bug in any single program.",
+  "example": "If one client stops processing blocks, nodes running other clients may still operate normally.",
+  "source": "https://ethereum.org/developers/docs/nodes-and-clients/client-diversity/"
+ },
+ {
+  "name": "peer discovery",
+  "aliases": [
+   "node discovery",
+   "bootnode",
+   "bootnodes",
+   "network discovery"
+  ],
+  "fact": "Peer discovery helps an Ethereum node find other computers running compatible software. A new node often starts with a few known addresses called bootnodes.",
+  "example": "The node can ask those peers for more addresses and gradually build its own list.",
+  "source": "https://ethereum.org/developers/docs/networking-layer/"
+ },
+ {
+  "name": "gossip",
+  "aliases": [
+   "gossip protocol",
+   "gossipsub",
+   "gossip network",
+   "block propagation"
+  ],
+  "fact": "Gossip is a way to spread information among Ethereum peers without a central broadcaster. A node relays new messages to a subset of its neighbors.",
+  "example": "A proposed block can reach distant nodes through several hops, even if they never connect to the proposer.",
+  "source": "https://ethereum.org/developers/docs/networking-layer/"
+ },
+ {
+  "name": "Ethereum gas",
+  "aliases": [
+   "gas",
+   "gas fees",
+   "ethereum gas fees",
+   "gas fee"
+  ],
+  "fact": "Gas measures the work an Ethereum transaction requires. Each operation has a gas cost, while the price of each unit can change.",
+  "example": "A plain ETH transfer with no data to an ordinary account without code uses 21,000 gas.",
+  "source": "https://ethereum.org/developers/docs/gas/"
+ },
+ {
+  "name": "Wei",
+  "aliases": [
+   "wei units",
+   "ethereum wei",
+   "wei in an eth"
+  ],
+  "fact": "Wei is the smallest unit of ether. Ethereum records balances as whole numbers of wei, with 1 ETH equal to 1,000,000,000,000,000,000 wei.",
+  "example": "A payment of 0.01 ETH moves 10,000,000,000,000,000 wei before fees.",
+  "source": "https://ethereum.org/developers/docs/gas/"
+ },
+ {
+  "name": "Gwei",
+  "aliases": [
+   "gigawei",
+   "gwei units"
+  ],
+  "fact": "One gwei is a billion wei, or one billionth of an ETH. Wallets often use gwei to display a price per unit of gas.",
+  "example": "At 2 gwei per gas, a 21,000-gas transfer costs 42,000 gwei in fees. That is 0.000042 ETH.",
+  "source": "https://ethereum.org/developers/docs/gas/"
+ },
+ {
+  "name": "Gas price",
+  "aliases": [
+   "gas prices",
+   "effective gas price",
+   "gasprice"
+  ],
+  "fact": "The effective gas price is what a transaction actually pays per unit of execution gas. It includes the base fee and the actual tip.",
+  "example": "If the base fee is 8 gwei and the tip is 1 gwei, the effective price is 9 gwei per gas.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1559"
+ },
+ {
+  "name": "Transaction gas limit",
+  "aliases": [
+   "gas limit",
+   "gas limits",
+   "transaction gas limits"
+  ],
+  "fact": "The gas limit sets the most execution gas a transaction may consume. If the top-level call runs out, it fails and uses that allowance.",
+  "example": "A limit of 80,000 leaves room for a 55,000-gas call. The unused 25,000 units cost nothing.",
+  "source": "https://ethereum.org/developers/docs/gas/"
+ },
+ {
+  "name": "Gas used",
+  "aliases": [
+   "gas consumption",
+   "gasused",
+   "transaction gas used"
+  ],
+  "fact": "Gas used is the number of units charged for a transaction after applicable refunds. The transaction receipt reports this value.",
+  "example": "If two calls reach different branches of the same contract, their gas bills can differ even at the same gas price.",
+  "source": "https://ethereum.org/developers/docs/apis/json-rpc/"
+ },
+ {
+  "name": "Base fee",
+  "aliases": [
+   "base fees",
+   "base fee per gas",
+   "basefee"
+  ],
+  "fact": "The base fee is the minimum execution gas price a transaction must cover in a block. Ethereum burns this part of the fee.",
+  "example": "A block that uses more gas than its target pushes the next base fee up. Below-target use puts downward pressure on it.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1559"
+ },
+ {
+  "name": "Priority fee",
+  "aliases": [
+   "priority fees",
+   "gas tip",
+   "priority fee per gas",
+   "priority tip"
+  ],
+  "fact": "The priority fee is the tip paid per unit of gas to the block fee recipient. A transaction can cap both the tip and its total price per gas.",
+  "example": "With a 10 gwei fee cap and a 9 gwei base fee, a requested 2 gwei tip falls to 1 gwei.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1559"
+ },
+ {
+  "name": "Maximum fee per gas",
+  "aliases": [
+   "max fee per gas",
+   "maxfeepergas",
+   "fee cap",
+   "gas fee cap"
+  ],
+  "fact": "The maximum fee per gas caps the combined base fee and tip a sender will pay per unit of execution gas.",
+  "example": "With a cap of 15 gwei, a base fee of 8 and a tip of 1, the actual price is 9 gwei. The remaining 6 gwei per unit stays with the sender.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1559"
+ },
+ {
+  "name": "EIP-1559",
+  "aliases": [
+   "eip 1559",
+   "eip1559",
+   "ethereum fee market"
+  ],
+  "fact": "EIP-1559 introduced a network-set base fee and a transaction format with separate limits for the overall gas price and tip.",
+  "example": "A transaction with a 10 gwei cap cannot enter a block with a 12 gwei base fee. It may fit a later block.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1559"
+ },
+ {
+  "name": "Ethereum transactions",
+  "aliases": [
+   "transactions",
+   "transaction",
+   "ethereum transaction",
+   "eth transaction"
+  ],
+  "fact": "A transaction is a signed instruction that asks Ethereum to perform an action. It can transfer ETH, run a contract or create one.",
+  "example": "Submitting a vote can send zero ETH to a contract while still paying gas to record the vote.",
+  "source": "https://ethereum.org/developers/docs/transactions/"
+ },
+ {
+  "name": "Transaction hash",
+  "aliases": [
+   "tx hash",
+   "transaction id",
+   "txid",
+   "transaction hashes"
+  ],
+  "fact": "A transaction hash is a 32-byte identifier computed from a signed transaction. A wallet can display it before the transaction enters a block.",
+  "example": "An explorer can look up the hash to show whether the transaction is still pending or has a receipt.",
+  "source": "https://ethereum.org/developers/docs/transactions/"
+ },
+ {
+  "name": "Transaction receipt",
+  "aliases": [
+   "transaction receipts",
+   "tx receipt",
+   "eth_gettransactionreceipt",
+   "eth gettransactionreceipt"
+  ],
+  "fact": "A transaction receipt records an included transaction's outcome, gas usage and logs. Its status describes the top-level execution.",
+  "example": "A receipt with status 0 means execution failed. The sender still pays for gas consumed.",
+  "source": "https://ethereum.org/developers/docs/apis/json-rpc/#eth_gettransactionreceipt"
+ },
+ {
+  "name": "Transaction nonce",
+  "aliases": [
+   "nonce",
+   "nonces",
+   "account nonce",
+   "transaction nonces"
+  ],
+  "fact": "A transaction nonce is the sequence number an account uses to send transactions. Ethereum checks it against the account's current nonce.",
+  "example": "If the account nonce is 7, an ordinary transaction numbered 8 must wait until that nonce advances.",
+  "source": "https://ethereum.org/developers/docs/accounts/"
+ },
+ {
+  "name": "Chain ID",
+  "aliases": [
+   "chain ids",
+   "chainid",
+   "ethereum chain id",
+   "eth_chainid"
+  ],
+  "fact": "A chain ID identifies the network a transaction is signed for. Including it in the signed data limits reuse of that transaction on other chains.",
+  "example": "Ethereum mainnet uses chain ID 1. A wallet may display the same number in hexadecimal as 0x1.",
+  "source": "https://eips.ethereum.org/EIPS/eip-155"
+ },
+ {
+  "name": "Access lists",
+  "aliases": [
+   "access list",
+   "eip-2930",
+   "eip 2930",
+   "eip2930"
+  ],
+  "fact": "An access list names addresses and storage slots a transaction expects to use. The transaction pays upfront to reduce the cost of first access.",
+  "example": "A contract may still read a slot missing from the list. The usual cold access cost then applies.",
+  "source": "https://eips.ethereum.org/EIPS/eip-2930"
+ },
+ {
+  "name": "Calldata",
+  "aliases": [
+   "call data",
+   "transaction input",
+   "input data",
+   "msg.data"
+  ],
+  "fact": "Calldata is the read-only input a contract receives during a call. Solidity normally encodes a function selector followed by its arguments.",
+  "example": "A call to vote(7) carries bytes identifying the voting function and an encoded proposal number of 7.",
+  "source": "https://docs.soliditylang.org/en/latest/abi-spec.html"
+ },
+ {
+  "name": "Ethereum accounts",
+  "aliases": [
+   "ethereum account",
+   "accounts",
+   "account state"
+  ],
+  "fact": "An Ethereum account is a record indexed by an address. It tracks a balance and nonce, plus information about code and storage.",
+  "example": "The same address can show a different balance at two blocks if a payment occurred between them.",
+  "source": "https://ethereum.org/developers/docs/accounts/"
+ },
+ {
+  "name": "Externally owned accounts",
+  "aliases": [
+   "eoa",
+   "eoas",
+   "externally owned account",
+   "externally-owned account"
+  ],
+  "fact": "An externally owned account, or EOA, can initiate transactions using a private key. It can also delegate execution to code under EIP-7702.",
+  "example": "A wallet can use an EOA to sign a transaction calling a voting contract.",
+  "source": "https://ethereum.org/developers/docs/accounts/"
+ },
+ {
+  "name": "Contract accounts",
+  "aliases": [
+   "contract account",
+   "smart contract account",
+   "smart contract accounts"
+  ],
+  "fact": "A contract account has an address and code that runs when called. Its persistent storage keeps data between transactions.",
+  "example": "A voting contract can receive a call, check a voter's eligibility and update a tally at the same address.",
+  "source": "https://ethereum.org/developers/docs/accounts/"
+ },
+ {
+  "name": "Ethereum addresses",
+  "aliases": [
+   "address",
+   "ethereum address",
+   "eth address",
+   "wallet address"
+  ],
+  "fact": "An Ethereum address is a 20-byte identifier for an account. It is usually written as 0x followed by 40 hexadecimal characters.",
+  "example": "A wallet can show the first and last characters for convenience, but the full address identifies the recipient.",
+  "source": "https://ethereum.org/developers/docs/accounts/"
+ },
+ {
+  "name": "Address checksums",
+  "aliases": [
+   "checksum address",
+   "checksummed addresses",
+   "eip-55",
+   "erc-55"
+  ],
+  "fact": "ERC-55 uses the case of letters in a hexadecimal Ethereum address to encode a checksum. Software can detect many typing errors this way.",
+  "example": "Case changes leave the underlying 20 bytes unchanged, but a wrong capital letter can fail the checksum.",
+  "source": "https://eips.ethereum.org/EIPS/eip-55"
+ },
+ {
+  "name": "Ethereum wallets",
+  "aliases": [
+   "wallet",
+   "wallets",
+   "ethereum wallet",
+   "eth wallet"
+  ],
+  "fact": "A wallet is an interface for managing Ethereum accounts, reviewing requests and authorizing actions. The network keeps the balance.",
+  "example": "One wallet app can show several accounts. Each has its own address and transaction history.",
+  "source": "https://ethereum.org/wallets/"
+ },
+ {
+  "name": "Account abstraction",
+  "aliases": [
+   "ethereum account abstraction",
+   "smart wallets",
+   "smart wallet"
+  ],
+  "fact": "Account abstraction lets wallets use programmable rules to authorize actions. Different accounts can choose different rules.",
+  "example": "A group wallet might require two of its three members to approve a payment before the account executes it.",
+  "source": "https://ethereum.org/roadmap/account-abstraction/"
+ },
+ {
+  "name": "ERC-4337",
+  "aliases": [
+   "erc 4337",
+   "erc4337",
+   "eip-4337",
+   "eip 4337"
+  ],
+  "fact": "ERC-4337 defines a way for smart accounts to send requests called UserOperations. A bundler groups them into an Ethereum transaction.",
+  "example": "The bundler submits the batch to the EntryPoint contract, which coordinates validation and execution.",
+  "source": "https://eips.ethereum.org/EIPS/eip-4337"
+ },
+ {
+  "name": "UserOperations",
+  "aliases": [
+   "useroperation",
+   "user operations",
+   "user operation",
+   "userop"
+  ],
+  "fact": "A UserOperation describes an action an ERC-4337 smart account wants to take. It includes call data, gas limits and information for authorization.",
+  "example": "Two different smart accounts can send separate requests that a bundler includes in one transaction.",
+  "source": "https://eips.ethereum.org/EIPS/eip-4337"
+ },
+ {
+  "name": "Paymasters",
+  "aliases": [
+   "paymaster",
+   "gas sponsorship",
+   "sponsored transactions",
+   "gas sponsor"
+  ],
+  "fact": "A paymaster is an ERC-4337 contract that agrees to cover gas for qualifying operations. Its deposit at the EntryPoint funds the charge.",
+  "example": "An app might cover a new user's first action. The app pays the fee even though the user sees no ETH charge.",
+  "source": "https://eips.ethereum.org/EIPS/eip-4337"
+ },
+ {
+  "name": "EIP-7702",
+  "aliases": [
+   "eip 7702",
+   "eip7702",
+   "eoa delegation",
+   "code delegation"
+  ],
+  "fact": "EIP-7702 lets an externally owned account authorize code from another address to run in its own context. Delegation persists until changed or cleared.",
+  "example": "The delegated code can let the account execute several actions in a batch.",
+  "source": "https://eips.ethereum.org/EIPS/eip-7702"
+ },
+ {
+  "name": "Smart contracts",
+  "aliases": [
+   "smart contract",
+   "smartcontracts",
+   "smartcontract",
+   "ethereum smart contracts"
+  ],
+  "fact": "A smart contract is a program at an Ethereum address. It runs when called and can update its own stored data according to its rules.",
+  "example": "A poll contract can check whether an address already voted and count only its first vote.",
+  "source": "https://ethereum.org/developers/docs/smart-contracts/"
+ },
+ {
+  "name": "Ethereum Virtual Machine",
+  "aliases": [
+   "evm",
+   "ethereum vm",
+   "evm execution"
+  ],
+  "fact": "The Ethereum Virtual Machine, or EVM, runs contract bytecode. Given the same starting state, inputs and block context, nodes compute the same result.",
+  "example": "A counter starting at 4 reaches 5 on every node that executes the same increment call.",
+  "source": "https://ethereum.org/developers/docs/evm/"
+ },
+ {
+  "name": "Contract bytecode",
+  "aliases": [
+   "bytecode",
+   "evm bytecode",
+   "runtime bytecode",
+   "smart contract bytecode"
+  ],
+  "fact": "Bytecode is the sequence of bytes the EVM executes. A compiler translates source code into instructions and data the machine understands.",
+  "example": "When an app calls a deployed contract, the node runs its runtime bytecode directly.",
+  "source": "https://ethereum.org/developers/docs/smart-contracts/compiling/"
+ },
+ {
+  "name": "EVM opcodes",
+  "aliases": [
+   "opcode",
+   "opcodes",
+   "evm opcode",
+   "evm instructions"
+  ],
+  "fact": "An opcode tells the EVM which operation to perform. Different instructions can do arithmetic, load data, write storage or call another contract.",
+  "example": "The ADD opcode takes two numbers from the stack and pushes their sum back onto it.",
+  "source": "https://ethereum.org/developers/docs/evm/opcodes/"
+ },
+ {
+  "name": "Contract storage",
+  "aliases": [
+   "storage",
+   "evm storage",
+   "persistent storage",
+   "storage slots"
+  ],
+  "fact": "Storage holds contract data across transactions. Each slot has a 256-bit key and a 256-bit value, and Solidity can pack several small values into a slot.",
+  "example": "A poll can save its vote count so the next call starts from the updated total.",
+  "source": "https://docs.soliditylang.org/en/latest/internals/layout_in_storage.html"
+ },
+ {
+  "name": "EVM memory",
+  "aliases": [
+   "memory",
+   "contract memory",
+   "solidity memory"
+  ],
+  "fact": "EVM memory is temporary working space for a single call. It starts empty and can grow while the code runs, with expansion costing gas.",
+  "example": "A contract can assemble a reply in memory and return the bytes before that call ends.",
+  "source": "https://ethereum.org/developers/docs/evm/"
+ },
+ {
+  "name": "Transient storage",
+  "aliases": [
+   "tstore",
+   "tload",
+   "eip-1153",
+   "eip 1153"
+  ],
+  "fact": "Transient storage lets a contract share temporary data across calls in one transaction. Ethereum clears it when the transaction ends.",
+  "example": "A contract can set a lock while it processes a request so a nested call can see that it is busy.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1153"
+ },
+ {
+  "name": "Solidity",
+  "aliases": [
+   "solidity language",
+   "solidity programming",
+   "solidity programming language"
+  ],
+  "fact": "Solidity is a statically typed language for writing smart contracts. Its compiler checks types and produces EVM bytecode.",
+  "example": "A Solidity program can declare a whole-number counter and expose one function to read it and another to increment it.",
+  "source": "https://ethereum.org/developers/docs/smart-contracts/languages/"
+ },
+ {
+  "name": "Contract ABI",
+  "aliases": [
+   "abi",
+   "application binary interface",
+   "smart contract abi",
+   "ethereum abi"
+  ],
+  "fact": "The application binary interface, or ABI, defines how software encodes contract calls and decodes their results. It describes function names and input and output types.",
+  "example": "A wallet can use the ABI to display vote(7) instead of a long string of bytes.",
+  "source": "https://docs.soliditylang.org/en/latest/abi-spec.html"
+ },
+ {
+  "name": "Function selectors",
+  "aliases": [
+   "function selector",
+   "method id",
+   "msg.sig",
+   "abi selector"
+  ],
+  "fact": "A function selector is the first four bytes of the Keccak-256 hash of a canonical function signature. Solidity uses it to route external calls.",
+  "example": "For vote(uint256), the number chosen by the voter changes the argument bytes but leaves the selector unchanged.",
+  "source": "https://docs.soliditylang.org/en/latest/abi-spec.html"
+ },
+ {
+  "name": "Contract constructors",
+  "aliases": [
+   "constructor",
+   "constructors",
+   "solidity constructor",
+   "contract constructor"
+  ],
+  "fact": "A Solidity constructor runs once when a contract is created. It can initialize the contract's state using arguments supplied at deployment.",
+  "example": "A poll constructor might record a closing time. Later votes read that value without running the constructor again.",
+  "source": "https://docs.soliditylang.org/en/latest/contracts.html"
+ },
+ {
+  "name": "Payable functions",
+  "aliases": [
+   "payable",
+   "payable function",
+   "solidity payable"
+  ],
+  "fact": "A payable Solidity function can receive ETH with a call. The function can inspect the amount in wei through msg.value and decide whether to accept it.",
+  "example": "A ticket contract can reject a payment if the amount differs from the listed price.",
+  "source": "https://docs.soliditylang.org/en/latest/contracts.html"
+ },
+ {
+  "name": "View functions",
+  "aliases": [
+   "view function",
+   "solidity view",
+   "view modifier"
+  ],
+  "fact": "A Solidity view function can read state but must leave it unchanged. Calling it inside a transaction still consumes gas.",
+  "example": "A results function can return a stored vote count. A web page can query it with eth_call without publishing a transaction.",
+  "source": "https://docs.soliditylang.org/en/latest/contracts.html"
+ },
+ {
+  "name": "Pure functions",
+  "aliases": [
+   "pure function",
+   "solidity pure",
+   "pure modifier"
+  ],
+  "fact": "A Solidity pure function promises to avoid reading or changing blockchain state. It can work with arguments and local variables.",
+  "example": "A function that adds two supplied counts can be pure. Reading the counts from contract storage would require a different declaration.",
+  "source": "https://docs.soliditylang.org/en/latest/contracts.html"
+ },
+ {
+  "name": "Solidity mappings",
+  "aliases": [
+   "mapping",
+   "mappings",
+   "solidity mapping"
+  ],
+  "fact": "A Solidity mapping associates keys with values of a specified type. An unset key returns the default value for its type.",
+  "example": "A poll can map addresses to booleans. An address starts with false and switches to true when it votes.",
+  "source": "https://docs.soliditylang.org/en/latest/types.html"
+ },
+ {
+  "name": "Contract events",
+  "aliases": [
+   "event",
+   "events",
+   "solidity events",
+   "smart contract events"
+  ],
+  "fact": "A Solidity event defines a structured record a contract can emit during execution. Apps can search the resulting logs using indexed fields.",
+  "example": "A poll can emit a VoteCast event with an indexed proposal number so an app can find votes for proposal 7.",
+  "source": "https://docs.soliditylang.org/en/latest/abi-spec.html"
+ },
+ {
+  "name": "Transaction logs",
+  "aliases": [
+   "logs",
+   "event logs",
+   "transaction log",
+   "eth_getlogs"
+  ],
+  "fact": "A log records the emitting contract's address, up to four searchable topics and a data field. Logs from a reverted call are discarded.",
+  "example": "An app can filter logs by contract address and block range to count how many awards a collection issued in one block.",
+  "source": "https://docs.soliditylang.org/en/latest/abi-spec.html"
+ },
+ {
+  "name": "Transaction reverts",
+  "aliases": [
+   "revert",
+   "reverts",
+   "reverted transaction",
+   "transaction revert"
+  ],
+  "fact": "A revert cancels the state changes of the failing call and can return an error. A transaction that reverts still charges for the gas it used.",
+  "example": "If a poll has closed, a vote can revert with an error and leave the final count untouched.",
+  "source": "https://eips.ethereum.org/EIPS/eip-140"
+ },
+ {
+  "name": "msg.sender",
+  "aliases": [
+   "msg sender",
+   "message sender",
+   "solidity caller"
+  ],
+  "fact": "In Solidity, msg.sender identifies the immediate caller in the current call context. It can change as a transaction moves between contracts.",
+  "example": "If Alice calls contract A and A uses a regular external call to B, B sees A as its caller.",
+  "source": "https://docs.soliditylang.org/en/latest/units-and-global-variables.html"
+ },
+ {
+  "name": "JSON-RPC",
+  "aliases": [
+   "json rpc",
+   "rpc",
+   "ethereum rpc",
+   "jsonrpc"
+  ],
+  "fact": "JSON-RPC is a format for sending requests to an Ethereum node and receiving responses. A request names a method and supplies its parameters.",
+  "example": "A block display can ask for eth_blockNumber and convert the hexadecimal answer into a decimal height.",
+  "source": "https://ethereum.org/developers/docs/apis/json-rpc/"
+ },
+ {
+  "name": "eth_call",
+  "aliases": [
+   "eth call",
+   "ethcall",
+   "ethereum call simulation",
+   "eth_call simulation"
+  ],
+  "fact": "The eth_call method asks a node to execute a call against a chosen block's state. It returns the result without publishing a transaction or persisting changes.",
+  "example": "A website can preview a contract response this way. No transaction receipt or event survives the simulation.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1474#eth_call"
+ },
+ {
+  "name": "eth_estimateGas",
+  "aliases": [
+   "eth estimategas",
+   "eth estimate gas",
+   "gas estimation",
+   "gas estimate"
+  ],
+  "fact": "The eth_estimateGas method asks a node to estimate the gas limit a proposed transaction will need. The node simulates execution without broadcasting it.",
+  "example": "A later change to contract state can alter the execution path and the gas required.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1474#eth_estimategas"
+ },
+ {
+  "name": "Layer 2",
+  "aliases": [
+   "l2",
+   "layer two",
+   "layer 2 networks"
+  ],
+  "fact": "An Ethereum layer 2 processes activity outside the base layer and relies on Ethereum to settle the results. Different designs use different checks.",
+  "example": "A rollup can process a game's moves and publish a batch for Ethereum to settle.",
+  "source": "https://ethereum.org/developers/docs/scaling/"
+ },
+ {
+  "name": "Rollups",
+  "aliases": [
+   "rollup",
+   "ethereum rollups"
+  ],
+  "fact": "A rollup bundles many operations and publishes enough data on Ethereum for others to reconstruct its state. Ethereum contracts enforce the rollup's rules.",
+  "example": "A batch may contain hundreds of payments along with the information needed to replay them.",
+  "source": "https://ethereum.org/developers/docs/scaling/"
+ },
+ {
+  "name": "Optimistic rollups",
+  "aliases": [
+   "optimistic rollup",
+   "optimistic l2"
+  ],
+  "fact": "An optimistic rollup proposes a new state and gives others time to dispute incorrect results. An unchallenged proposal can become final under the rollup's rules.",
+  "example": "An observer can replay a batch and challenge an incorrect balance.",
+  "source": "https://ethereum.org/developers/docs/scaling/optimistic-rollups/"
+ },
+ {
+  "name": "Fault proofs",
+  "aliases": [
+   "fraud proofs",
+   "fault proof",
+   "fraud proof"
+  ],
+  "fact": "A fault proof lets a challenger demonstrate that an optimistic rollup proposed an invalid result. Some systems narrow the dispute to a single step.",
+  "example": "Two parties can identify their first disagreement so an Ethereum contract can check that step.",
+  "source": "https://ethereum.org/developers/docs/scaling/optimistic-rollups/"
+ },
+ {
+  "name": "Rollup challenge periods",
+  "aliases": [
+   "challenge period",
+   "challenge window",
+   "withdrawal delay"
+  ],
+  "fact": "A challenge period is the time allowed for disputes over a proposed optimistic rollup result. Its duration depends on the rollup.",
+  "example": "A withdrawal through the rollup's own bridge can stay pending until the dispute window closes.",
+  "source": "https://ethereum.org/developers/docs/scaling/optimistic-rollups/"
+ },
+ {
+  "name": "ZK rollups",
+  "aliases": [
+   "zk rollup",
+   "zkrollup",
+   "zero knowledge rollups",
+   "zero knowledge rollup"
+  ],
+  "fact": "A ZK rollup submits a proof of correct execution and publishes data on Ethereum for reconstructing the rollup state. The activity can still be public.",
+  "example": "One proof can cover a batch of transfers whose updated balances are visible to everyone.",
+  "source": "https://ethereum.org/developers/docs/scaling/zk-rollups/"
+ },
+ {
+  "name": "Validity proofs",
+  "aliases": [
+   "validity proof",
+   "rollup validity proof"
+  ],
+  "fact": "A validity proof attests that a proposed state change follows a specified set of rules. A verifier on Ethereum checks the proof before accepting the update.",
+  "example": "A rollup can prove that every transfer in a batch respected available balances.",
+  "source": "https://ethereum.org/developers/docs/scaling/zk-rollups/"
+ },
+ {
+  "name": "Rollup sequencers",
+  "aliases": [
+   "sequencer",
+   "sequencers",
+   "rollup sequencer"
+  ],
+  "fact": "A sequencer orders operations on a rollup and forms blocks. A fast acknowledgement from the sequencer comes before settlement on Ethereum.",
+  "example": "If two people try to buy the last ticket, their order on the rollup can determine who gets it.",
+  "source": "https://ethereum.org/developers/docs/scaling/optimistic-rollups/"
+ },
+ {
+  "name": "State channels",
+  "aliases": [
+   "state channel",
+   "payment channels",
+   "payment channel"
+  ],
+  "fact": "A state channel lets a group sign updates privately between opening and closing a channel on Ethereum. A contract can settle disputes about the latest valid state.",
+  "example": "Two players can exchange signed chess moves and submit the final result.",
+  "source": "https://ethereum.org/developers/docs/scaling/state-channels/"
+ },
+ {
+  "name": "Sidechains",
+  "aliases": [
+   "sidechain",
+   "ethereum sidechain"
+  ],
+  "fact": "A sidechain is a separate blockchain linked to Ethereum by a bridge. It has its own rules for agreeing on which blocks are valid.",
+  "example": "A game can run on a sidechain and use a bridge to represent items from an Ethereum collection.",
+  "source": "https://ethereum.org/developers/docs/scaling/sidechains/"
+ },
+ {
+  "name": "Blockchain bridges",
+  "aliases": [
+   "bridges",
+   "bridge",
+   "ethereum bridges",
+   "cross chain bridges"
+  ],
+  "fact": "A bridge connects networks by passing messages about assets or events. Each design has its own way to check the messages it receives.",
+  "example": "One design locks a token on Ethereum and issues a corresponding token on another chain.",
+  "source": "https://ethereum.org/developers/docs/bridges/"
+ },
+ {
+  "name": "Validiums",
+  "aliases": [
+   "validium",
+   "validium chains"
+  ],
+  "fact": "A validium proves its state changes to Ethereum while keeping the underlying data elsewhere. Users depend on that separate data source to reconstruct their balances.",
+  "example": "A valid proof alone cannot recover withheld data needed for a withdrawal.",
+  "source": "https://ethereum.org/developers/docs/scaling/validium/"
+ },
+ {
+  "name": "Data availability",
+  "aliases": [
+   "rollup data availability",
+   "ethereum data availability"
+  ],
+  "fact": "Data availability means that participants can obtain the information needed to check a proposed block when it is published. Permanent archival is a separate task.",
+  "example": "A rollup observer downloads batch data to verify a state update independently.",
+  "source": "https://ethereum.org/developers/docs/data-availability/"
+ },
+ {
+  "name": "Ethereum blobs",
+  "aliases": [
+   "blobs",
+   "blob",
+   "blob data",
+   "data blobs"
+  ],
+  "fact": "A blob holds a large chunk of data that Ethereum makes available for a limited time. The chain records a compact reference to its contents.",
+  "example": "A rollup can publish compressed batch data in a blob and keep an archive for later use.",
+  "source": "https://eips.ethereum.org/EIPS/eip-4844"
+ },
+ {
+  "name": "Proto-danksharding",
+  "aliases": [
+   "eip 4844",
+   "eip4844",
+   "protodanksharding"
+  ],
+  "fact": "Proto-danksharding introduced dedicated space for blobs under EIP-4844. Rollups can publish batches there while Ethereum manages blob capacity separately from ordinary execution.",
+  "example": "Several batches can share the available blob space in a block.",
+  "source": "https://ethereum.org/roadmap/danksharding/"
+ },
+ {
+  "name": "PeerDAS",
+  "aliases": [
+   "eip 7594",
+   "eip7594",
+   "peer data availability sampling",
+   "data availability sampling"
+  ],
+  "fact": "PeerDAS lets Ethereum nodes sample portions of blob data to check availability. Nodes exchange data with peers and collectively cover more than each one stores.",
+  "example": "A node can request selected columns while its peers keep other columns.",
+  "source": "https://eips.ethereum.org/EIPS/eip-7594"
+ },
+ {
+  "name": "Danksharding",
+  "aliases": [
+   "full danksharding",
+   "dank sharding"
+  ],
+  "fact": "Danksharding is Ethereum's plan to scale the amount of data available to rollups. It distributes the work of checking large volumes of blob data across the network.",
+  "example": "With more data capacity, rollups can publish larger batches.",
+  "source": "https://ethereum.org/roadmap/danksharding/"
+ },
+ {
+  "name": "Data availability committees",
+  "aliases": [
+   "data availability committee",
+   "validium committee"
+  ],
+  "fact": "A data availability committee is a group that attests to holding data outside Ethereum. Some validiums rely on a threshold of members to confirm each batch.",
+  "example": "A validium may require five of seven signatures before accepting an update.",
+  "source": "https://ethereum.org/developers/docs/scaling/validium/"
+ },
+ {
+  "name": "Decentralized applications",
+  "aliases": [
+   "dapp",
+   "dapps",
+   "decentralized apps",
+   "decentralised applications"
+  ],
+  "fact": "A decentralized application combines a user interface with logic that runs on a network such as Ethereum. Different interfaces can reach the same underlying contracts.",
+  "example": "Two gallery sites can independently show the same NFT collection.",
+  "source": "https://ethereum.org/developers/docs/dapps/"
+ },
+ {
+  "name": "Composability",
+  "aliases": [
+   "smart contract composability",
+   "defi composability"
+  ],
+  "fact": "Composability lets an Ethereum app reuse functions offered by other contracts. Shared interfaces make it easier for independently built components to work together.",
+  "example": "An auction app can reuse an existing exchange to convert a payment token.",
+  "source": "https://ethereum.org/developers/docs/smart-contracts/composability/"
+ },
+ {
+  "name": "Oracles",
+  "aliases": [
+   "oracle",
+   "ethereum oracle",
+   "blockchain oracles"
+  ],
+  "fact": "An oracle makes outside information available to a contract on Ethereum. The application depends on how that information was collected, checked and updated.",
+  "example": "A weather oracle can report measured rainfall to a crop insurance contract.",
+  "source": "https://ethereum.org/developers/docs/oracles/"
+ },
+ {
+  "name": "DAOs",
+  "aliases": [
+   "dao",
+   "decentralized autonomous organization",
+   "decentralised autonomous organisation"
+  ],
+  "fact": "A decentralized autonomous organization coordinates members using shared rules and a treasury. Contracts can enforce decisions that members approve through voting.",
+  "example": "A research DAO might vote on which projects receive grants this year.",
+  "source": "https://ethereum.org/dao/"
+ },
+ {
+  "name": "Governance tokens",
+  "aliases": [
+   "governance token",
+   "dao tokens",
+   "voting tokens"
+  ],
+  "fact": "Governance tokens give holders voting power under a protocol's rules. Some systems let holders delegate their votes to representatives.",
+  "example": "A protocol can count voting power at a chosen snapshot so later transfers cannot create extra votes.",
+  "source": "https://docs.openzeppelin.com/contracts/5.x/governance"
+ },
+ {
+  "name": "DAO quorum",
+  "aliases": [
+   "quorum",
+   "voting quorum",
+   "governance quorum"
+  ],
+  "fact": "Quorum is the minimum participation required for a proposal to count. The DAO decides which kinds of votes contribute to that threshold.",
+  "example": "If quorum is 100 votes and only 80 votes count toward it, a unanimous vote still falls short.",
+  "source": "https://docs.openzeppelin.com/contracts/5.x/api/governance"
+ },
+ {
+  "name": "Governance timelocks",
+  "aliases": [
+   "timelock",
+   "governance timelock",
+   "dao timelock"
+  ],
+  "fact": "A governance timelock enforces a delay between scheduling an approved action and carrying it out. Members can see pending changes during that interval.",
+  "example": "A treasury transfer with a two-day delay stays queued for at least 48 hours.",
+  "source": "https://docs.openzeppelin.com/contracts/5.x/api/governance"
+ },
+ {
+  "name": "Ethereum Name Service",
+  "aliases": [
+   "ens",
+   "ens names",
+   "ethereum domains"
+  ],
+  "fact": "The Ethereum Name Service (ENS) connects readable names to records such as addresses and content identifiers. A name can hold several kinds of records.",
+  "example": "An app can look up alice.eth to find the address its owner has set for Ethereum.",
+  "source": "https://docs.ens.domains/learn/protocol/"
+ },
+ {
+  "name": "ENS primary names",
+  "aliases": [
+   "ens primary name",
+   "ens reverse resolution",
+   "ens reverse lookup"
+  ],
+  "fact": "A primary ENS name lets an app display a chosen name for an address. The app checks that the name also resolves back to that address.",
+  "example": "If a reverse lookup returns alice.eth but its address record points elsewhere, the check fails.",
+  "source": "https://docs.ens.domains/web/reverse/"
+ },
+ {
+  "name": "Token standards",
+  "aliases": [
+   "ethereum token standards",
+   "token standard",
+   "erc standards"
+  ],
+  "fact": "Token standards define shared ways for apps to interact with assets on Ethereum. Each standard covers a specific set of behaviors.",
+  "example": "An exchange can read the balances of many independently issued ERC-20 tokens using the same method.",
+  "source": "https://ethereum.org/developers/docs/standards/tokens/"
+ },
+ {
+  "name": "ERC-20",
+  "aliases": [
+   "erc20",
+   "fungible tokens",
+   "fungible token"
+  ],
+  "fact": "ERC-20 defines a common interface for fungible tokens. Units of the same token are interchangeable, and contracts track balances and permitted spending.",
+  "example": "A rewards app can send five identical points without assigning each point its own serial number.",
+  "source": "https://eips.ethereum.org/EIPS/eip-20"
+ },
+ {
+  "name": "Token allowances",
+  "aliases": [
+   "erc20 allowance",
+   "token allowance",
+   "erc 20 approvals"
+  ],
+  "fact": "An ERC-20 allowance specifies how many tokens a spender may transfer from an owner's balance. Setting the allowance does not move the tokens.",
+  "example": "With an ordinary allowance of 30, spending 8 on the owner's behalf leaves 22 available.",
+  "source": "https://eips.ethereum.org/EIPS/eip-20"
+ },
+ {
+  "name": "NFTs",
+  "aliases": [
+   "nft",
+   "non fungible token",
+   "non fungible tokens",
+   "nonfungible tokens"
+  ],
+  "fact": "An NFT is a non-fungible token with an individual identity. Two tokens in the same collection can have different owners, histories and attributes.",
+  "example": "A concert could issue a distinct NFT for each seat so row A seat 5 can be tracked separately.",
+  "source": "https://ethereum.org/nft/"
+ },
+ {
+  "name": "ERC-721",
+  "aliases": [
+   "erc721",
+   "erc721 tokens"
+  ],
+  "fact": "ERC-721 defines how apps check ownership of individual NFTs, authorize operators and transfer tokens. A token ID is unique within its collection.",
+  "example": "Two Ethereum collections can each issue token 42. Their contract addresses distinguish them.",
+  "source": "https://eips.ethereum.org/EIPS/eip-721"
+ },
+ {
+  "name": "NFT metadata",
+  "aliases": [
+   "tokenuri",
+   "token uri",
+   "nft attributes"
+  ],
+  "fact": "NFT metadata describes an item through fields such as name, image and traits. The optional ERC-721 metadata extension lets apps locate that description using the token ID.",
+  "example": "A gallery can read the image field to render a portrait and its traits to show a filter.",
+  "source": "https://docs.opensea.io/docs/metadata-standards"
+ },
+ {
+  "name": "On-chain art",
+  "aliases": [
+   "onchain art",
+   "fully onchain nfts",
+   "on chain nfts"
+  ],
+  "fact": "Fully on-chain art stores the artwork or the instructions to draw it on the blockchain. A viewer can reconstruct the image from contract data.",
+  "example": "A contract can combine stored colors and shapes into an SVG and embed it in the token's metadata.",
+  "source": "https://docs.opensea.io/docs/metadata-storage"
+ },
+ {
+  "name": "IPFS for NFTs",
+  "aliases": [
+   "ipfs",
+   "nft storage",
+   "interplanetary file system"
+  ],
+  "fact": "IPFS addresses a file by its content. An NFT can reference that identifier while the media lives outside Ethereum. Someone still needs to keep the file available.",
+  "example": "A gallery can fetch a pinned image from different gateways using the same identifier.",
+  "source": "https://docs.ipfs.tech/how-to/best-practices-for-nft-data/"
+ },
+ {
+  "name": "ERC-1155",
+  "aliases": [
+   "erc1155",
+   "multi token standard"
+  ],
+  "fact": "ERC-1155 lets one contract manage multiple token types. Each ID has its own balances, and the contract can move several types in a batch.",
+  "example": "A game could issue a single crown and thousands of identical coins under two IDs in one collection.",
+  "source": "https://eips.ethereum.org/EIPS/eip-1155"
+ },
+ {
+  "name": "NFT royalties",
+  "aliases": [
+   "erc2981",
+   "erc 2981",
+   "nft royalty"
+  ],
+  "fact": "ERC-2981 lets a marketplace ask an NFT contract who should receive a royalty and how much a given sale would pay. The marketplace handles payment.",
+  "example": "If a resale happens through a venue that ignores the royalty information, it may go unpaid.",
+  "source": "https://eips.ethereum.org/EIPS/eip-2981"
+ },
+ {
+  "name": "Rental NFTs",
+  "aliases": [
+   "erc4907",
+   "erc 4907",
+   "nft rentals"
+  ],
+  "fact": "ERC-4907 extends ERC-721 with a temporary user role and an expiry time. Ownership can remain with the original holder while an app recognizes the user.",
+  "example": "A game can let a player use a borrowed character until a tournament ends.",
+  "source": "https://eips.ethereum.org/EIPS/eip-4907"
+ },
+ {
+  "name": "Soulbound NFTs",
+  "aliases": [
+   "erc5192",
+   "erc 5192",
+   "soulbound tokens"
+  ],
+  "fact": "A soulbound NFT is tied to its holder. ERC-5192 gives apps a standard way to check whether an ERC-721 token is locked against transfers.",
+  "example": "An issuer can lock a course completion badge so the recipient cannot transfer it to someone else.",
+  "source": "https://eips.ethereum.org/EIPS/eip-5192"
+ },
+ {
+  "name": "Tokenized vaults",
+  "aliases": [
+   "erc4626",
+   "erc 4626",
+   "tokenized vault"
+  ],
+  "fact": "ERC-4626 defines a vault for one underlying ERC-20 asset. Depositors receive shares that represent a fraction of the vault's holdings.",
+  "example": "If 100 equal shares represent 120 asset units, each share represents 1.2 units before rounding and costs.",
+  "source": "https://eips.ethereum.org/EIPS/eip-4626"
+ },
+ {
+  "name": "DeFi",
+  "aliases": [
+   "decentralized finance",
+   "decentralised finance"
+  ],
+  "fact": "Decentralized finance uses smart contracts to offer services such as exchanges and lending. Contracts define how assets move and what conditions must hold.",
+  "example": "A lending pool can combine deposits from many participants to fund collateralized loans.",
+  "source": "https://ethereum.org/defi/"
+ },
+ {
+  "name": "Stablecoins",
+  "aliases": [
+   "stablecoin",
+   "stable coins",
+   "stable coin"
+  ],
+  "fact": "A stablecoin targets a reference value such as one US dollar. Some issuers hold reserves, while other designs use assets locked in contracts. The market price can deviate from the target.",
+  "example": "A dollar-pegged token trading at 98 cents is below its peg.",
+  "source": "https://ethereum.org/stablecoins/"
+ },
+ {
+  "name": "Decentralized exchanges",
+  "aliases": [
+   "dex",
+   "dexes",
+   "decentralized exchange",
+   "decentralised exchange"
+  ],
+  "fact": "A decentralized exchange uses contracts to settle trades between token holders. Some designs match orders while others quote prices from pools of assets.",
+  "example": "On Uniswap, a trader exchanges one asset for another against a pool's reserves.",
+  "source": "https://ethereum.org/defi/"
+ },
+ {
+  "name": "Automated market makers",
+  "aliases": [
+   "amm",
+   "amms",
+   "automated market maker"
+  ],
+  "fact": "An automated market maker uses a rule to price swaps against token reserves. In a simple constant-product pool, the two reserve quantities multiply to a fixed value before costs.",
+  "example": "Starting with 10 of each token, a move to 20 of one leaves 5 of the other.",
+  "source": "https://developers.uniswap.org/docs/get-started/concepts/glossary"
+ },
+ {
+  "name": "Liquidity pools",
+  "aliases": [
+   "liquidity pool",
+   "uniswap pools",
+   "uniswap liquidity"
+  ],
+  "fact": "A liquidity pool holds assets that traders can swap against. Providers supply the reserves, and trades change the quantities of the assets in the pool.",
+  "example": "Swapping token A for token B adds A to the pool and removes B from it.",
+  "source": "https://developers.uniswap.org/docs/get-started/concepts/how-uniswap-works"
+ },
+ {
+  "name": "Concentrated liquidity",
+  "aliases": [
+   "uniswap v3 liquidity",
+   "liquidity ranges",
+   "concentrated liquidity positions"
+  ],
+  "fact": "Concentrated liquidity lets a provider choose a price range where their assets support swaps. A position becomes inactive when the market moves outside its range.",
+  "example": "A position covering prices from 90 to 110 is inactive at 115.",
+  "source": "https://developers.uniswap.org/docs/get-started/concepts/liquidity-providers/concentrated-liquidity"
+ },
+ {
+  "name": "Price impact",
+  "aliases": [
+   "swap price impact",
+   "dex price impact"
+  ],
+  "fact": "Price impact measures how much a swap itself changes the price in a market. The size of the order relative to available liquidity matters.",
+  "example": "The same swap can move the price more in a shallow pool than in a deep pool at the same starting price.",
+  "source": "https://developers.uniswap.org/docs/get-started/concepts/traders/swaps"
+ },
+ {
+  "name": "Slippage",
+  "aliases": [
+   "swap slippage",
+   "slippage tolerance"
+  ],
+  "fact": "Slippage is the difference between a quoted swap and its actual execution as conditions change. A minimum output can set a limit on that difference.",
+  "example": "If the quote is 100 units and the minimum is 98, a result of 97 causes the swap to revert.",
+  "source": "https://developers.uniswap.org/docs/get-started/concepts/traders/swaps"
+ },
+ {
+  "name": "DeFi collateral",
+  "aliases": [
+   "collateral",
+   "loan collateral",
+   "collateralized lending",
+   "collateralised lending"
+  ],
+  "fact": "Collateral is an asset pledged to back a loan. Ethereum lending protocols can set different borrowing limits for each asset and recalculate the position as prices change.",
+  "example": "At a 60% borrowing limit, collateral worth 100 units supports up to 60 units of debt.",
+  "source": "https://aave.com/help/borrowing/borrow-tokens"
+ },
+ {
+  "name": "DeFi liquidations",
+  "aliases": [
+   "liquidation",
+   "liquidations",
+   "aave liquidation"
+  ],
+  "fact": "Liquidation lets a lending protocol reduce debt when collateral no longer meets its requirements. A liquidator can repay debt in exchange for part of the collateral.",
+  "example": "On Aave, a health factor below one makes a position eligible for liquidation.",
+  "source": "https://aave.com/help/borrowing/liquidations"
+ }
+]

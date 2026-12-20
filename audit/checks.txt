@@ -1,0 +1,11 @@
+Packet Write about rainbows in 1 paragraph . | verified paths 10
+Packet Explain rainbows as a pirate in 3 sentences | verified paths 1
+Recomputed the same token IDs with all 128 hint values and with no hint contribution.
+30 fragments match all 491 answer bytes in four logs.
+Pirate simulation at 26672618 "Rainbows form when sunlight, after passing through water droplets in the atmosphere, is refracted, dispersed, and sometimes reflected inside the droplets. The light bends, or refracts, as it passes through the water, then separates into its seven colors due to dispersion. The innermost arc of the rainbow is red, while the outermost arc is violet. The angle of the sun and the position of the observer determine the angle at which the rainbow appears."
+expert 1141186 rows 558 pages 0x3c1921e3860abff1d44cd62d36bf729196155a4c3dbe8d082528e53f1f38c067
+wide 262144 rows 256 pages 0x7e969eaab78656a65a60614038ff0d5780d308151f6d9692a8d48201140ad016
+prior 1141186 rows 558 pages 0x2bf7d1abe6e683f486f989c3fac0d42a7212ecf6e2338b5f3ea2ba2f85c57480
+All checks passed 1589 files 310688123 bytes
+Ethereum transaction, receipt, dictionary, decoder and three root commitments matched.
+Live read-only replay at 26672637 route 1 Rainbows form when sunlight, after passing through water droplets in the atmosphere, is refracted, dispersed, and sometimes reflected inside the droplets. The light bends, or refracts, as it passes through the water, then separates into its seven colors due to dispersion. The innermost arc of the rainbow is red, while the outermost arc is violet. The angle of the sun and the position of the observer determine the angle at which the rainbow appears.

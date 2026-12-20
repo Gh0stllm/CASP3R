@@ -1,0 +1,5069 @@
+{
+ "rows": [
+  [
+   "eth",
+   "Ethereum",
+   "is a programmable blockchain",
+   "People use it to send ETH and run smart contracts"
+  ],
+  [
+   "found",
+   "Vitalik Buterin",
+   "proposed Ethereum in 2013 and wrote its whitepaper",
+   "He worked with seven other co-founders to launch the network"
+  ],
+  [
+   "team",
+   "Ethereum's eight co-founders",
+   "were Vitalik Buterin, Gavin Wood, Joseph Lubin, Jeffrey Wilcke, Mihai Alisie, Anthony Di Iorio, Amir Chetrit and Charles Hoskinson",
+   "Vitalik wrote the original proposal"
+  ],
+  [
+   "launch",
+   "Ethereum mainnet",
+   "launched on July 30, 2015",
+   "Vitalik Buterin proposed Ethereum in 2013"
+  ],
+  [
+   "wood",
+   "Gavin Wood",
+   "wrote Ethereum's Yellow Paper",
+   "It specifies how the Ethereum Virtual Machine works"
+  ],
+  [
+   "lubin",
+   "Joseph Lubin",
+   "helped fund Ethereum early on",
+   "He later founded Consensys"
+  ],
+  [
+   "geth",
+   "Jeffrey Wilcke",
+   "created the Go Ethereum client, Geth",
+   "Execution clients run transactions and check state changes"
+  ],
+  [
+   "owner",
+   "Ethereum",
+   "has no CEO or single owner",
+   "Developers propose changes and network participants decide which software to run"
+  ],
+  [
+   "foundation",
+   "The Ethereum Foundation",
+   "is a nonprofit that supports Ethereum research and development",
+   "It cannot unilaterally change the network rules"
+  ],
+  [
+   "ether",
+   "Ether (ETH)",
+   "is Ethereum's native asset",
+   "People use ETH to pay gas and validators stake it to secure the network"
+  ],
+  [
+   "wei",
+   "One ETH",
+   "equals a billion gwei or a quintillion wei",
+   "Gas prices are often quoted in gwei"
+  ],
+  [
+   "gas",
+   "Gas",
+   "measures the work an Ethereum transaction requires",
+   "Multiply gas used by the effective price per gas to get its execution fee"
+  ],
+  [
+   "fees",
+   "Ethereum's EIP-1559",
+   "introduced a base fee that the protocol burns",
+   "The priority fee goes to the block proposer"
+  ],
+  [
+   "limit",
+   "A gas limit",
+   "caps how much computation a transaction can consume",
+   "Running out of gas reverts its changes and still costs gas"
+  ],
+  [
+   "merge",
+   "The Merge",
+   "switched Ethereum from mining to proof of stake on September 15, 2022",
+   "That changed consensus while preserving Ethereum's transaction history"
+  ],
+  [
+   "stake",
+   "Ethereum validators",
+   "stake ETH to propose blocks and vote on them",
+   "Activating a solo validator requires at least 32 ETH"
+  ],
+  [
+   "final",
+   "Finality",
+   "means a block has been secured by validator votes across checkpoints",
+   "A transaction can appear in a block before it becomes final"
+  ],
+  [
+   "slots",
+   "Ethereum time",
+   "is divided into 12-second slots",
+   "An epoch contains 32 slots and some slots have no block"
+  ],
+  [
+   "evm",
+   "The Ethereum Virtual Machine (EVM)",
+   "runs smart contract bytecode",
+   "Nodes use the same rules to reproduce the resulting state"
+  ],
+  [
+   "contract",
+   "A smart contract",
+   "is a program at a blockchain address",
+   "A call runs its code against the given input and stored state"
+  ],
+  [
+   "example",
+   "An escrow contract",
+   "can hold funds until its release conditions are met",
+   "For instance, it can pay a seller after buyer approval"
+  ],
+  [
+   "sol",
+   "Solidity",
+   "is a programming language for EVM smart contracts",
+   "A compiler translates it into bytecode. Vyper is another option"
+  ],
+  [
+   "abi",
+   "A contract ABI",
+   "describes how to encode calls and decode results",
+   "It tells an app which functions, arguments and events a contract exposes"
+  ],
+  [
+   "deploy",
+   "A deployment transaction",
+   "runs the contract's creation code",
+   "The resulting runtime bytecode lives at the new address and deployment consumes gas"
+  ],
+  [
+   "upgrade",
+   "A proxy contract",
+   "keeps a stable address and forwards calls to an implementation",
+   "An authorized upgrade changes that implementation. Users must trust the upgrade rules"
+  ],
+  [
+   "storage",
+   "Contract storage",
+   "persists across transactions and costs gas to change",
+   "Memory is temporary and disappears after execution"
+  ],
+  [
+   "oracle",
+   "An oracle",
+   "delivers external facts such as prices to a contract",
+   "The contract depends on the accuracy and freshness of that data"
+  ],
+  [
+   "event",
+   "Contract events",
+   "write logs that applications can read from transaction receipts",
+   "A transfer event can record the sender, recipient and amount"
+  ],
+  [
+   "call",
+   "An eth_call request",
+   "simulates execution on an Ethereum node",
+   "It charges the caller no on-chain fee and discards state changes. The RPC provider can see the input"
+  ],
+  [
+   "wallet",
+   "An Ethereum wallet",
+   "helps you manage accounts and authorize transactions",
+   "Funds are tracked on the blockchain. Never share your recovery phrase"
+  ],
+  [
+   "tx",
+   "An Ethereum transaction",
+   "is a signed request to change blockchain state",
+   "It can transfer ETH, call a contract or create one"
+  ],
+  [
+   "nonce",
+   "A transaction nonce",
+   "orders transactions from the same Ethereum account",
+   "A missing earlier nonce can keep later transactions waiting"
+  ],
+  [
+   "rpc",
+   "An RPC endpoint",
+   "connects an application to an Ethereum node",
+   "It can read blocks, simulate calls and relay signed transactions"
+  ],
+  [
+   "token",
+   "ERC-20",
+   "defines a common interface for fungible tokens",
+   "Balances, transfers and spending allowances work through the same set of functions"
+  ],
+  [
+   "nft",
+   "ERC-721",
+   "tracks unique tokens by contract address and token ID",
+   "Unlike interchangeable ERC-20 units, different NFTs can represent different items"
+  ],
+  [
+   "multi",
+   "ERC-1155",
+   "lets one contract manage different token types",
+   "It can transfer several token IDs in one batch"
+  ],
+  [
+   "l2",
+   "An Ethereum layer 2",
+   "processes transactions outside mainnet and settles results on Ethereum",
+   "Rollups share settlement costs across many transactions"
+  ],
+  [
+   "optimistic",
+   "Optimistic rollups",
+   "allow a challenge period to dispute incorrect state updates",
+   "Validity rollups instead submit proofs of correct execution"
+  ],
+  [
+   "blob",
+   "Ethereum blobs",
+   "provide temporary data space used by rollups",
+   "The Dencun upgrade introduced them through EIP-4844"
+  ],
+  [
+   "security",
+   "A reentrancy bug",
+   "can let an external call enter a contract again before a state update finishes",
+   "Developers use checks, state updates and then external calls to reduce that risk"
+  ],
+  [
+   "rh",
+   "Robinhood Markets",
+   "is a financial services company offering brokerage and crypto products",
+   "Its stock trades under the ticker HOOD"
+  ],
+  [
+   "rhfound",
+   "Vlad Tenev and Baiju Bhatt",
+   "co-founded Robinhood Markets in 2013",
+   "They met while studying at Stanford"
+  ],
+  [
+   "rhchain",
+   "Robinhood Chain",
+   "is an Ethereum layer 2 built with Arbitrum technology",
+   "It supports EVM contracts and tokenized assets and uses ETH for gas"
+  ],
+  [
+   "rhnet",
+   "Robinhood Chain mainnet",
+   "uses chain ID 4663",
+   "Its testnet uses 46630. Both use ETH for gas"
+  ],
+  [
+   "rhgas",
+   "ETH",
+   "pays transaction fees on Robinhood Chain",
+   "The chain uses Ethereum blobs for data availability"
+  ],
+  [
+   "rhexplore",
+   "Robinhood Chain's mainnet explorer",
+   "is robinhoodchain.blockscout.com",
+   "Use a public transaction hash to look up a receipt"
+  ],
+  [
+   "rhstock",
+   "Robinhood Classic Stock Tokens in the EU",
+   "are contracts tracking the price of an underlying asset",
+   "They do not give holders the shareholder voting rights of the underlying stock"
+  ],
+  [
+   "rhdev",
+   "Robinhood Chain developers",
+   "can deploy EVM contracts with Foundry or Hardhat",
+   "Test on the testnet first and check the selected network before signing"
+  ],
+  [
+   "cas",
+   "CASP3R",
+   "runs model inference through Ethereum contracts",
+   "In free mode an Ethereum node simulates the call without posting a transaction"
+  ],
+  [
+   "casweights",
+   "CASP3R's public weight archive",
+   "is hosted on Netlify at cas.arq.fyi/weights/",
+   "For uncached rows the contract verifies a Merkle proof against its stored commitment"
+  ],
+  [
+   "casupgrade",
+   "CASP3R's gateway",
+   "keeps the same Ethereum address across model versions",
+   "The owner schedules an upgrade and must wait at least 48 hours before executing it"
+  ],
+  [
+   "network",
+   "Ethereum mainnet",
+   "uses chain ID 1",
+   "A chain ID identifies the target network when you sign a transaction"
+  ],
+  [
+   "testnet",
+   "An Ethereum testnet",
+   "lets developers try contracts with test ETH",
+   "Sepolia is a test network for applications"
+  ],
+  [
+   "bridge",
+   "The canonical Robinhood Chain bridge",
+   "connects Ethereum and Robinhood Chain using Arbitrum technology",
+   "A deposit sends a message from Ethereum for execution on the layer 2"
+  ],
+  [
+   "rhtag",
+   "Robinhood Markets and Robinhood Chain",
+   "serve different roles",
+   "The first is a financial company. The second is an Ethereum layer 2 for smart contracts and digital assets"
+  ],
+  [
+   "vitalik",
+   "Vitalik Buterin",
+   "grew up in Canada after being born in Russia in 1994",
+   "He co-founded Bitcoin Magazine before proposing Ethereum"
+  ]
+ ],
+ "table": {
+  "0": [
+   0,
+   [
+    [
+     32,
+     15
+    ]
+   ]
+  ],
+  "2": [
+   0,
+   [
+    [
+     26,
+     43
+    ],
+    [
+     26,
+     37
+    ],
+    [
+     9,
+     15
+    ]
+   ]
+  ],
+  "8": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "20": [
+   0,
+   [
+    [
+     31,
+     34
+    ]
+   ]
+  ],
+  "721": [
+   0,
+   [
+    [
+     31,
+     35
+    ]
+   ]
+  ],
+  "1155": [
+   0,
+   [
+    [
+     31,
+     36
+    ]
+   ]
+  ],
+  "1559": [
+   0,
+   [
+    [
+     31,
+     13
+    ]
+   ]
+  ],
+  "4663": [
+   4,
+   [
+    [
+     31,
+     44
+    ]
+   ]
+  ],
+  "4844": [
+   0,
+   [
+    [
+     31,
+     39
+    ]
+   ]
+  ],
+  "46630": [
+   4,
+   [
+    [
+     31,
+     44
+    ]
+   ]
+  ],
+  "10b": [
+   0,
+   [
+    [
+     31,
+     50
+    ]
+   ]
+  ],
+  "abi": [
+   2,
+   [
+    [
+     33,
+     23
+    ]
+   ]
+  ],
+  "account": [
+   0,
+   [
+    [
+     31,
+     30
+    ]
+   ]
+  ],
+  "age": [
+   0,
+   [
+    [
+     70,
+     56
+    ]
+   ]
+  ],
+  "all": [
+   0,
+   [
+    [
+     32,
+     3
+    ]
+   ]
+  ],
+  "another": [
+   32,
+   []
+  ],
+  "app": [
+   0,
+   [
+    [
+     32,
+     55
+    ],
+    [
+     25,
+     41
+    ]
+   ]
+  ],
+  "application": [
+   0,
+   [
+    [
+     31,
+     23
+    ]
+   ]
+  ],
+  "arbitrum": [
+   0,
+   [
+    [
+     31,
+     43
+    ]
+   ]
+  ],
+  "author": [
+   16,
+   [
+    [
+     31,
+     2
+    ]
+   ]
+  ],
+  "baiju": [
+   4,
+   [
+    [
+     31,
+     42
+    ]
+   ]
+  ],
+  "base": [
+   0,
+   [
+    [
+     31,
+     13
+    ]
+   ]
+  ],
+  "basics": [
+   0,
+   [
+    [
+     31,
+     1
+    ]
+   ]
+  ],
+  "begin": [
+   16,
+   []
+  ],
+  "between": [
+   0,
+   [
+    [
+     31,
+     55
+    ]
+   ]
+  ],
+  "bhatt": [
+   4,
+   [
+    [
+     31,
+     42
+    ]
+   ]
+  ],
+  "binary": [
+   0,
+   [
+    [
+     31,
+     23
+    ]
+   ]
+  ],
+  "biography": [
+   0,
+   [
+    [
+     70,
+     56
+    ]
+   ]
+  ],
+  "birthplace": [
+   0,
+   [
+    [
+     70,
+     56
+    ]
+   ]
+  ],
+  "blob": [
+   1,
+   []
+  ],
+  "blobs": [
+   0,
+   [
+    [
+     25,
+     45
+    ],
+    [
+     25,
+     39
+    ]
+   ]
+  ],
+  "blobspace": [
+   0,
+   [
+    [
+     31,
+     39
+    ]
+   ]
+  ],
+  "block": [
+   0,
+   [
+    [
+     28,
+     18
+    ],
+    [
+     22,
+     4
+    ]
+   ]
+  ],
+  "blockchain": [
+   0,
+   [
+    [
+     24,
+     43
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     19,
+     26
+    ]
+   ]
+  ],
+  "blockscout": [
+   0,
+   [
+    [
+     31,
+     46
+    ]
+   ]
+  ],
+  "born": [
+   0,
+   [
+    [
+     70,
+     56
+    ]
+   ]
+  ],
+  "bridge": [
+   0,
+   [
+    [
+     66,
+     54
+    ]
+   ]
+  ],
+  "broker": [
+   0,
+   [
+    [
+     32,
+     55
+    ],
+    [
+     25,
+     41
+    ]
+   ]
+  ],
+  "build": [
+   0,
+   [
+    [
+     31,
+     48
+    ]
+   ]
+  ],
+  "built": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "burn": [
+   0,
+   [
+    [
+     31,
+     13
+    ]
+   ]
+  ],
+  "burning": [
+   0,
+   [
+    [
+     31,
+     13
+    ]
+   ]
+  ],
+  "buterin": [
+   1,
+   [
+    [
+     42,
+     2
+    ]
+   ]
+  ],
+  "buterine": [
+   1,
+   [
+    [
+     42,
+     2
+    ]
+   ]
+  ],
+  "butterin": [
+   1,
+   [
+    [
+     42,
+     2
+    ]
+   ]
+  ],
+  "bytecode": [
+   0,
+   [
+    [
+     31,
+     19
+    ]
+   ]
+  ],
+  "calculate": [
+   0,
+   [
+    [
+     31,
+     12
+    ]
+   ]
+  ],
+  "call": [
+   0,
+   [
+    [
+     33,
+     29
+    ]
+   ]
+  ],
+  "came": [
+   0,
+   [
+    [
+     25,
+     42
+    ],
+    [
+     25,
+     2
+    ]
+   ]
+  ],
+  "case": [
+   0,
+   [
+    [
+     31,
+     21
+    ]
+   ]
+  ],
+  "casp": [
+   8,
+   [
+    [
+     16,
+     49
+    ],
+    [
+     6,
+     51
+    ],
+    [
+     6,
+     50
+    ]
+   ]
+  ],
+  "casp3r": [
+   8,
+   [
+    [
+     31,
+     49
+    ]
+   ]
+  ],
+  "casper": [
+   8,
+   [
+    [
+     16,
+     49
+    ],
+    [
+     6,
+     51
+    ],
+    [
+     6,
+     50
+    ]
+   ]
+  ],
+  "caspers": [
+   8,
+   [
+    [
+     16,
+     49
+    ],
+    [
+     6,
+     51
+    ],
+    [
+     6,
+     50
+    ]
+   ]
+  ],
+  "ceo": [
+   0,
+   [
+    [
+     25,
+     42
+    ],
+    [
+     25,
+     8
+    ]
+   ]
+  ],
+  "chain": [
+   0,
+   [
+    [
+     27,
+     43
+    ],
+    [
+     6,
+     52
+    ],
+    [
+     5,
+     45
+    ],
+    [
+     4,
+     49
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     44
+    ]
+   ]
+  ],
+  "change": [
+   0,
+   [
+    [
+     25,
+     29
+    ],
+    [
+     25,
+     25
+    ]
+   ]
+  ],
+  "changes": [
+   0,
+   [
+    [
+     31,
+     8
+    ]
+   ]
+  ],
+  "cheaper": [
+   0,
+   [
+    [
+     31,
+     37
+    ]
+   ]
+  ],
+  "classic": [
+   0,
+   [
+    [
+     31,
+     47
+    ]
+   ]
+  ],
+  "clear": [
+   128,
+   []
+  ],
+  "co": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "code": [
+   0,
+   [
+    [
+     31,
+     22
+    ]
+   ]
+  ],
+  "cofounder": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     28,
+     3
+    ]
+   ]
+  ],
+  "cofounders": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     28,
+     3
+    ]
+   ]
+  ],
+  "coin": [
+   0,
+   [
+    [
+     31,
+     45
+    ]
+   ]
+  ],
+  "come": [
+   0,
+   [
+    [
+     31,
+     4
+    ]
+   ]
+  ],
+  "confirmation": [
+   0,
+   [
+    [
+     31,
+     17
+    ]
+   ]
+  ],
+  "confirmations": [
+   0,
+   [
+    [
+     31,
+     17
+    ]
+   ]
+  ],
+  "consensus": [
+   1,
+   [
+    [
+     31,
+     16
+    ]
+   ]
+  ],
+  "consensys": [
+   1,
+   [
+    [
+     31,
+     6
+    ]
+   ]
+  ],
+  "contacts": [
+   2,
+   [
+    [
+     18,
+     20
+    ],
+    [
+     3,
+     53
+    ],
+    [
+     3,
+     48
+    ],
+    [
+     3,
+     43
+    ],
+    [
+     3,
+     40
+    ],
+    [
+     3,
+     29
+    ],
+    [
+     3,
+     28
+    ]
+   ]
+  ],
+  "continue": [
+   32,
+   []
+  ],
+  "contract": [
+   2,
+   [
+    [
+     18,
+     20
+    ],
+    [
+     3,
+     53
+    ],
+    [
+     3,
+     48
+    ],
+    [
+     3,
+     43
+    ],
+    [
+     3,
+     40
+    ],
+    [
+     3,
+     29
+    ],
+    [
+     3,
+     28
+    ]
+   ]
+  ],
+  "contracts": [
+   2,
+   [
+    [
+     18,
+     20
+    ],
+    [
+     3,
+     53
+    ],
+    [
+     3,
+     48
+    ],
+    [
+     3,
+     43
+    ],
+    [
+     3,
+     40
+    ],
+    [
+     3,
+     29
+    ],
+    [
+     3,
+     28
+    ]
+   ]
+  ],
+  "contrats": [
+   2,
+   [
+    [
+     18,
+     20
+    ],
+    [
+     3,
+     53
+    ],
+    [
+     3,
+     48
+    ],
+    [
+     3,
+     43
+    ],
+    [
+     3,
+     40
+    ],
+    [
+     3,
+     29
+    ],
+    [
+     3,
+     28
+    ]
+   ]
+  ],
+  "controls": [
+   0,
+   [
+    [
+     31,
+     8
+    ]
+   ]
+  ],
+  "convert": [
+   0,
+   [
+    [
+     31,
+     11
+    ]
+   ]
+  ],
+  "cost": [
+   0,
+   [
+    [
+     31,
+     12
+    ]
+   ]
+  ],
+  "created": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "creater": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "creation": [
+   0,
+   [
+    [
+     31,
+     24
+    ]
+   ]
+  ],
+  "creator": [
+   0,
+   [
+    [
+     31,
+     2
+    ]
+   ]
+  ],
+  "crypto": [
+   0,
+   [
+    [
+     31,
+     30
+    ]
+   ]
+  ],
+  "currency": [
+   0,
+   [
+    [
+     25,
+     45
+    ],
+    [
+     25,
+     10
+    ]
+   ]
+  ],
+  "current": [
+   64,
+   []
+  ],
+  "currently": [
+   64,
+   []
+  ],
+  "data": [
+   0,
+   [
+    [
+     25,
+     27
+    ],
+    [
+     25,
+     26
+    ]
+   ]
+  ],
+  "date": [
+   16,
+   [
+    [
+     43,
+     4
+    ],
+    [
+     17,
+     42
+    ],
+    [
+     4,
+     15
+    ]
+   ]
+  ],
+  "decides": [
+   0,
+   [
+    [
+     31,
+     8
+    ]
+   ]
+  ],
+  "delay": [
+   0,
+   [
+    [
+     31,
+     51
+    ]
+   ]
+  ],
+  "delegatecall": [
+   2,
+   [
+    [
+     31,
+     25
+    ]
+   ]
+  ],
+  "dencun": [
+   1,
+   [
+    [
+     31,
+     39
+    ]
+   ]
+  ],
+  "denominations": [
+   0,
+   [
+    [
+     31,
+     11
+    ]
+   ]
+  ],
+  "deploy": [
+   0,
+   [
+    [
+     64,
+     48
+    ],
+    [
+     26,
+     24
+    ]
+   ]
+  ],
+  "deploying": [
+   0,
+   [
+    [
+     31,
+     24
+    ]
+   ]
+  ],
+  "deposits": [
+   0,
+   [
+    [
+     31,
+     54
+    ]
+   ]
+  ],
+  "did": [
+   0,
+   [
+    [
+     30,
+     4
+    ],
+    [
+     23,
+     15
+    ]
+   ]
+  ],
+  "difference": [
+   0,
+   [
+    [
+     32,
+     55
+    ],
+    [
+     25,
+     10
+    ]
+   ]
+  ],
+  "early": [
+   0,
+   [
+    [
+     70,
+     56
+    ]
+   ]
+  ],
+  "eight": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "eip": [
+   1,
+   [
+    [
+     25,
+     39
+    ],
+    [
+     25,
+     13
+    ]
+   ]
+  ],
+  "else": [
+   32,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "endpoint": [
+   0,
+   [
+    [
+     31,
+     33
+    ]
+   ]
+  ],
+  "epoch": [
+   0,
+   [
+    [
+     31,
+     18
+    ]
+   ]
+  ],
+  "erc": [
+   2,
+   [
+    [
+     7,
+     36
+    ],
+    [
+     7,
+     35
+    ],
+    [
+     7,
+     34
+    ]
+   ]
+  ],
+  "erc1155": [
+   0,
+   [
+    [
+     31,
+     36
+    ]
+   ]
+  ],
+  "erc20": [
+   0,
+   [
+    [
+     28,
+     34
+    ],
+    [
+     22,
+     35
+    ]
+   ]
+  ],
+  "erc721": [
+   0,
+   [
+    [
+     31,
+     35
+    ]
+   ]
+  ],
+  "escrow": [
+   0,
+   [
+    [
+     31,
+     21
+    ]
+   ]
+  ],
+  "etereum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "eth": [
+   1,
+   [
+    [
+     17,
+     10
+    ],
+    [
+     4,
+     29
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     3,
+     53
+    ],
+    [
+     3,
+     52
+    ]
+   ]
+  ],
+  "ethcall": [
+   2,
+   [
+    [
+     31,
+     29
+    ]
+   ]
+  ],
+  "ether": [
+   1,
+   [
+    [
+     34,
+     10
+    ]
+   ]
+  ],
+  "etheream": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethereium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "etherem": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethereom": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethererum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethereum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethereun": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "etherieum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "etherium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethers": [
+   1,
+   [
+    [
+     34,
+     10
+    ]
+   ]
+  ],
+  "etheruem": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "etherum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethirium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethreium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethreum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "ethrium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "event": [
+   0,
+   [
+    [
+     31,
+     28
+    ]
+   ]
+  ],
+  "events": [
+   0,
+   [
+    [
+     31,
+     28
+    ]
+   ]
+  ],
+  "evm": [
+   1,
+   [
+    [
+     33,
+     19
+    ]
+   ]
+  ],
+  "example": [
+   16,
+   [
+    [
+     32,
+     21
+    ]
+   ]
+  ],
+  "examples": [
+   16,
+   [
+    [
+     32,
+     21
+    ]
+   ]
+  ],
+  "executes": [
+   1,
+   [
+    [
+     44,
+     19
+    ]
+   ]
+  ],
+  "explain": [
+   16,
+   []
+  ],
+  "explorer": [
+   0,
+   [
+    [
+     32,
+     46
+    ]
+   ]
+  ],
+  "external": [
+   0,
+   [
+    [
+     31,
+     27
+    ]
+   ]
+  ],
+  "failed": [
+   0,
+   [
+    [
+     32,
+     14
+    ]
+   ]
+  ],
+  "fee": [
+   16,
+   [
+    [
+     45,
+     45
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     23,
+     13
+    ]
+   ]
+  ],
+  "fees": [
+   16,
+   [
+    [
+     45,
+     45
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     23,
+     13
+    ]
+   ]
+  ],
+  "fetch": [
+   0,
+   [
+    [
+     31,
+     27
+    ]
+   ]
+  ],
+  "finality": [
+   1,
+   [
+    [
+     33,
+     17
+    ]
+   ]
+  ],
+  "finalized": [
+   0,
+   [
+    [
+     31,
+     17
+    ]
+   ]
+  ],
+  "findert": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "fonder": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "forget": [
+   128,
+   []
+  ],
+  "foundation": [
+   0,
+   [
+    [
+     32,
+     9
+    ]
+   ]
+  ],
+  "founded": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "founder": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "founderf": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "founders": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     48,
+     3
+    ],
+    [
+     18,
+     2
+    ]
+   ]
+  ],
+  "founding": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "foundr": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "foundry": [
+   0,
+   [
+    [
+     31,
+     48
+    ]
+   ]
+  ],
+  "fraud": [
+   0,
+   [
+    [
+     31,
+     38
+    ]
+   ]
+  ],
+  "free": [
+   0,
+   [
+    [
+     33,
+     29
+    ]
+   ]
+  ],
+  "from": [
+   0,
+   [
+    [
+     14,
+     56
+    ]
+   ]
+  ],
+  "frontier": [
+   1,
+   [
+    [
+     31,
+     4
+    ]
+   ]
+  ],
+  "funder": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "fungible": [
+   2,
+   [
+    [
+     25,
+     35
+    ],
+    [
+     25,
+     34
+    ]
+   ]
+  ],
+  "further": [
+   32,
+   []
+  ],
+  "gas": [
+   17,
+   [
+    [
+     31,
+     45
+    ],
+    [
+     28,
+     12
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     10,
+     13
+    ]
+   ]
+  ],
+  "gass": [
+   17,
+   [
+    [
+     31,
+     45
+    ],
+    [
+     28,
+     12
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     10,
+     13
+    ]
+   ]
+  ],
+  "gateway": [
+   0,
+   [
+    [
+     31,
+     51
+    ]
+   ]
+  ],
+  "gavin": [
+   1,
+   [
+    [
+     32,
+     5
+    ]
+   ]
+  ],
+  "genesis": [
+   0,
+   [
+    [
+     31,
+     4
+    ]
+   ]
+  ],
+  "geth": [
+   1,
+   [
+    [
+     32,
+     7
+    ]
+   ]
+  ],
+  "go": [
+   0,
+   [
+    [
+     32,
+     7
+    ],
+    [
+     29,
+     13
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  ],
+  "governance": [
+   0,
+   [
+    [
+     31,
+     8
+    ]
+   ]
+  ],
+  "group": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "gwei": [
+   1,
+   [
+    [
+     33,
+     11
+    ]
+   ]
+  ],
+  "hardhat": [
+   0,
+   [
+    [
+     31,
+     48
+    ]
+   ]
+  ],
+  "he": [
+   16,
+   []
+  ],
+  "helped": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "him": [
+   16,
+   []
+  ],
+  "his": [
+   16,
+   []
+  ],
+  "hood": [
+   4,
+   [
+    [
+     31,
+     41
+    ]
+   ]
+  ],
+  "hw": [
+   0,
+   []
+  ],
+  "id": [
+   16,
+   [
+    [
+     84,
+     44
+    ],
+    [
+     54,
+     52
+    ]
+   ]
+  ],
+  "identifier": [
+   0,
+   [
+    [
+     31,
+     52
+    ]
+   ]
+  ],
+  "immutable": [
+   0,
+   [
+    [
+     31,
+     25
+    ]
+   ]
+  ],
+  "inference": [
+   0,
+   [
+    [
+     25,
+     49
+    ],
+    [
+     25,
+     29
+    ]
+   ]
+  ],
+  "interface": [
+   2,
+   [
+    [
+     31,
+     23
+    ]
+   ]
+  ],
+  "internet": [
+   0,
+   [
+    [
+     31,
+     27
+    ]
+   ]
+  ],
+  "invented": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "inventor": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     40,
+     2
+    ],
+    [
+     19,
+     6
+    ]
+   ]
+  ],
+  "it": [
+   16,
+   []
+  ],
+  "its": [
+   16,
+   []
+  ],
+  "jeffrey": [
+   0,
+   [
+    [
+     31,
+     7
+    ]
+   ]
+  ],
+  "joe": [
+   0,
+   [
+    [
+     31,
+     6
+    ]
+   ]
+  ],
+  "joseph": [
+   0,
+   [
+    [
+     31,
+     6
+    ]
+   ]
+  ],
+  "json": [
+   0,
+   [
+    [
+     31,
+     33
+    ]
+   ]
+  ],
+  "key": [
+   0,
+   [
+    [
+     31,
+     30
+    ]
+   ]
+  ],
+  "knowledge": [
+   0,
+   [
+    [
+     31,
+     38
+    ]
+   ]
+  ],
+  "l": [
+   1,
+   [
+    [
+     14,
+     37
+    ]
+   ]
+  ],
+  "l2": [
+   1,
+   [
+    [
+     25,
+     43
+    ],
+    [
+     25,
+     37
+    ]
+   ]
+  ],
+  "language": [
+   0,
+   [
+    [
+     32,
+     22
+    ]
+   ]
+  ],
+  "languages": [
+   0,
+   [
+    [
+     31,
+     22
+    ]
+   ]
+  ],
+  "launch": [
+   16,
+   [
+    [
+     27,
+     4
+    ]
+   ]
+  ],
+  "launched": [
+   16,
+   [
+    [
+     27,
+     4
+    ]
+   ]
+  ],
+  "layer": [
+   1,
+   [
+    [
+     30,
+     37
+    ],
+    [
+     29,
+     43
+    ]
+   ]
+  ],
+  "layers": [
+   1,
+   [
+    [
+     30,
+     37
+    ],
+    [
+     29,
+     43
+    ]
+   ]
+  ],
+  "life": [
+   0,
+   [
+    [
+     70,
+     56
+    ],
+    [
+     25,
+     21
+    ]
+   ]
+  ],
+  "limit": [
+   0,
+   [
+    [
+     31,
+     14
+    ]
+   ]
+  ],
+  "list": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "live": [
+   0,
+   [
+    [
+     25,
+     50
+    ],
+    [
+     25,
+     4
+    ]
+   ]
+  ],
+  "logs": [
+   2,
+   [
+    [
+     32,
+     28
+    ]
+   ]
+  ],
+  "long": [
+   0,
+   [
+    [
+     31,
+     18
+    ]
+   ]
+  ],
+  "lubin": [
+   1,
+   [
+    [
+     32,
+     6
+    ]
+   ]
+  ],
+  "machine": [
+   0,
+   [
+    [
+     31,
+     19
+    ]
+   ]
+  ],
+  "made": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "mainnet": [
+   0,
+   [
+    [
+     20,
+     52
+    ],
+    [
+     20,
+     49
+    ],
+    [
+     20,
+     44
+    ],
+    [
+     20,
+     4
+    ]
+   ]
+  ],
+  "many": [
+   0,
+   [
+    [
+     31,
+     11
+    ]
+   ]
+  ],
+  "markets": [
+   0,
+   [
+    [
+     32,
+     55
+    ],
+    [
+     25,
+     41
+    ]
+   ]
+  ],
+  "mean": [
+   0,
+   [
+    [
+     31,
+     19
+    ]
+   ]
+  ],
+  "memory": [
+   0,
+   [
+    [
+     32,
+     26
+    ]
+   ]
+  ],
+  "merge": [
+   1,
+   [
+    [
+     31,
+     15
+    ]
+   ]
+  ],
+  "merged": [
+   1,
+   [
+    [
+     31,
+     15
+    ]
+   ]
+  ],
+  "mining": [
+   0,
+   [
+    [
+     32,
+     15
+    ]
+   ]
+  ],
+  "model": [
+   0,
+   [
+    [
+     31,
+     50
+    ]
+   ]
+  ],
+  "more": [
+   48,
+   []
+  ],
+  "move": [
+   0,
+   [
+    [
+     50,
+     54
+    ]
+   ]
+  ],
+  "much": [
+   0,
+   [
+    [
+     31,
+     16
+    ]
+   ]
+  ],
+  "multi": [
+   0,
+   [
+    [
+     31,
+     36
+    ]
+   ]
+  ],
+  "name": [
+   0,
+   [
+    [
+     31,
+     2
+    ]
+   ]
+  ],
+  "native": [
+   0,
+   [
+    [
+     25,
+     45
+    ],
+    [
+     25,
+     10
+    ]
+   ]
+  ],
+  "netlify": [
+   8,
+   [
+    [
+     31,
+     50
+    ]
+   ]
+  ],
+  "network": [
+   0,
+   [
+    [
+     29,
+     1
+    ],
+    [
+     26,
+     44
+    ],
+    [
+     20,
+     52
+    ]
+   ]
+  ],
+  "nft": [
+   2,
+   [
+    [
+     32,
+     35
+    ]
+   ]
+  ],
+  "nfts": [
+   2,
+   [
+    [
+     32,
+     35
+    ]
+   ]
+  ],
+  "node": [
+   0,
+   [
+    [
+     31,
+     33
+    ]
+   ]
+  ],
+  "non": [
+   0,
+   [
+    [
+     31,
+     35
+    ]
+   ]
+  ],
+  "nonce": [
+   3,
+   [
+    [
+     34,
+     32
+    ]
+   ]
+  ],
+  "nonprofit": [
+   0,
+   [
+    [
+     31,
+     9
+    ]
+   ]
+  ],
+  "now": [
+   64,
+   []
+  ],
+  "number": [
+   0,
+   [
+    [
+     31,
+     52
+    ]
+   ]
+  ],
+  "one": [
+   0,
+   [
+    [
+     31,
+     11
+    ]
+   ]
+  ],
+  "optimistic": [
+   1,
+   [
+    [
+     32,
+     38
+    ]
+   ]
+  ],
+  "oracle": [
+   2,
+   [
+    [
+     33,
+     27
+    ]
+   ]
+  ],
+  "other": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "out": [
+   0,
+   [
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     4
+    ]
+   ]
+  ],
+  "own": [
+   0,
+   [
+    [
+     45,
+     8
+    ],
+    [
+     25,
+     43
+    ]
+   ]
+  ],
+  "owner": [
+   16,
+   []
+  ],
+  "owns": [
+   16,
+   [
+    [
+     31,
+     8
+    ]
+   ]
+  ],
+  "paper": [
+   0,
+   [
+    [
+     32,
+     5
+    ]
+   ]
+  ],
+  "papers": [
+   0,
+   [
+    [
+     32,
+     5
+    ]
+   ]
+  ],
+  "pay": [
+   0,
+   [
+    [
+     31,
+     12
+    ]
+   ]
+  ],
+  "pays": [
+   0,
+   [
+    [
+     31,
+     45
+    ]
+   ]
+  ],
+  "pending": [
+   0,
+   [
+    [
+     31,
+     32
+    ]
+   ]
+  ],
+  "pos": [
+   0,
+   [
+    [
+     31,
+     16
+    ]
+   ]
+  ],
+  "pow": [
+   0,
+   [
+    [
+     31,
+     15
+    ]
+   ]
+  ],
+  "price": [
+   64,
+   []
+  ],
+  "prices": [
+   0,
+   [
+    [
+     31,
+     27
+    ]
+   ]
+  ],
+  "priority": [
+   3,
+   [
+    [
+     42,
+     13
+    ]
+   ]
+  ],
+  "private": [
+   0,
+   [
+    [
+     31,
+     30
+    ]
+   ]
+  ],
+  "programming": [
+   0,
+   [
+    [
+     31,
+     22
+    ]
+   ]
+  ],
+  "proof": [
+   0,
+   [
+    [
+     26,
+     15
+    ],
+    [
+     20,
+     38
+    ],
+    [
+     20,
+     16
+    ]
+   ]
+  ],
+  "proofs": [
+   0,
+   [
+    [
+     31,
+     38
+    ]
+   ]
+  ],
+  "proxy": [
+   0,
+   [
+    [
+     32,
+     25
+    ]
+   ]
+  ],
+  "put": [
+   0,
+   [
+    [
+     31,
+     24
+    ]
+   ]
+  ],
+  "read": [
+   0,
+   [
+    [
+     31,
+     29
+    ]
+   ]
+  ],
+  "real": [
+   0,
+   [
+    [
+     31,
+     21
+    ]
+   ]
+  ],
+  "receipt": [
+   0,
+   [
+    [
+     31,
+     28
+    ]
+   ]
+  ],
+  "reentrancy": [
+   2,
+   [
+    [
+     31,
+     40
+    ]
+   ]
+  ],
+  "reentrant": [
+   0,
+   [
+    [
+     31,
+     40
+    ]
+   ]
+  ],
+  "released": [
+   16,
+   [
+    [
+     27,
+     4
+    ]
+   ]
+  ],
+  "reset": [
+   128,
+   []
+  ],
+  "revert": [
+   0,
+   [
+    [
+     31,
+     14
+    ]
+   ]
+  ],
+  "rights": [
+   0,
+   [
+    [
+     31,
+     47
+    ]
+   ]
+  ],
+  "robinhod": [
+   4,
+   [
+    [
+     21,
+     41
+    ],
+    [
+     6,
+     43
+    ],
+    [
+     5,
+     42
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     4,
+     47
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     45
+    ]
+   ]
+  ],
+  "robinhood": [
+   4,
+   [
+    [
+     21,
+     41
+    ],
+    [
+     6,
+     43
+    ],
+    [
+     5,
+     42
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     4,
+     47
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     45
+    ]
+   ]
+  ],
+  "robinhoodchain": [
+   4,
+   [
+    [
+     18,
+     46
+    ],
+    [
+     18,
+     45
+    ],
+    [
+     18,
+     44
+    ],
+    [
+     18,
+     43
+    ]
+   ]
+  ],
+  "robinhoodl2": [
+   4,
+   [
+    [
+     18,
+     46
+    ],
+    [
+     18,
+     45
+    ],
+    [
+     18,
+     44
+    ],
+    [
+     18,
+     43
+    ]
+   ]
+  ],
+  "robinhoods": [
+   4,
+   [
+    [
+     21,
+     41
+    ],
+    [
+     6,
+     43
+    ],
+    [
+     5,
+     42
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     4,
+     47
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     45
+    ]
+   ]
+  ],
+  "robinhoood": [
+   4,
+   [
+    [
+     21,
+     41
+    ],
+    [
+     6,
+     43
+    ],
+    [
+     5,
+     42
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     4,
+     47
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     45
+    ]
+   ]
+  ],
+  "robinood": [
+   4,
+   [
+    [
+     21,
+     41
+    ],
+    [
+     6,
+     43
+    ],
+    [
+     5,
+     42
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     4,
+     47
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     45
+    ]
+   ]
+  ],
+  "role": [
+   0,
+   [
+    [
+     31,
+     9
+    ]
+   ]
+  ],
+  "rollup": [
+   1,
+   [
+    [
+     34,
+     37
+    ],
+    [
+     18,
+     38
+    ]
+   ]
+  ],
+  "rollups": [
+   1,
+   [
+    [
+     34,
+     37
+    ],
+    [
+     18,
+     38
+    ]
+   ]
+  ],
+  "rpc": [
+   2,
+   [
+    [
+     33,
+     33
+    ]
+   ]
+  ],
+  "run": [
+   0,
+   [
+    [
+     31,
+     49
+    ]
+   ]
+  ],
+  "runs": [
+   0,
+   [
+    [
+     31,
+     8
+    ]
+   ]
+  ],
+  "safe": [
+   0,
+   [
+    [
+     31,
+     40
+    ]
+   ]
+  ],
+  "samrt": [
+   0,
+   [
+    [
+     7,
+     20
+    ],
+    [
+     4,
+     40
+    ],
+    [
+     4,
+     27
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     4,
+     22
+    ]
+   ]
+  ],
+  "samrtcontacts": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "samrtcontracts": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "scaling": [
+   0,
+   [
+    [
+     31,
+     37
+    ]
+   ]
+  ],
+  "scan": [
+   0,
+   [
+    [
+     31,
+     46
+    ]
+   ]
+  ],
+  "seconds": [
+   0,
+   [
+    [
+     31,
+     18
+    ]
+   ]
+  ],
+  "security": [
+   0,
+   [
+    [
+     31,
+     40
+    ]
+   ]
+  ],
+  "send": [
+   0,
+   [
+    [
+     31,
+     31
+    ]
+   ]
+  ],
+  "sepolia": [
+   1,
+   [
+    [
+     31,
+     53
+    ]
+   ]
+  ],
+  "shares": [
+   0,
+   [
+    [
+     31,
+     47
+    ]
+   ]
+  ],
+  "simulate": [
+   0,
+   [
+    [
+     31,
+     29
+    ]
+   ]
+  ],
+  "slot": [
+   0,
+   [
+    [
+     31,
+     18
+    ]
+   ]
+  ],
+  "slots": [
+   0,
+   [
+    [
+     31,
+     18
+    ]
+   ]
+  ],
+  "slow": [
+   0,
+   [
+    [
+     31,
+     17
+    ]
+   ]
+  ],
+  "smart": [
+   0,
+   [
+    [
+     7,
+     20
+    ],
+    [
+     4,
+     40
+    ],
+    [
+     4,
+     27
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     4,
+     22
+    ]
+   ]
+  ],
+  "smartcontact": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "smartcontacts": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "smartcontract": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "smartcontracts": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "smartcontrats": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "smatrcontracts": [
+   2,
+   [
+    [
+     32,
+     20
+    ]
+   ]
+  ],
+  "solidity": [
+   2,
+   [
+    [
+     25,
+     28
+    ],
+    [
+     25,
+     22
+    ]
+   ]
+  ],
+  "solidty": [
+   2,
+   [
+    [
+     25,
+     28
+    ],
+    [
+     25,
+     22
+    ]
+   ]
+  ],
+  "stake": [
+   0,
+   [
+    [
+     30,
+     16
+    ],
+    [
+     20,
+     15
+    ]
+   ]
+  ],
+  "staking": [
+   1,
+   [
+    [
+     30,
+     16
+    ],
+    [
+     20,
+     15
+    ]
+   ]
+  ],
+  "standard": [
+   0,
+   [
+    [
+     25,
+     36
+    ],
+    [
+     25,
+     34
+    ]
+   ]
+  ],
+  "start": [
+   16,
+   [
+    [
+     31,
+     4
+    ]
+   ]
+  ],
+  "started": [
+   16,
+   [
+    [
+     67,
+     42
+    ],
+    [
+     42,
+     2
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "state": [
+   0,
+   [
+    [
+     25,
+     29
+    ],
+    [
+     25,
+     26
+    ]
+   ]
+  ],
+  "stock": [
+   0,
+   [
+    [
+     28,
+     47
+    ],
+    [
+     22,
+     41
+    ]
+   ]
+  ],
+  "stocks": [
+   0,
+   [
+    [
+     31,
+     47
+    ]
+   ]
+  ],
+  "stop": [
+   0,
+   [
+    [
+     31,
+     15
+    ]
+   ]
+  ],
+  "storage": [
+   2,
+   [
+    [
+     28,
+     26
+    ],
+    [
+     22,
+     50
+    ]
+   ]
+  ],
+  "store": [
+   2,
+   [
+    [
+     31,
+     26
+    ]
+   ]
+  ],
+  "stored": [
+   8,
+   [
+    [
+     53,
+     50
+    ]
+   ]
+  ],
+  "switch": [
+   0,
+   [
+    [
+     31,
+     15
+    ]
+   ]
+  ],
+  "team": [
+   0,
+   [
+    [
+     31,
+     3
+    ]
+   ]
+  ],
+  "tell": [
+   16,
+   []
+  ],
+  "tenev": [
+   4,
+   [
+    [
+     31,
+     42
+    ]
+   ]
+  ],
+  "test": [
+   0,
+   [
+    [
+     32,
+     53
+    ]
+   ]
+  ],
+  "testnet": [
+   1,
+   [
+    [
+     47,
+     44
+    ],
+    [
+     22,
+     53
+    ]
+   ]
+  ],
+  "their": [
+   16,
+   []
+  ],
+  "thereium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "thereum": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "therium": [
+   1,
+   [
+    [
+     20,
+     43
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     53
+    ]
+   ]
+  ],
+  "they": [
+   16,
+   []
+  ],
+  "ticker": [
+   0,
+   [
+    [
+     31,
+     41
+    ]
+   ]
+  ],
+  "time": [
+   0,
+   [
+    [
+     31,
+     18
+    ]
+   ]
+  ],
+  "tip": [
+   2,
+   [
+    [
+     31,
+     13
+    ]
+   ]
+  ],
+  "today": [
+   64,
+   []
+  ],
+  "token": [
+   0,
+   [
+    [
+     24,
+     47
+    ],
+    [
+     21,
+     34
+    ],
+    [
+     17,
+     36
+    ],
+    [
+     17,
+     35
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     9,
+     45
+    ]
+   ]
+  ],
+  "tokenised": [
+   2,
+   [
+    [
+     32,
+     47
+    ]
+   ]
+  ],
+  "tokenized": [
+   2,
+   [
+    [
+     32,
+     47
+    ]
+   ]
+  ],
+  "tokens": [
+   0,
+   [
+    [
+     24,
+     47
+    ],
+    [
+     21,
+     34
+    ],
+    [
+     17,
+     36
+    ],
+    [
+     17,
+     35
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     9,
+     45
+    ]
+   ]
+  ],
+  "transaction": [
+   0,
+   [
+    [
+     21,
+     31
+    ],
+    [
+     19,
+     32
+    ],
+    [
+     19,
+     28
+    ],
+    [
+     19,
+     14
+    ],
+    [
+     19,
+     12
+    ]
+   ]
+  ],
+  "transactions": [
+   0,
+   [
+    [
+     25,
+     46
+    ],
+    [
+     25,
+     31
+    ]
+   ]
+  ],
+  "transfer": [
+   0,
+   [
+    [
+     31,
+     31
+    ]
+   ]
+  ],
+  "two": [
+   0,
+   [
+    [
+     31,
+     37
+    ]
+   ]
+  ],
+  "update": [
+   0,
+   [
+    [
+     31,
+     51
+    ]
+   ]
+  ],
+  "upgradable": [
+   10,
+   [
+    [
+     40,
+     25
+    ],
+    [
+     38,
+     51
+    ]
+   ]
+  ],
+  "upgrade": [
+   10,
+   [
+    [
+     40,
+     25
+    ],
+    [
+     38,
+     51
+    ]
+   ]
+  ],
+  "upgradeable": [
+   10,
+   [
+    [
+     40,
+     25
+    ],
+    [
+     38,
+     51
+    ]
+   ]
+  ],
+  "upgraded": [
+   10,
+   [
+    [
+     40,
+     25
+    ],
+    [
+     38,
+     51
+    ]
+   ]
+  ],
+  "upgrades": [
+   10,
+   [
+    [
+     40,
+     25
+    ],
+    [
+     38,
+     51
+    ]
+   ]
+  ],
+  "use": [
+   0,
+   [
+    [
+     31,
+     21
+    ]
+   ]
+  ],
+  "used": [
+   0,
+   [
+    [
+     31,
+     10
+    ]
+   ]
+  ],
+  "validator": [
+   1,
+   [
+    [
+     32,
+     16
+    ]
+   ]
+  ],
+  "validators": [
+   1,
+   [
+    [
+     32,
+     16
+    ]
+   ]
+  ],
+  "validity": [
+   1,
+   [
+    [
+     31,
+     38
+    ]
+   ]
+  ],
+  "virtual": [
+   0,
+   [
+    [
+     31,
+     19
+    ]
+   ]
+  ],
+  "vitalic": [
+   1,
+   [
+    [
+     42,
+     2
+    ],
+    [
+     31,
+     56
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     3
+    ]
+   ]
+  ],
+  "vitalick": [
+   1,
+   [
+    [
+     42,
+     2
+    ],
+    [
+     31,
+     56
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     3
+    ]
+   ]
+  ],
+  "vitalik": [
+   1,
+   [
+    [
+     42,
+     2
+    ],
+    [
+     31,
+     56
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     3
+    ]
+   ]
+  ],
+  "vitallik": [
+   1,
+   [
+    [
+     42,
+     2
+    ],
+    [
+     31,
+     56
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     3
+    ]
+   ]
+  ],
+  "vlad": [
+   0,
+   [
+    [
+     31,
+     42
+    ]
+   ]
+  ],
+  "voting": [
+   0,
+   [
+    [
+     31,
+     47
+    ]
+   ]
+  ],
+  "vs": [
+   0,
+   [
+    [
+     56,
+     55
+    ],
+    [
+     21,
+     10
+    ],
+    [
+     17,
+     43
+    ],
+    [
+     17,
+     38
+    ],
+    [
+     17,
+     35
+    ],
+    [
+     17,
+     26
+    ],
+    [
+     17,
+     17
+    ]
+   ]
+  ],
+  "vyper": [
+   2,
+   [
+    [
+     31,
+     22
+    ]
+   ]
+  ],
+  "wallet": [
+   2,
+   [
+    [
+     33,
+     30
+    ]
+   ]
+  ],
+  "wei": [
+   1,
+   [
+    [
+     33,
+     11
+    ]
+   ]
+  ],
+  "weight": [
+   0,
+   [
+    [
+     60,
+     50
+    ]
+   ]
+  ],
+  "weights": [
+   8,
+   [
+    [
+     53,
+     50
+    ]
+   ]
+  ],
+  "when": [
+   16,
+   [
+    [
+     43,
+     4
+    ],
+    [
+     17,
+     42
+    ],
+    [
+     4,
+     15
+    ]
+   ]
+  ],
+  "whitepaper": [
+   0,
+   [
+    [
+     31,
+     2
+    ]
+   ]
+  ],
+  "who": [
+   16,
+   []
+  ],
+  "wilcke": [
+   1,
+   [
+    [
+     31,
+     7
+    ]
+   ]
+  ],
+  "withdrawals": [
+   0,
+   [
+    [
+     31,
+     54
+    ]
+   ]
+  ],
+  "wood": [
+   1,
+   [
+    [
+     31,
+     5
+    ]
+   ]
+  ],
+  "work": [
+   0,
+   [
+    [
+     19,
+     43
+    ],
+    [
+     19,
+     31
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     19,
+     15
+    ],
+    [
+     19,
+     12
+    ]
+   ]
+  ],
+  "works": [
+   0,
+   [
+    [
+     2,
+     1
+    ]
+   ]
+  ],
+  "write": [
+   0,
+   [
+    [
+     31,
+     22
+    ]
+   ]
+  ],
+  "wrote": [
+   16,
+   [
+    [
+     31,
+     5
+    ]
+   ]
+  ],
+  "yellow": [
+   1,
+   [
+    [
+     32,
+     5
+    ]
+   ]
+  ],
+  "yourself": [
+   0,
+   [
+    [
+     31,
+     51
+    ]
+   ]
+  ],
+  "zero": [
+   0,
+   [
+    [
+     31,
+     38
+    ]
+   ]
+  ],
+  "zk": [
+   1,
+   [
+    [
+     32,
+     38
+    ]
+   ]
+  ]
+ }
+}
