@@ -6,7 +6,6 @@ old=here.parent/'v15'
 sys.path[:0]=[str(old),str(here.parent/'v16')]
 import live
 from live import *
-from contextlib import contextmanager
 assert __debug__ and CAP==500000000
 assert (Path.cwd()==here), 'Run in v17'
 os.environ['PAGES']='27'
@@ -75,7 +74,7 @@ class Packed(Node):
             import provider
             self.info['accounts']=provider.install(programs,table,self.a.m,self.ix)
     def issue(self,records,category,target=130):
-        assert all(len(v)<=2000000 for v in records)
+        assert records and all(len(v)<=2000000 for v in records)
         result=self.rpc.call(target,records,CAP)
         assert len(result)==len(records)
         self.stats[category]+=len(records)
@@ -210,7 +209,9 @@ def main():
     p.add_argument('--prompt')
     p.add_argument('--name',help='Save prompt and measurements under results')
     args=p.parse_args()
-    if args.name:assert args.name.isidentifier()
+    if args.name:
+        if not args.name.isidentifier():p.error('Use an identifier as the result name')
+        if (out/(args.name+'.json')).exists():p.error('Choose an unused name to preserve the existing record')
     torch.set_num_threads(1)
     tok=Tokenizer.from_file(str(cache/'tokenizer.json'))
     baseline=json.loads((here.parent/'v16/results/memo1.json').read_text())['runs']
@@ -218,6 +219,11 @@ def main():
     items=[(r['prompt'],r) for r in (baseline[0],japan)]
     if args.case!='both':items=items[0:1] if args.case=='math' else items[1:]
     if args.prompt is not None:items=[(args.prompt,None)]
+    for text,_ in items:
+        check=tok.encode(text,add_special_tokens=False).ids
+        n=len(check)+int(check[:1]!=[0])
+        if args.tokens<1 or n+args.tokens-1>32:
+            p.error('At most 32 processed positions including start token and previous outputs')
     with evm.anvil():
         begin=clock()
         node=Packed(Run(single=True),args.engine,args.profile)
