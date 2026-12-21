@@ -1,0 +1,9 @@
+[package]
+name = "k2-tiles"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+rayon = "1.12"
+tiny-keccak = {version = "2.0", features = ["keccak"]}
