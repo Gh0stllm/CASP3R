@@ -102,7 +102,8 @@ class Compiled(b.Standard):
         self.info.update(spec, contracts=codes, code=codes['128'])
         self.page_bound = self.chunk = 1
         start = clock()
-        stream = os.getenv('K2_STREAM') == '1'
+        stream = os.getenv('K2_STREAM') == '1' or not all(
+            (directory/name).is_file() for name in ('data.bin','hashes.bin'))
         hashes = provision(spec, stream)
         self.info.update(accounts=spec['tiles'], load_seconds=clock()-start, stream=stream)
         assert sha(hashes).hex() == spec['tile_hashes_sha256']
@@ -214,8 +215,8 @@ class Tuned(Compiled):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--case', choices=['math', 'japan', 'both', 'long'], default='both')
-    parser.add_argument('--schedule', choices=['compiled', 'shape', 'balanced'], default='compiled')
-    parser.add_argument('--groups', type=int, choices=range(1,161), default=12,
+    parser.add_argument('--schedule', choices=['compiled', 'shape', 'balanced'], default='balanced')
+    parser.add_argument('--groups', type=int, metavar='1-160', choices=range(1,161), default=12,
                         help='Maximum 64-row groups for the compiled schedule')
     parser.add_argument('--name', required=True)
     parser.add_argument('--batch', action='store_true', help='Batch HTTP transport for shape and balanced')
