@@ -1,0 +1,100 @@
+{
+  "prompt": "The native currency of Ethereum is",
+  "ids": [
+    0,
+    856,
+    18239,
+    15212,
+    329,
+    30981,
+    394
+  ],
+  "setup": 3.0400590000000003,
+  "first": 12.537894041000001,
+  "tokens": [
+    52185,
+    383,
+    2514
+  ],
+  "text": " Ether (ET",
+  "steps": [
+    {
+      "mode": "triple",
+      "ids": [
+        0,
+        856,
+        18239,
+        15212,
+        329,
+        30981
+      ],
+      "emitted": null,
+      "seconds": 8.241416040999999,
+      "audit_seconds": 0.20428162500000013,
+      "hashes": [
+        "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+        "483436bf94d45f966464fc1c9bdb9544deb656213e57331cbf0493ae32338082",
+        "31ebb9cbf736fe9df9c9a70157b3c550114d17f3ab227dbfdfe4bda8619beb7c",
+        "de89bcb7cf81d1f2d279192229513e5b9c522fd93c219f7473447c187a18244f",
+        "4b81d5d1a6350426857dccb9cd8a087c6af501c251a8c000e603615881c5d88e",
+        "e8a49536e7fcef4334b72299e386bd8080baabb4ed745686d1ef33dc4eafbb35"
+      ],
+      "feature_calls": 3024,
+      "projection_opcode_gas": 30230980875,
+      "fallback_rows": 3107,
+      "eligible_rows": 458752,
+      "products": 5284823040
+    },
+    {
+      "mode": "triple",
+      "ids": [
+        394
+      ],
+      "emitted": 52185,
+      "seconds": 4.296478000000002,
+      "audit_seconds": 0.046461166000000276,
+      "hashes": [
+        "1c18f538ad7dbb465cf7f629f5d830c4ac86c61d59464c8447561b9498d6e808"
+      ],
+      "feature_calls": 522,
+      "projection_opcode_gas": 16666763973,
+      "fallback_rows": 0,
+      "eligible_rows": 0,
+      "products": 979501056
+    },
+    {
+      "mode": "triple",
+      "ids": [
+        52185
+      ],
+      "emitted": 383,
+      "seconds": 4.473225292000002,
+      "audit_seconds": 0.0459395839999992,
+      "hashes": [
+        "9991b8a65985b1c7b87dbcef45525704eac5e0dc4da09b94d5024f49c40b1d23"
+      ],
+      "feature_calls": 522,
+      "projection_opcode_gas": 16666763973,
+      "fallback_rows": 0,
+      "eligible_rows": 0,
+      "products": 979501056
+    },
+    {
+      "mode": "triple",
+      "ids": [
+        383
+      ],
+      "emitted": 2514,
+      "seconds": 4.527725540999999,
+      "audit_seconds": 0.05070379200000019,
+      "hashes": [
+        "bccb648433a44588d5e4594fda85deb444416dd1dfe3d0a56c1751310e737986"
+      ],
+      "feature_calls": 522,
+      "projection_opcode_gas": 16666763973,
+      "fallback_rows": 0,
+      "eligible_rows": 0,
+      "products": 979501056
+    }
+  ]
+}

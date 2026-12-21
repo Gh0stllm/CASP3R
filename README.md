@@ -2,7 +2,7 @@
 
 # CASP3R by GH0ST
 
-[Chat](https://cas.arq.fyi/) · [Weight archive](https://github.com/Gh0stllm/CASP3R/releases) · [Architecture and transaction audit](audit/) · [Extensions](extensions/)
+[Chat](https://cas.arq.fyi/) · [Weight archive](https://github.com/Gh0stllm/CASP3R/releases) · [Architecture and transaction audit](audit/) · [Extensions](extensions/) · [Local K2 execution research](research/k2/)
 
 CASP3R is an experimental question-answering system for Ethereum. It combines learned routing, shared weights, token decoders, authored text and specialist programs. The route a prompt takes determines how its answer is produced.
 

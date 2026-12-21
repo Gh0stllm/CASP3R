@@ -1,0 +1,120 @@
+{
+  "chain": 31337,
+  "node": "revm 19.7.0, local v16 fixture",
+  "cap": 500000000,
+  "pages_per_call": 32,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "dictionary": "9041f7a446945fe5876206a5af0e58572c52d913d0cba88a10a5f5337f92a84b",
+  "code": "075ae0f80271064394f7e00c9528bb841daace09c61c5f479b43ed6795002d35",
+  "accounts": 87765,
+  "load_seconds": 0.9094647919999999,
+  "contracts": {
+    "128": "075ae0f80271064394f7e00c9528bb841daace09c61c5f479b43ed6795002d35",
+    "129": "9e2879a75f82100e0049c3aeccbd9aefbda0ef4697b5d9a9ed09248863e431ed",
+    "130": "d3f13eb1c02cfaaab03b8f3ec9c30687241a2aa774a269a4153d0287afca664b"
+  },
+  "fast": false,
+  "setup": 1.880213125,
+  "runs": [
+    {
+      "prompt": "<|begin_of_text|>17 + 28 =",
+      "tokens": [
+        222,
+        921
+      ],
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            717,
+            1085,
+            222,
+            813,
+            468
+          ],
+          "emitted": 222,
+          "seconds": 60.649787,
+          "audit_seconds": 0.3008355409999979,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "80f3a3b59122ad240cd7f12f5ab79c7c43ac0f8ba8781d0e8b6ab02865e808c0",
+            "6644c77814538d47270f9fe9ec2baebb37e804dd77db23d92f2a3c6ff573ebbe",
+            "4fd9b0d0fb1ab39e3c68ee2ce860e3a302ecce4734f7e5dfb2eac5b3d3e3d4fc",
+            "c7d86b701bddd4c2bca6d817be75f4672194698eca0c0b4a5ad66c7bf8fd4ef0",
+            "33b847328e351ec0e7d78e7a52440240fab354b1529dcc70f71a28d9b55d69e1"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "matrix_calls": 866,
+          "pages": 22476,
+          "gas_inside": 191391625812,
+          "max_inside": 274442034,
+          "over_50m": 865,
+          "input_bytes": 41152200,
+          "output_bytes": 46179520,
+          "eth_calls": 1304,
+          "http_posts": 452,
+          "evm_gas": 200761434573,
+          "peak": 275567497,
+          "io_bytes": 472707660,
+          "fused_products": 0
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 921,
+          "seconds": 32.412586375000004,
+          "audit_seconds": 0.061470624999998336,
+          "hashes": [
+            "0e0e1998c2c7668a8c384154aa9ce17c3e495c1208d1e51337e89a971ce335d3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "matrix_calls": 306,
+          "pages": 8028,
+          "gas_inside": 68377568420,
+          "max_inside": 274442034,
+          "over_50m": 305,
+          "input_bytes": 14370312,
+          "output_bytes": 16765632,
+          "eth_calls": 520,
+          "http_posts": 312,
+          "evm_gas": 70278293840,
+          "peak": 275269951,
+          "io_bytes": 115842004,
+          "fused_products": 0
+        }
+      ],
+      "answer": " 45",
+      "wall_seconds": 93.425723958
+    }
+  ],
+  "checks": [
+    {
+      "input": "4de2ca4e90e7b60c2208659b5e45566ee81717cee74c4a6ce6ab78f7baba2b9f",
+      "status": 0,
+      "gas": 220087611,
+      "words": 3145728,
+      "result": "6216ea322b9e08b56ec1bb377718db939b86e3c7244fdd27513d920951d258df"
+    },
+    {
+      "input": "8746fc4225b497cc9191fdc23004bfe903ab01e2887c99ae396c562f656b8af6",
+      "status": 0,
+      "gas": 220265524,
+      "words": 3145728,
+      "result": "2c8ca66fcf465c402cbce5d43d6b13a6455cbbeb76d0e71d02d9be67975a2514"
+    },
+    {
+      "input": "7b8926dc0007c4c3bd780ce239230d4a2552252c1515b98cb31e9186c46b1a5f",
+      "status": 0,
+      "gas": 275983855,
+      "words": 3932160,
+      "result": "5d288ffaa6fdc47dd7189dee30b3e07246c1a13399032ab62928e61e1cc69147"
+    }
+  ]
+}
