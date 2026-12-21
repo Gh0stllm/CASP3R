@@ -1,0 +1,60 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "coefficients": 1006080,
+  "tests": {
+    "raw": {
+      "n": 1078198272,
+      "zero_error": 0,
+      "bits": 10.509606379293906,
+      "sign_one": 538681399
+    },
+    "row": {
+      "n": 1078198272,
+      "zero_error": 1041897,
+      "bits": 10.505406833479235,
+      "sign_one": 538681399
+    },
+    "column": {
+      "n": 1078198272,
+      "zero_error": 1008616,
+      "bits": 10.52775273177357,
+      "sign_one": 538681399
+    },
+    "additive": {
+      "n": 1078198272,
+      "zero_error": 1034183,
+      "bits": 10.496995493188027,
+      "sign_one": 538681399
+    },
+    "left_raw": {
+      "n": 1077611008,
+      "zero_error": 0,
+      "bits": 10.509611768040974,
+      "sign_one": 538386257
+    },
+    "left_xor": {
+      "n": 1077611008,
+      "zero_error": 998038,
+      "bits": 11.115459629646361,
+      "sign_one": 538959572
+    },
+    "previous_layer_raw": {
+      "n": 849346560,
+      "zero_error": 0,
+      "bits": 10.495493182944793,
+      "sign_one": 424887331
+    },
+    "previous_layer_xor": {
+      "n": 849346560,
+      "zero_error": 757856,
+      "bits": 11.120747319168466,
+      "sign_one": 424453392
+    },
+    "previous_layer_delta": {
+      "n": 849346560,
+      "zero_error": 757856,
+      "bits": 11.199371815050071,
+      "sign_one": 424453392
+    }
+  }
+}
