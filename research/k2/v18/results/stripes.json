@@ -1,0 +1,127 @@
+{
+  "chain": 31337,
+  "node": "anvil/v1.8.5",
+  "cap": 500000000,
+  "pages_per_call": 12,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "root": "61eee3374f2ff3c8e551550c13dcf26abf9de3d1cef1458fe46dd245ded8a946",
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "dictionary": "20c150e3eeb9f94f71b301af86db8df42bb2f8cfc23a877206df28a0a4a08dfd",
+  "code": "cb1320be4152956e37e9acd57241f80ceb1fbfec740106d9fa39136d9cc6649f",
+  "original_root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "table": "20c150e3eeb9f94f71b301af86db8df42bb2f8cfc23a877206df28a0a4a08dfd",
+  "table_bytes": 54256,
+  "values": 6782,
+  "weights": 979501056,
+  "weight_bytes": 1959002112,
+  "pages": 8028,
+  "stripe": 8,
+  "base": 1024,
+  "contracts": {
+    "128": "cb1320be4152956e37e9acd57241f80ceb1fbfec740106d9fa39136d9cc6649f",
+    "129": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "130": "a0c296c990374717d8f05f8e45ba0f4fa3de9580ca83467ff5bb2ad18a9378b8"
+  },
+  "accounts": 87743,
+  "load_seconds": 11.5113065,
+  "engine": "anvil",
+  "profile": "wide",
+  "pages_per_child": 12,
+  "memo_pages": false,
+  "setup": 12.339479666,
+  "start": "0x3",
+  "runs": [
+    {
+      "prompt": "<|begin_of_text|>17 + 28 =",
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            717,
+            1085,
+            222,
+            813,
+            468
+          ],
+          "emitted": 222,
+          "seconds": 34.276065667000005,
+          "audit_seconds": 0.15948045900000096,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "80f3a3b59122ad240cd7f12f5ab79c7c43ac0f8ba8781d0e8b6ab02865e808c0",
+            "6644c77814538d47270f9fe9ec2baebb37e804dd77db23d92f2a3c6ff573ebbe",
+            "4fd9b0d0fb1ab39e3c68ee2ce860e3a302ecce4734f7e5dfb2eac5b3d3e3d4fc",
+            "c7d86b701bddd4c2bca6d817be75f4672194698eca0c0b4a5ad66c7bf8fd4ef0",
+            "33b847328e351ec0e7d78e7a52440240fab354b1529dcc70f71a28d9b55d69e1"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 2251,
+          "projection_reads": 2251,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 248477259,
+          "gas_inside": 148654479688,
+          "eth_calls": 2450,
+          "http_posts": 2450
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 921,
+          "seconds": 15.828486417,
+          "audit_seconds": 0.03487137499999449,
+          "hashes": [
+            "0e0e1998c2c7668a8c384154aa9ce17c3e495c1208d1e51337e89a971ce335d3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 795,
+          "projection_reads": 795,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 69762667,
+          "gas_inside": 53082329432,
+          "eth_calls": 994,
+          "http_posts": 994
+        }
+      ],
+      "tokens": [
+        222,
+        921
+      ],
+      "answer": " 45",
+      "wall_seconds": 50.304740374999994,
+      "first_wall": 34.440355583
+    }
+  ],
+  "checks": [
+    {
+      "key": "model.layers.0.mlp.gate_proj",
+      "pages": 12,
+      "gas": 79125824,
+      "result": "5eeda3f137e1fc3d60074f83fd9d84b6eaee1206a01eac40a4e409c852da9d0c",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.17.self_attn.o_proj",
+      "pages": 12,
+      "gas": 79426584,
+      "result": "d820d32acd3ef0cc4b7f4879b6b248aa46fe1afbeb2fea09e2bb6ad596507d71",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.27.mlp.down_proj",
+      "pages": 12,
+      "gas": 81332687,
+      "result": "2e231edfe38a2cbb2b3fa0a6147abed40368b0327101451a79aa6e542b50be1c",
+      "tamper_reverted": true
+    }
+  ],
+  "end": "0x3"
+}

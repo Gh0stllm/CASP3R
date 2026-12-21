@@ -1,6 +1,6 @@
 """Only unmodified Anvil, with the v17 Vector contract and standard EVM bytecode."""
 from pathlib import Path
-import argparse, os, sys, json, contextlib
+import argparse, os, sys, json
 import layout
 from layout import here, directory
 previous=here.parent/'v17'
@@ -42,9 +42,16 @@ def provision(table,ix):
     return accounts
 
 class Standard(run.Packed):
-    def __init__(self,a,pages):
+    def __init__(self,a,pages,mode,balance=False):
+        self.balance=balance
+        self.kernel=mode
         self.pages=pages
-        super().__init__(a,'anvil','wide')
+        try:
+            super().__init__(a,'anvil','wide')
+        finally:
+            os.chdir(here)
+        self.info['cap']=run.CAP
+        self.info['balance']=self.balance
     def prime(self,unused):
         spec=json.loads((here/'results/layout.json').read_text())
         assert spec['checkpoint']==self.info['checkpoint'] and spec['original_root']==self.info['root']
@@ -64,6 +71,10 @@ class Standard(run.Packed):
         assert self.selmat.hex() in stripes['methodIdentifiers'].values()
         programs={128:stripes['deployedBytecode']['object'],129:evm.rpc('eth_getCode',addr,'latest'),
                   130:artifact(previous,'Pack')['deployedBytecode']['object']}
+        if self.kernel=='scheduled':
+            from schedule import scheduled
+            programs[128]='0x'+scheduled(bytes.fromhex(programs[128][2:])).hex()
+        self.info['kernel']=self.kernel
         hashes={}
         for n,code in programs.items():
             assert len(code)<=2+24576*2
@@ -81,10 +92,34 @@ class Standard(run.Packed):
         y=super().layer(i,x)
         if (i+1)%7==0:print('layer',i+1,round(clock()-self.started,3),flush=True)
         return y
-    def group(self,keys,v):
-        # Keep parallelism for small matrices. Never change layer or row coverage.
-        if self.pages==0:raise ValueError('invalid pages')
-        super().group(keys,v)
+    def prepare(self,key,v):
+        if not self.balance:
+            yield from super().prepare(key,v)
+            return
+        # Avoid leaving a large final call on a single worker. Keep the
+        # original order and use only complete pages, except the final tail.
+        if key.endswith('.q_proj'):n=13 if len(v)>2 else 6
+        elif key.endswith('.o_proj'):n=9 if len(v)>2 else 3
+        elif key.endswith('.down_proj'):n=22 if len(v)>2 else 8
+        elif key.endswith(('.up_proj','.gate_proj')):n=22 if len(v)>2 else 16
+        elif key=='lm_head':n=30
+        else:n=7
+        self.chunk=min(n,self.pages)
+        try:yield from super().prepare(key,v)
+        finally:self.chunk=self.pages
+
+    def rpc_features(self,msgs,d):
+        if run.CAP==500_000_000:return super().rpc_features(msgs,d)
+        # Bound fan-in for attention and gating without omitting any messages.
+        n=8 if d!=256 else max(1,min(8,64//(max(map(len,msgs))//1536)))
+        parts=[run.record(m,64+32*d) for m in msgs]
+        self.d['calls']+=len(parts)
+        packets=[b'\x02'+b''.join(parts[j:j+n]) for j in range(0,len(parts),n)]
+        b=b''.join(self.issue(packets,'feature_reads'))
+        assert len(b)==len(parts)*16*d
+        a=np.frombuffer(b,dtype='>i8').reshape(len(msgs),d,2)
+        vals=a[:,:,0]+(a[:,:,1]<0)+np.ldexp(a[:,:,1].astype('float64'),-64)
+        return torch.from_numpy(vals.astype('float32'))
 
 def controls(node):
     rng=np.random.default_rng(18)
@@ -94,14 +129,14 @@ def controls(node):
         v=rng.integers(1-2**61,2**61,(2,c),dtype='<i8')
         v[0,:3]=[1-2**61,0,2**61-1]
         _,_,rows,pages,msg=next(node.prepare(k,v))
-        raw=node.rpc.call(128,[msg])[0]
+        raw=node.rpc.call(128,[msg],run.CAP)[0]
         assert len(raw)==96+32*rows
         arr=node.a.tensor(k).numpy()
         for j in (0,1,rows//2,rows-1):
             vals=[sum(int(float(a)*2**45)*int(b) for a,b in zip(arr[j],lane)) for lane in v]
             assert int.from_bytes(raw[96+32*j:128+32*j],'big')==(vals[0]+(vals[1]<<128))%2**256
         bad=bytearray(msg);bad[196]^=1
-        try:evm.rpc('eth_call',dict(to=slot(128),gas=hex(CAP),data='0x'+bad.hex()),'latest')
+        try:evm.rpc('eth_call',dict(to=slot(128),gas=hex(run.CAP),data='0x'+bad.hex()),'latest')
         except RuntimeError as e:assert 'revert' in str(e).lower()
         else:raise AssertionError('bad proof accepted')
         checks.append(dict(key=k,pages=pages,gas=int.from_bytes(raw[32:64],'big'),result=sha(raw).hex(),tamper_reverted=True))
@@ -113,15 +148,19 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('--case',choices=['math','japan','both'],default='math')
     p.add_argument('--pages',type=int,choices=range(1,33),default=12)
+    p.add_argument('--cap',choices=[50,500],type=int,default=500,help='Per-call limit in millions of gas')
+    p.add_argument('--kernel',choices=['stripes','scheduled'],default='stripes')
+    p.add_argument('--balance',action='store_true')
     p.add_argument('--name',required=True)
     args=p.parse_args()
     if not args.name.isidentifier() or Path('results',args.name+'.json').exists():p.error('Use an unused record name')
+    run.CAP=args.cap*1_000_000
     torch.set_num_threads(1)
     tok=Tokenizer.from_file(str(cache/'tokenizer.json'))
     refs=json.loads((here.parent/'v15/results/rpc.json').read_text())['runs']
     with evm.anvil():
         begin=clock()
-        node=Standard(Run(single=True),args.pages)
+        node=Standard(Run(single=True),args.pages,args.kernel,args.balance)
         try:
             info=node.info
             block=evm.rpc('eth_blockNumber')
