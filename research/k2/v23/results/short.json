@@ -1,0 +1,165 @@
+{
+  "programs": [
+    "b8d60ab5d6dcbc6909ac630adc26ee13aa8d6a5a3eadb928e4695cc77fd69ecd",
+    "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "4b61e5bbc251c7a7a3f0226bd75521e4f7a5369b919670dcd801af420ad38194"
+  ],
+  "accounts": 67171,
+  "catalog": "6bcf4fbcbcb5c66ef34b18ffdec471884ffdd0966095290868b743d6cb92aab5",
+  "backend": "custom revm 19.7.0, in-process",
+  "setup": 2.4773875,
+  "runs": [
+    {
+      "ids": [
+        0,
+        856,
+        7030,
+        329,
+        7642,
+        394
+      ],
+      "tokens": [
+        31028,
+        13
+      ],
+      "states": "eeee932f95e47158b8c2a552e6a319235bc67b2bbdfde5e95f488f0858292295",
+      "logits": "f737b573489e4934a1efdeb2b200879fadba87bf04c6e4c32f7a9ab39c8732de",
+      "seconds": 11.559368208000002,
+      "inner_gas": 234518677260,
+      "last_position_gas": 59399804559,
+      "accelerated": 3720609792,
+      "completed_seconds": [
+        3.510713333,
+        6.474180583,
+        9.552324333,
+        11.557890417
+      ],
+      "decode_mean": 2.005566084
+    },
+    {
+      "ids": [
+        0,
+        717,
+        1085,
+        222,
+        813,
+        468
+      ],
+      "tokens": [
+        222,
+        921
+      ],
+      "states": "168e1441061bfaf4b02131a6a03b5c9798af3971e4fbc4cd3c76b7960a9d3be9",
+      "logits": "f8295a5f2c67b7719e86d0d608826eccade1a361481f32c645e7dedc8d9582bf",
+      "seconds": 10.811007707999998,
+      "inner_gas": 234526045690,
+      "last_position_gas": 59399715552,
+      "accelerated": 3720609792,
+      "completed_seconds": [
+        2.860725208,
+        5.803632208,
+        8.87689275,
+        10.80985225
+      ],
+      "decode_mean": 1.9329595000000008
+    }
+  ],
+  "controls": [
+    {
+      "width": 1536,
+      "mode": "one",
+      "status": 0,
+      "gas": 47580939,
+      "accelerated": 786432,
+      "sha256": "029938a8d5f23b0b8d6b87227514da05dbed4403b9dee545ebcd0b70c1a85297"
+    },
+    {
+      "width": 1536,
+      "mode": "pair",
+      "status": 0,
+      "gas": 48334984,
+      "accelerated": 786432,
+      "sha256": "a679eec85fc4b1e761f0cf5c154686d56a40633680eed1a725b55d5e8398625f"
+    },
+    {
+      "width": 1536,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 95468649,
+      "accelerated": 0,
+      "sha256": "aad3161ec87f01d10fcce62daa69ff2ff3f2a5dc3911a6a056b9dacf78960448"
+    },
+    {
+      "width": 1536,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 98304,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "width": 2048,
+      "mode": "one",
+      "status": 0,
+      "gas": 194072029,
+      "accelerated": 3145728,
+      "sha256": "d52e9949ea6108a2637e4adb1e03afe7efb4648e19aa51a799f6ab02c383a886"
+    },
+    {
+      "width": 2048,
+      "mode": "pair",
+      "status": 0,
+      "gas": 195345848,
+      "accelerated": 3145728,
+      "sha256": "ebcf5ee5c8533d8e13d415111677b088ed9f93d63846e89e01b1aba1325bb124"
+    },
+    {
+      "width": 2048,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 388292508,
+      "accelerated": 0,
+      "sha256": "40c8fa2aafe3ca9a98ca0aeab1b0b6f2626920d402a68ca7d1412a27246edc4d"
+    },
+    {
+      "width": 2048,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 131072,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "width": 5120,
+      "mode": "one",
+      "status": 0,
+      "gas": 482999927,
+      "accelerated": 7864320,
+      "sha256": "e6d5992ae8f1d8a762391268294445b047343c3bd70de7e103e8ac87218af86c"
+    },
+    {
+      "width": 5120,
+      "mode": "pair",
+      "status": 0,
+      "gas": 485650998,
+      "accelerated": 7864320,
+      "sha256": "337aba86cac1864471d76161ae18955e9f31c2294fedb271735bc7ab0aed8ab1"
+    },
+    {
+      "width": 5120,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 966673035,
+      "accelerated": 0,
+      "sha256": "c8184c4877ed0bac9e0a5bf85243a813d6ba070f60a1d95ebc0f4b5f01e1c174"
+    },
+    {
+      "width": 5120,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 122880,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
