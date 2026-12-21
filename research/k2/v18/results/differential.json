@@ -1,0 +1,72 @@
+[
+  {
+    "index": 0,
+    "width": 1536,
+    "rows": 80,
+    "output": "9890491fff4ef4f5acb221809216a29edcced1692db511d4f4a8e3ea168ed2cb",
+    "gas": [
+      7627284,
+      6745428
+    ]
+  },
+  {
+    "index": 803,
+    "width": 1536,
+    "rows": 16,
+    "output": "e3cf099dee258a69bea4d5a6c5ebf501a6bac41293076357bbbc66cda7c442d2",
+    "gas": [
+      2083290,
+      1901850
+    ]
+  },
+  {
+    "index": 804,
+    "width": 5120,
+    "rows": 24,
+    "output": "f31e256c2a0b61828c800fc276d0be7c7a99b1b24a6909e567fe88b45c135420",
+    "gas": [
+      8795810,
+      7899170
+    ]
+  },
+  {
+    "index": 1002,
+    "width": 1536,
+    "rows": 32,
+    "output": "5ff0913d3f6a021944c3b7a9abff90704511955986dd216b7abe15502dcb7c63",
+    "gas": [
+      3455224,
+      3098680
+    ]
+  },
+  {
+    "index": 1003,
+    "width": 2048,
+    "rows": 60,
+    "output": "c04db8bc32c7f1ac971d1ef722ff7a20d2ed9bfd67197fea0499d43f2e9fe3e2",
+    "gas": [
+      7790398,
+      6906430
+    ]
+  },
+  {
+    "index": 1028,
+    "width": 2048,
+    "rows": 36,
+    "output": "f21a1cd57fedf1b1fbf917f1881b3ed7b3446691989a52c4d9d5faca8822c822",
+    "gas": [
+      4994040,
+      4460280
+    ]
+  },
+  {
+    "index": 1054,
+    "width": 1536,
+    "rows": 48,
+    "output": "2586f1000957f4ed478a3c433b3b1a7b17feeb832795fb53fe610c05ab7e70b5",
+    "gas": [
+      4836507,
+      4304859
+    ]
+  }
+]

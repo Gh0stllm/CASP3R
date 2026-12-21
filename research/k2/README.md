@@ -5,6 +5,7 @@ These are local, read-only experiments using the IFM K2-Horizon-0.9B checkpoint.
 | Experiment | Read calls for two tokens | First token | Second token |
 | --- | ---: | ---: | ---: |
 | [v15 on Anvil](v15/) | 6,610 | 45.69–54.41 s | 23.50–31.58 s |
+| [v18 scheduled on Anvil](v18/) | 3,444 | 31.62–37.93 s | 14.84–19.17 s |
 | [v16 custom revm](v16/) | 1,824 | 5.50–5.78 s | 2.20–2.21 s |
 | [v16 with immutable page cache](v16/#faster-first-token-on-macos) | 1,824 | 4.74–4.92 s | 1.91–2.05 s |
 | [v17 tight, custom revm](v17/) | 1,100 | 4.87–5.46 s | 1.57–1.62 s |
@@ -13,4 +14,6 @@ For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results 
 
 [v17](v17/) cuts the two-token read count by another 39.7% from v16. Its eight-token replay used 3,560 reads and took 18.23 s overall, including audits after setup. First-token wall time for this run was 5.17 s. The custom accelerator is required for these timings. See the [stock Anvil comparison](v17/#standard-evm-control) for the much slower results on ordinary bytecode dispatch.
 
-Start with the [v17 results and replay instructions](v17/). The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. Both paths use a host to orchestrate calls and maintain conversation state. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
+[v18](v18/) returns to unmodified Anvil. With a 12-page limit it used 47.9% fewer read calls and 34.25% less gas inside the projection routines than v15. The model steps took 46.46 s for arithmetic and 57.10 s for Japan across two generated tokens. The five-second target remains open for this backend.
+
+Start with the [v18 results and replay instructions](v18/) for standard EVM execution or [v17](v17/) for the customized interpreter. The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. Both paths use a host to orchestrate calls and maintain conversation state. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
