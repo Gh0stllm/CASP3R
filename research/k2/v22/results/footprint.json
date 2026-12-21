@@ -1,0 +1,111 @@
+{
+  "byte_count": 7002976135,
+  "pages": 329982,
+  "estimated_creation_gas": 1529711457703,
+  "peak_gas": 5158881,
+  "samples": [
+    {
+      "name": "peak",
+      "bytes": 23662,
+      "sha256": "b1fa594126c397fc3ab120193e2370053dd1eec65e9570f7976a5e9938dd69c7",
+      "local_creation_gas": 5158881
+    },
+    {
+      "name": "tile_0",
+      "bytes": 21341,
+      "sha256": "095bc6b6e03bab5006534aa967b46d2d522bae738d1ba8cd521b73a2eaeeace8",
+      "local_creation_gas": 4660674
+    },
+    {
+      "name": "tile_1",
+      "bytes": 21253,
+      "sha256": "84a6ae314e9977f6aea25274f49562b48296d060701c16e07b555e1504d74219",
+      "local_creation_gas": 4642483
+    },
+    {
+      "name": "tile_40000",
+      "bytes": 21374,
+      "sha256": "becaaf74db4cfaa961e0c20a09d092a449337ee8a64f9814d95a10304ff0aba8",
+      "local_creation_gas": 4668497
+    },
+    {
+      "name": "tile_80000",
+      "bytes": 21341,
+      "sha256": "ed6830cf44e4e5ca4b6038c17ff78c9b68a57d638aa8e3d08f8c715aef67fb0f",
+      "local_creation_gas": 4661226
+    },
+    {
+      "name": "tile_120000",
+      "bytes": 21462,
+      "sha256": "c44a607fce56088465fc386f9095d183401fab8afd0bdfcd3169f5b81a1c61ab",
+      "local_creation_gas": 4687751
+    },
+    {
+      "name": "tile_160000",
+      "bytes": 21209,
+      "sha256": "bac06749787d83e7eac513a1e325f2bdbdb3cc8a050dceb95d5273bd5e6c79aa",
+      "local_creation_gas": 4632420
+    },
+    {
+      "name": "tile_200000",
+      "bytes": 21363,
+      "sha256": "f492372ca1032c2537d0cc54fe20a7f39e14e89a47bfdf890aab2d724e7930c0",
+      "local_creation_gas": 4664847
+    },
+    {
+      "name": "tile_240000",
+      "bytes": 21319,
+      "sha256": "fff7af7184880284eeb8332a4830e895b686cc93e64cdbb6f3b87648969578ac",
+      "local_creation_gas": 4656112
+    },
+    {
+      "name": "tile_280000",
+      "bytes": 21385,
+      "sha256": "01d14e97bedbba2364e3687716fd831e51fcad6b1f68aaf0464237bf25aee11a",
+      "local_creation_gas": 4670738
+    },
+    {
+      "name": "tile_320000",
+      "bytes": 21264,
+      "sha256": "c940082c83b0a663459a4e2c194414e06f323918a74f081cd0c18a2bbccf3c16",
+      "local_creation_gas": 4645123
+    },
+    {
+      "name": "tile_320639",
+      "bytes": 21418,
+      "sha256": "04ea5570ec742dd6ba687b46f0dcb0f6fa9c2e722f514d77bee8985679433d96",
+      "local_creation_gas": 4676832
+    },
+    {
+      "name": "data_0x302",
+      "bytes": 18625,
+      "sha256": "1090303ac7ed953980cecfe01ba6b25a3ee31ae28a8ed92f0847b0ad2354f00f",
+      "local_creation_gas": 3879075
+    },
+    {
+      "name": "data_0x303",
+      "bytes": 1537,
+      "sha256": "9f250e5840f29686f7095e80cc3cff0324da059dd3def993135532d191e6113f",
+      "local_creation_gas": 370192
+    },
+    {
+      "name": "data_0x300",
+      "bytes": 21505,
+      "sha256": "4ab6bb6afa28d63cd67bdad82994293a9090f564befbe1189f1fcf9b53aa79d9",
+      "local_creation_gas": 4703960
+    },
+    {
+      "name": "data_0x301",
+      "bytes": 4097,
+      "sha256": "9b6b05f1fbc131e9154d20deea071bcccecce4cc3c69a908e70f5bf0e17579ab",
+      "local_creation_gas": 938952
+    },
+    {
+      "name": "data_0x304",
+      "bytes": 9633,
+      "sha256": "e1838173cea6deb0a75f271b90687be1437e773ae904a957eae7441c24bb0bd2",
+      "local_creation_gas": 2067198
+    }
+  ],
+  "catalog": "b70ad37fde89c1fd300f2384d2254ebdb99c11bc8afac83cc39b1f1274423ddc"
+}
