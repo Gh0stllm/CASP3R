@@ -1,0 +1,79 @@
+{
+  "catalog": "6bcf4fbcbcb5c66ef34b18ffdec471884ffdd0966095290868b743d6cb92aab5",
+  "aux_bytes": 198831326,
+  "aux_accounts": 9342,
+  "parameters": 1078285824,
+  "vector": {
+    "code_bytes": 2568,
+    "runtime_sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "gas": 609665
+  },
+  "kernel": {
+    "code_bytes": 2798,
+    "runtime_sha256": "b8d60ab5d6dcbc6909ac630adc26ee13aa8d6a5a3eadb928e4695cc77fd69ecd",
+    "gas": 657867
+  },
+  "model": {
+    "code_bytes": 8833,
+    "runtime_sha256": "4b61e5bbc251c7a7a3f0226bd75521e4f7a5369b919670dcd801af420ad38194",
+    "gas": 1978455
+  },
+  "block": "0x3",
+  "chain": 31337,
+  "cap": 900000000000,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "setup": 9.575047375,
+  "node": "anvil/v1.8.5",
+  "parallel": true,
+  "probes": 9,
+  "tamper": 3,
+  "runs": [
+    {
+      "tokens": [
+        31028,
+        13
+      ],
+      "states": "eeee932f95e47158b8c2a552e6a319235bc67b2bbdfde5e95f488f0858292295",
+      "logits": "f737b573489e4934a1efdeb2b200879fadba87bf04c6e4c32f7a9ab39c8732de",
+      "inner_gas": 234518677260,
+      "last_position_gas": 59399804559,
+      "seconds": 260.28359608299996,
+      "calldata_bytes": 292,
+      "result_bytes": 256,
+      "eth_calls": 1,
+      "ids": [
+        0,
+        856,
+        7030,
+        329,
+        7642,
+        394
+      ],
+      "answer": " Tokyo,"
+    },
+    {
+      "tokens": [
+        222,
+        921
+      ],
+      "states": "168e1441061bfaf4b02131a6a03b5c9798af3971e4fbc4cd3c76b7960a9d3be9",
+      "logits": "f8295a5f2c67b7719e86d0d608826eccade1a361481f32c645e7dedc8d9582bf",
+      "inner_gas": 234526045690,
+      "last_position_gas": 59399715552,
+      "seconds": 260.283605042,
+      "calldata_bytes": 292,
+      "result_bytes": 256,
+      "eth_calls": 1,
+      "ids": [
+        0,
+        717,
+        1085,
+        222,
+        813,
+        468
+      ],
+      "answer": " 45"
+    }
+  ],
+  "wall_seconds": 260.37821049999997
+}

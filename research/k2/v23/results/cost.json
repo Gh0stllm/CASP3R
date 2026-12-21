@@ -1,0 +1,173 @@
+{
+  "est_page_gas": 353355582975,
+  "size": 1617651668,
+  "catalog": "6bcf4fbcbcb5c66ef34b18ffdec471884ffdd0966095290868b743d6cb92aab5",
+  "parts": {
+    "0x200": {
+      "pages": 3,
+      "gas": 11537056,
+      "size": 54267
+    },
+    "0x205": {
+      "pages": 1,
+      "gas": 4006332,
+      "size": 18913
+    },
+    "0x100": {
+      "pages": 57822,
+      "gas": 309854997090,
+      "size": 1418747162
+    },
+    "0x302": {
+      "pages": 57,
+      "gas": 221739435,
+      "size": 1061625
+    },
+    "0x303": {
+      "pages": 32,
+      "gas": 11946680,
+      "size": 49184
+    },
+    "0x300": {
+      "pages": 9180,
+      "gas": 43181699376,
+      "size": 197415900
+    },
+    "0x301": {
+      "pages": 72,
+      "gas": 67593972,
+      "size": 294984
+    },
+    "0x304": {
+      "pages": 1,
+      "gas": 2063034,
+      "size": 9633
+    }
+  },
+  "reduction": 0.7690051148517872,
+  "gas_reduction": 0.7690050753064271,
+  "sample_receipts": [
+    {
+      "label": "0x200",
+      "size": 24576,
+      "gas": 5192466,
+      "sha256": "eb1c3ec72b4d4027a8c1a062c658d3faafa2da49b5e2933db42a7a7ec25282d2"
+    },
+    {
+      "label": "max",
+      "size": 24576,
+      "gas": 5368026,
+      "sha256": "59d3e2cf96116757251fc7c4caa4ae7aeb86fd48138e933122eb5e0ce0e1b99b"
+    },
+    {
+      "label": "0x205",
+      "size": 18913,
+      "gas": 4006332,
+      "sha256": "7b0b07aa2d0dc4588fe380fe3d4771ab6b1df886a7ef69ed4f18ee63b7044a4a"
+    },
+    {
+      "label": "0x100",
+      "size": 24576,
+      "gas": 5367258,
+      "sha256": "8253072efa5ec424f078145dff56dff924e94d17e2b6cc3d2ec8287e78d1dcc0"
+    },
+    {
+      "label": "16780500",
+      "size": 24576,
+      "gas": 5367042,
+      "sha256": "a4711e8915eb702445f7501987356c155413251d86ac9c9164e8e68a76e6edc3"
+    },
+    {
+      "label": "16786000",
+      "size": 24576,
+      "gas": 5367474,
+      "sha256": "24a363febc00fe3986a15455776bff09dad491e42ac8229d6931b1de4bf7c576"
+    },
+    {
+      "label": "16791500",
+      "size": 24576,
+      "gas": 5367354,
+      "sha256": "e1bc3f3ef7e431065a2d6f075e2f9f01a063f6fac925246e1ce2d1cd0852eafa"
+    },
+    {
+      "label": "16797000",
+      "size": 24576,
+      "gas": 5367342,
+      "sha256": "5c9b81a604c31db465765deb690e7d9d9b684f02c1e1ffda79c16094c0d20f1f"
+    },
+    {
+      "label": "16802500",
+      "size": 24576,
+      "gas": 5367138,
+      "sha256": "a1e4f8e6a4aca9f2e715d9598a2e3c3803aefa224c4f23c2e7e572db5d27d035"
+    },
+    {
+      "label": "16808000",
+      "size": 24576,
+      "gas": 5367150,
+      "sha256": "180a00f1f59696c86ab7a58c65f944cf27fb8fa7f8945e304fb9b048d7cce8e7"
+    },
+    {
+      "label": "16813500",
+      "size": 24576,
+      "gas": 5367366,
+      "sha256": "eab7183199e9ec9f7ff9db0135a5f2fdcb5c3999a017ffa80ae3f3f5884effc3"
+    },
+    {
+      "label": "16819000",
+      "size": 24576,
+      "gas": 5367546,
+      "sha256": "f4e429c85a0fa18016c61df2bd4567b439753478798aa9fce76c57db53c3e08c"
+    },
+    {
+      "label": "16824500",
+      "size": 24576,
+      "gas": 5367678,
+      "sha256": "8639d72f081d35e4a11f57dc551373975a41780a83f815e5df4a68d8a7a9d45b"
+    },
+    {
+      "label": "16830000",
+      "size": 24576,
+      "gas": 5367222,
+      "sha256": "23c7ed5989b702c92c4ddc4208b97ab93d08477cba443d5bc21e25d9a4fb43ed"
+    },
+    {
+      "label": "0x302",
+      "size": 18625,
+      "gas": 3879075,
+      "sha256": "1090303ac7ed953980cecfe01ba6b25a3ee31ae28a8ed92f0847b0ad2354f00f"
+    },
+    {
+      "label": "0x303",
+      "size": 1537,
+      "gas": 370192,
+      "sha256": "9f250e5840f29686f7095e80cc3cff0324da059dd3def993135532d191e6113f"
+    },
+    {
+      "label": "0x300",
+      "size": 21505,
+      "gas": 4703960,
+      "sha256": "4ab6bb6afa28d63cd67bdad82994293a9090f564befbe1189f1fcf9b53aa79d9"
+    },
+    {
+      "label": "50336000",
+      "size": 21505,
+      "gas": 4703900,
+      "sha256": "cd4c413f180db9692f78d50068131b74b035605f6c2c8629b0d7080746327f70"
+    },
+    {
+      "label": "0x301",
+      "size": 4097,
+      "gas": 938952,
+      "sha256": "9b6b05f1fbc131e9154d20deea071bcccecce4cc3c69a908e70f5bf0e17579ab"
+    },
+    {
+      "label": "0x304",
+      "size": 9633,
+      "gas": 2063034,
+      "sha256": "53c4f44e1af4a8ad7666c1d2c364bfbb12aad107274511f87f0d25d40b8c64ff"
+    }
+  ],
+  "one_eth_gwei": 0.0028300104715502693,
+  "scenario_eth": 17.66777914875
+}

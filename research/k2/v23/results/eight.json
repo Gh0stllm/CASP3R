@@ -1,0 +1,150 @@
+{
+  "programs": [
+    "b8d60ab5d6dcbc6909ac630adc26ee13aa8d6a5a3eadb928e4695cc77fd69ecd",
+    "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "4b61e5bbc251c7a7a3f0226bd75521e4f7a5369b919670dcd801af420ad38194"
+  ],
+  "accounts": 67171,
+  "catalog": "6bcf4fbcbcb5c66ef34b18ffdec471884ffdd0966095290868b743d6cb92aab5",
+  "backend": "custom revm 19.7.0, in-process",
+  "setup": 2.9993291250000005,
+  "runs": [
+    {
+      "ids": [
+        0,
+        856,
+        7030,
+        329,
+        7642,
+        394
+      ],
+      "tokens": [
+        31028,
+        13,
+        6783,
+        316,
+        294,
+        633,
+        7419,
+        7301
+      ],
+      "states": "6a0b03d1355eeaee5abd7354ca439b64e297a0cccf49bd9a54c88d1193cd685e",
+      "logits": "b15bcd826e6ff396161caa6f4101826e1aeb3ec3629926939767616d6d4632e0",
+      "seconds": 32.574599833,
+      "inner_gas": 591462933483,
+      "last_position_gas": 59547645915,
+      "accelerated": 9597616128,
+      "completed_seconds": [
+        4.285636333,
+        8.607691583,
+        13.184875333,
+        15.811336291,
+        19.29851325,
+        21.96120575,
+        24.604522333,
+        27.24924225,
+        29.922526291,
+        32.572957375
+      ],
+      "decode_mean": 2.769726006
+    }
+  ],
+  "controls": [
+    {
+      "width": 1536,
+      "mode": "one",
+      "status": 0,
+      "gas": 47580939,
+      "accelerated": 786432,
+      "sha256": "029938a8d5f23b0b8d6b87227514da05dbed4403b9dee545ebcd0b70c1a85297"
+    },
+    {
+      "width": 1536,
+      "mode": "pair",
+      "status": 0,
+      "gas": 48334984,
+      "accelerated": 786432,
+      "sha256": "a679eec85fc4b1e761f0cf5c154686d56a40633680eed1a725b55d5e8398625f"
+    },
+    {
+      "width": 1536,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 95468649,
+      "accelerated": 0,
+      "sha256": "aad3161ec87f01d10fcce62daa69ff2ff3f2a5dc3911a6a056b9dacf78960448"
+    },
+    {
+      "width": 1536,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 98304,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "width": 2048,
+      "mode": "one",
+      "status": 0,
+      "gas": 194072029,
+      "accelerated": 3145728,
+      "sha256": "d52e9949ea6108a2637e4adb1e03afe7efb4648e19aa51a799f6ab02c383a886"
+    },
+    {
+      "width": 2048,
+      "mode": "pair",
+      "status": 0,
+      "gas": 195345848,
+      "accelerated": 3145728,
+      "sha256": "ebcf5ee5c8533d8e13d415111677b088ed9f93d63846e89e01b1aba1325bb124"
+    },
+    {
+      "width": 2048,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 388292508,
+      "accelerated": 0,
+      "sha256": "40c8fa2aafe3ca9a98ca0aeab1b0b6f2626920d402a68ca7d1412a27246edc4d"
+    },
+    {
+      "width": 2048,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 131072,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "width": 5120,
+      "mode": "one",
+      "status": 0,
+      "gas": 482999927,
+      "accelerated": 7864320,
+      "sha256": "e6d5992ae8f1d8a762391268294445b047343c3bd70de7e103e8ac87218af86c"
+    },
+    {
+      "width": 5120,
+      "mode": "pair",
+      "status": 0,
+      "gas": 485650998,
+      "accelerated": 7864320,
+      "sha256": "337aba86cac1864471d76161ae18955e9f31c2294fedb271735bc7ab0aed8ab1"
+    },
+    {
+      "width": 5120,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 966673035,
+      "accelerated": 0,
+      "sha256": "c8184c4877ed0bac9e0a5bf85243a813d6ba070f60a1d95ebc0f4b5f01e1c174"
+    },
+    {
+      "width": 5120,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 122880,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

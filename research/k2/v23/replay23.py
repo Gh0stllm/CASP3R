@@ -76,7 +76,9 @@ def check(kernel):
         probe(w,True,'pair')
         data=probe(w,True,'fallback')
         print('projection checks',w)
-    for addr in [0x2000000,0x2050000,0x1000000+int.from_bytes((directory/'descriptor.bin').read_bytes()[96*int(data[8:72],16):][:32],'big')-0x1000000]:
+    offset=96*int(data[8:72],16)
+    first=int.from_bytes((directory/'descriptor.bin').read_bytes()[offset:offset+32],'big')
+    for addr in [0x2000000,0x2050000,first]:
         original=evm.rpc('eth_getCode',slot(addr),'latest')
         changed=original[:70]+format(int(original[70:72],16)^1,'02x')+original[72:]
         evm.rpc('anvil_setCode',slot(addr),changed)
