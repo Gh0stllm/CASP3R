@@ -1,0 +1,35 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "tiles": 198,
+  "layouts": [
+    "identity",
+    "interleaved",
+    "column_xor",
+    "row_xor",
+    "gray",
+    "interleaved_column_xor",
+    "interleaved_gray",
+    "crossed"
+  ],
+  "min_ranks": [
+    256,
+    256,
+    256,
+    256,
+    256,
+    256,
+    256,
+    256
+  ],
+  "mean_upper": [
+    0.20358262929813403,
+    0.1646597066340485,
+    0.17174501458388625,
+    0.1595685903217654,
+    0.18874753296743846,
+    0.1606017819214133,
+    0.16161549242880385,
+    0.15643093772554167
+  ],
+  "adaptive_upper": 0.20364533935286291
+}
