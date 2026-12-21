@@ -1,0 +1,15 @@
+{
+  "source": "https://huggingface.co/IFM/K2-Horizon-0.9B/resolve/d667db32e733f611f7451679bda97bbd1baa710f/model-00000-of-00001.safetensors",
+  "revision": "d667db32e733f611f7451679bda97bbd1baa710f",
+  "source_sha256": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "raw_bytes": 2156600968,
+  "header_bytes": 29320,
+  "tensors": 255,
+  "parameters": 1078285824,
+  "chunks": 1029,
+  "archive_sha256": "b432fc45d0a2f3ef5142e59564a3486c2f0ce141ba7f4489cc238e58851cfe7a",
+  "archive_bytes": 1418896399,
+  "bits_per_parameter": 10.527052233601468,
+  "roundtrip_sha256": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "byte_mismatches": 0
+}

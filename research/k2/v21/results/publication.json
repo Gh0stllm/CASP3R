@@ -1,0 +1,23 @@
+{
+  "client": "anvil/v1.8.5",
+  "chain": 31337,
+  "root": "8ac8c0d57c1b5da0555bb49232dd66f914bcbae454ba6f462a072814ca65d3c5",
+  "archive": "b432fc45d0a2f3ef5142e59564a3486c2f0ce141ba7f4489cc238e58851cfe7a",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "archive_bytes": 1418896399,
+  "payload_per_tx": 120000,
+  "transactions": 11825,
+  "receipt_gas": 57048945820,
+  "contract_gas": 310584,
+  "total_gas": 57049256404,
+  "largest_gas": 4828280,
+  "floor": 57048945820,
+  "input_bytes": 1425376516,
+  "recovered_transactions": 11825,
+  "rejected": [
+    "payload",
+    "proof",
+    "duplicate"
+  ],
+  "seconds": 140.594063917
+}
