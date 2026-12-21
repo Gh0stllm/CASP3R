@@ -41,6 +41,30 @@ def check():
                 assert row['tokens']==cpu['tokens'] and cpu['prompt']==row['prompt']
                 assert cpu['full_text'].endswith(row['answer'])
             if name!='test32':report(row)
+    first=[]; later=[]; audited=[]; wall=[]
+    for name in ('memo','memo1','memo2','memo3','memo8'):
+        d=read(name)
+        baseline=read('extended') if name=='memo8' else a
+        assert d['fast'] and (name=='memo' or d['memo_pages'])
+        for k in ('chain','cap','pages_per_call','contracts','root','checkpoint','dictionary','norm','checks'):
+            assert d[k]==baseline[k],(name,k)
+        assert len(d['runs'])==len(baseline['runs'])
+        print(name,'setup',round(d['setup'],3))
+        for row,orig in zip(d['runs'],baseline['runs']):
+            for k in ('prompt','tokens','answer'):assert row[k]==orig[k]
+            assert len(row['steps'])==len(orig['steps'])
+            for t,old in zip(row['steps'],orig['steps']):
+                compare(t,old,True)
+                for k in ('http_posts','io_bytes','fused_products'):assert t[k]==old[k]
+            report(row)
+            if name in ('memo1','memo2','memo3'):
+                x,y=row['steps']
+                first.append(x['seconds'])
+                audited.append(x['seconds']+x['audit_seconds'])
+                later.append(y['seconds'])
+                wall.append(row['wall_seconds']/2)
+    for k,v in [('first',first),('first plus audit',audited),('second',later),('wall/token',wall)]:
+        print(k,'min, median, max',*[round(z,4) for z in (min(v),statistics.median(v),max(v))])
     split=read('v14_split')
     custom=read('custom')
     for k in ('root','code','checkpoint','contracts','dictionary','norm'):

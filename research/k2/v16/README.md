@@ -6,9 +6,11 @@ The v15 Pages contract runtime remains byte-for-byte identical. For this specifi
 
 This optimization requires custom local software. The timed execution uses native arithmetic inside that interpreter. Results are specific to this fixture. They do not imply ordinary node speed, permanent mainnet storage or a proof of execution.
 
+The [page cache experiment](#faster-first-token-on-macos) averaged **2.58 seconds per generated token** on the [eight-token replay](results/memo8.json). The first token took 5.26 s before auditing. Later steps averaged 2.13 s. The total after setup was 20.63 s including audits. A reliable five-second first response remains open.
+
 ## What the measurements show
 
-Single observations after initialization on Apple Silicon. The wall average includes prompt evaluation, output feedback and projection audits. The first-token and later-token columns use the model step timer before the audit. Setup for the grouped two-prompt test was 2.02 s, excluding builds, downloads and process startup.
+The following table uses the original path without the optional page cache. Single observations after initialization on Apple Silicon. The wall average includes prompt evaluation, output feedback and projection audits. The first-token and later-token columns use the model step timer before the audit. Setup for the grouped two-prompt test was 2.02 s, excluding builds, downloads and process startup.
 
 | Run | Tokens | Individual eth_call requests | HTTP POSTs | First token | Later mean | Wall time per token |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -55,4 +57,21 @@ CASES=1 STEPS=8 NAME=trial_extended python -Bu speed.py
 PROMPT='<|begin_of_text|>The capital of Japan is' STEPS=8 NAME=trial_extended python -Bu ../v15/reference.py
 PARALLEL=1 FULL=1 NAME=trial_parallel python -Bu speed.py
 python -Bu ask.py 'The native currency of Ethereum is' --tokens 3 --record
+```
+
+## Faster first token on macOS
+
+The optional MEMO_PAGES mode computes digests of immutable state pages at setup. A length and prefix lookup narrows the candidates. Reuse requires equality of **every byte** across all shards. A miss or a prefix collision falls back to ordinary hashing. Merkle verification, gas charges, layer count, model inputs and sampling stay the same. No prompts, model outputs or activations are cached by this change. The Rust test mutates inputs at the shard boundary and final byte and checks insufficient gas.
+
+After a [pilot](results/memo.json), three fresh processes ran both short prompts with the optional cache and full controls. The [first](results/memo1.json), [second](results/memo2.json) and [third](results/memo3.json) runs used 1.87–1.92 s of setup each. Medians across the six completions were 4.79 s for the first token, 1.93 s for the second and 3.46 s per generated token including audits after setup. First-token computation took 4.74–4.92 s. With its audit, this rose to 4.91–5.09 s, with three of six above five seconds. For the arithmetic example, the first token is whitespace and the visible answer takes both steps.
+
+To reproduce with the existing checkpoint on macOS, run the following from v16 after building. Use a fresh process for each trial. See verify.py for checks across all recorded runs.
+
+```sh
+cargo test --release --locked
+export RAYON_NUM_THREADS=9 MEMO_PAGES=1
+for n in 1 2 3; do FULL=1 NAME=repeat$n python -Bu speed.py; done
+CASES=1 STEPS=8 NAME=repeat8 python -Bu speed.py
+python -Bu ask.py 'The capital of Japan is' --tokens 8
+unset MEMO_PAGES
 ```

@@ -6,7 +6,8 @@ These are local, read-only experiments using the IFM K2-Horizon-0.9B checkpoint.
 | --- | ---: | ---: | ---: |
 | [v15 on Anvil](v15/) | 6,610 | 45.69–54.41 s | 23.50–31.58 s |
 | [v16 custom revm](v16/) | 1,824 | 5.50–5.78 s | 2.20–2.21 s |
+| [v16 with immutable page cache](v16/#faster-first-token-on-macos) | 1,824 | 4.74–4.92 s | 1.91–2.05 s |
 
-For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results include the prompt processing time after setup. The v16 row uses the grouped run with system SHA-256 on macOS. A separate eight-token run averaged 2.76 seconds per token after setup.
+For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results include the prompt processing time after setup. The v16 rows use grouped requests with system SHA-256 on macOS. The last row spans six short completions across three processes. Step times exclude the audit. With audits included, the median over those completions was 3.46 seconds per generated token. A separate [eight-token run](v16/results/memo8.json) averaged 2.58 seconds per token, with 5.26 seconds for first-token computation. Each additional token took 520 read calls, down from 1,317 in v15.
 
 Start with the [v16 results and replay instructions](v16/). The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. Both paths use a host to orchestrate calls and maintain conversation state. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
