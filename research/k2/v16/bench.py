@@ -10,12 +10,14 @@ old=here.parent/'v15'
 class Session(live.Node):
     def __init__(self,a,mode=True):
         self.fast=mode
+        if os.getenv('MEMO_PAGES')=='1' and (sys.platform!='darwin' or not mode):
+            raise ValueError('MEMO_PAGES requires the macOS optimized path')
         prev=Path.cwd()
         try:
             os.chdir(old)
             with evm.anvil():super().__init__(a,None)
         finally:os.chdir(prev)
-        self.info.update(node='revm 19.7.0, local v16 fixture',fast=mode)
+        self.info.update(node='revm 19.7.0, local v16 fixture',fast=mode,memo_pages=os.getenv("MEMO_PAGES")=="1")
         self.pool=self.rpc=provider.RPC(mode)
     def prime(self,table):
         t=clock()

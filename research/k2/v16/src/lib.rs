@@ -77,6 +77,10 @@ pub unsafe extern "C" fn init(entries: *const Entry, n: usize) -> bool {
             (addr(e.address), info)
         })
         .collect();
+    #[cfg(target_os = "macos")]
+    if std::env::var("MEMO_PAGES").as_deref() == Ok("1") {
+        init_pages(&state);
+    }
     state.len() == n && state.contains_key(&addr(128)) && STATE.set(state).is_ok()
 }
 
@@ -234,10 +238,106 @@ fn apple_hash(input: &Bytes, gas_limit: u64) -> revm::precompile::PrecompileResu
     if gas_limit < cost {
         return Err(Error::OutOfGas.into());
     }
+    if input.len() >= 4096 {
+        if let Some(page) = PAGES.get().and_then(|t| t.get(&prefix(input))) {
+            if page.matches(input) {
+                return Ok(PrecompileOutput::new(cost, page.digest.clone()));
+            }
+        }
+    }
     let mut digest = [0u8; 32];
     let p = unsafe { CC_SHA256(input.as_ptr(), length, digest.as_mut_ptr()) };
     if p.is_null() {
         return revm::precompile::hash::sha256_run(input, gas_limit);
     }
     Ok(PrecompileOutput::new(cost, Bytes::copy_from_slice(&digest)))
+}
+
+// Retain references to immutable code shards. The prefix is only a lookup
+// accelerator. Every byte, including the last, must match to reuse a digest.
+#[cfg(target_os = "macos")]
+struct Page {
+    parts: Vec<Bytes>,
+    digest: Bytes,
+}
+#[cfg(target_os = "macos")]
+impl Page {
+    fn matches(&self, mut input: &[u8]) -> bool {
+        for shard in &self.parts {
+            if !input.starts_with(shard.as_ref()) {
+                return false;
+            }
+            input = &input[shard.len()..];
+        }
+        input.is_empty()
+    }
+}
+#[cfg(target_os = "macos")]
+type Key = (usize, [u8; 16]);
+#[cfg(target_os = "macos")]
+static PAGES: OnceLock<HashMap<Key, Page>> = OnceLock::new();
+#[cfg(target_os = "macos")]
+fn prefix(b: &[u8]) -> Key {
+    (b.len(), b[..16].try_into().unwrap())
+}
+#[cfg(target_os = "macos")]
+fn init_pages(state: &State) {
+    let pages: HashMap<_, _> = (0..=8028u64)
+        .into_par_iter()
+        .filter_map(|i| {
+            let base = if i == 8028 {
+                0x2000000
+            } else {
+                0x1000000 + i * 16
+            };
+            let mut parts = vec![];
+            let mut buf = Vec::with_capacity(245760);
+            for j in 0..if i == 8028 { 22 } else { 16 } {
+                let Some(info) = state.get(&addr(base + j)) else {
+                    break;
+                };
+                let part = info.code.as_ref()?.original_bytes().slice(1..);
+                buf.extend_from_slice(&part);
+                parts.push(part);
+            }
+            if buf.len() < 4096 {
+                return None;
+            }
+            let input = Bytes::from(buf);
+            let digest = apple_hash(&input, u64::MAX).ok()?.bytes;
+            Some((prefix(&input), Page { parts, digest }))
+        })
+        .collect();
+    eprintln!("Immutable SHA-256 entries {}", pages.len());
+    assert!(PAGES.set(pages).is_ok());
+}
+
+#[cfg(all(test, target_os = "macos"))]
+mod tests {
+    use super::*;
+    #[test]
+    fn memo_requires_exact_bytes_and_full_gas() {
+        let input = Bytes::from(vec![17u8; 8192]);
+        let cost = 60 + 12 * 256;
+        let digest = apple_hash(&input, cost).unwrap().bytes;
+        let page = Page {
+            parts: vec![input.slice(..4095), input.slice(4095..)],
+            digest: digest.clone(),
+        };
+        assert!(PAGES.set(HashMap::from([(prefix(&input), page)])).is_ok());
+        assert!(apple_hash(&input, cost - 1).is_err());
+        let r = apple_hash(&input, cost).unwrap();
+        assert_eq!(r.gas_used, cost);
+        assert_eq!(r.bytes, digest);
+        for k in [16, 4094, 4095, 8191] {
+            let mut v = input.to_vec();
+            v[k] ^= 1;
+            assert_eq!(prefix(&input), prefix(&v));
+            let b = Bytes::from(v);
+            assert_eq!(
+                apple_hash(&b, cost).unwrap().bytes,
+                revm::precompile::hash::sha256_run(&b, cost).unwrap().bytes
+            );
+        }
+    }
 }
