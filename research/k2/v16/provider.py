@@ -42,17 +42,21 @@ class Handler(BaseHTTPRequestHandler):
         try:
             size=int(self.headers['Content-Length'])
             assert self.path=='/' and 0<size<=24000000 and self.headers.get('X-Fixture')==self.server.cookie
-            obj=json.loads(self.rfile.read(size))
-            many=isinstance(obj,list);items=obj if many else [obj]
-            assert 0<len(items)<=256
-            calls=[]
-            for m in items:
+            # Parse the canonical JSON-RPC wire format emitted by RPC.call.
+            # Split the hex data before converting the small header to JSON.
+            body=self.rfile.read(size)
+            assert body.startswith(b'[{') and body.endswith(b'}]')
+            many=True;items=[];calls=[]
+            for k,part in enumerate(body[2:-2].split(b'},{')):
+                left,rest=part.split(b',"data":"0x',1)
+                payload,tail=rest.split(b'"',1)
+                m=json.loads(b'{'+left+tail+b'}')
                 tx,block=m['params']
-                assert m['jsonrpc']=='2.0' and m['method']=='eth_call' and block=='latest' and type(m['id'])==int
-                assert set(tx)=={'to','data','gas'} and tx['data'][:2]=='0x'
-                a=int(tx['to'],16);data=unhexlify(tx['data'][2:]);gas=int(tx['gas'],16)
+                assert k<256 and m['jsonrpc']=='2.0' and m['method']=='eth_call' and block=='latest' and m['id']==k
+                assert set(tx)=={'to','gas'}
+                a=int(tx['to'],16);data=unhexlify(payload);gas=int(tx['gas'],16)
                 assert 128<=a<=130 and 0<gas<=500000000 and len(data)<=2000000
-                calls.append((a,data,gas))
+                items.append(m);calls.append((a,data,gas))
             def handle(job):return invoke(*job,self.server.fast)
             rows=[]
             for m,answer in zip(items,self.server.pool.map(handle,calls)):
@@ -87,9 +91,15 @@ class RPC:
         self.conn.request('POST','/',body,{'Content-Type':'application/json','X-Fixture':self.s.cookie})
         reply=self.conn.getresponse();data=reply.read()
         assert reply.status==200,data[:550]
-        values=json.loads(data)
-        assert [q['id'] for q in values]==list(range(len(msgs)))
-        return [unhexlify(q['result'][2:]) for q in values]
+        assert data[:2]==b'[{' and data[-2:]==b'}]'
+        parts=data[2:-2].split(b'},{')
+        assert len(parts)==len(msgs)
+        output=[]
+        for i,p in enumerate(parts):
+            prefix=b'"jsonrpc":"2.0","id":%d,"result":"0x'%i
+            assert p.startswith(prefix) and p.endswith(b'"')
+            output.append(unhexlify(p[len(prefix):-1]))
+        return output
     def close(self):
         self.conn.close()
         self.s.shutdown();self.thread.join();self.s.server_close();self.s.pool.shutdown()

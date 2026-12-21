@@ -180,10 +180,25 @@ pub unsafe extern "C" fn run(
         .with_spec_id(SpecId::PRAGUE)
         .append_handler_register_box(Box::new(move |h| {
             if fast && to == 128 {
-                h.instruction_table.insert(0x5b, lower)
+                h.instruction_table.insert(0x5b, lower);
+                #[cfg(target_os = "macos")]
+                {
+                    use revm::{precompile::Precompile, ContextPrecompile};
+                    use std::sync::Arc;
+                    let set = h.pre_execution.load_precompiles();
+                    h.pre_execution.load_precompiles = Arc::new(move || {
+                        let mut compiled = set.clone();
+                        compiled.extend([(
+                            addr(2),
+                            ContextPrecompile::Ordinary(Precompile::Standard(apple_hash)),
+                        )]);
+                        compiled
+                    });
+                }
             }
         }))
         .build();
+    evm.cfg_mut().chain_id = 31337;
     let tx = evm.tx_mut();
     tx.transact_to = TxKind::Call(addr(to));
     tx.gas_limit = limit;
@@ -202,4 +217,27 @@ pub unsafe extern "C" fn run(
     }
     std::ptr::copy_nonoverlapping(buf.as_ptr(), out, buf.len());
     buf.len() as i64
+}
+
+// Same SHA-256 precompile and gas schedule, using the macOS system implementation.
+#[cfg(target_os = "macos")]
+fn apple_hash(input: &Bytes, gas_limit: u64) -> revm::precompile::PrecompileResult {
+    use revm::precompile::{calc_linear_cost_u32, Error};
+    use revm::primitives::PrecompileOutput;
+    extern "C" {
+        fn CC_SHA256(input: *const u8, length: u32, output: *mut u8) -> *mut u8;
+    }
+    let Ok(length) = u32::try_from(input.len()) else {
+        return revm::precompile::hash::sha256_run(input, gas_limit);
+    };
+    let cost = calc_linear_cost_u32(input.len(), 60, 12);
+    if gas_limit < cost {
+        return Err(Error::OutOfGas.into());
+    }
+    let mut digest = [0u8; 32];
+    let p = unsafe { CC_SHA256(input.as_ptr(), length, digest.as_mut_ptr()) };
+    if p.is_null() {
+        return revm::precompile::hash::sha256_run(input, gas_limit);
+    }
+    Ok(PrecompileOutput::new(cost, Bytes::copy_from_slice(&digest)))
 }
