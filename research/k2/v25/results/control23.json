@@ -1,0 +1,22 @@
+{
+  "programs": [
+    "b8d60ab5d6dcbc6909ac630adc26ee13aa8d6a5a3eadb928e4695cc77fd69ecd",
+    "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "4b61e5bbc251c7a7a3f0226bd75521e4f7a5369b919670dcd801af420ad38194"
+  ],
+  "accounts": 67171,
+  "catalog": "6bcf4fbcbcb5c66ef34b18ffdec471884ffdd0966095290868b743d6cb92aab5",
+  "backend": "v23 custom revm",
+  "ids": [
+    0,
+    16977
+  ],
+  "tokens": [
+    13
+  ],
+  "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+  "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+  "inner_gas": 62266726003,
+  "seconds": 3.826429459,
+  "accelerated": 979501056
+}

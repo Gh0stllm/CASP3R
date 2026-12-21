@@ -1,0 +1,21 @@
+{
+  "prompt": "<|begin_of_text|>Hello",
+  "tokens": [
+    13
+  ],
+  "full_text": "Hello,",
+  "steps": [
+    {
+      "winner": 13,
+      "top5": [
+        13,
+        6831,
+        2,
+        15,
+        363
+      ],
+      "logit": 17.125425338745117,
+      "margin": 0.7454757690429688
+    }
+  ]
+}
