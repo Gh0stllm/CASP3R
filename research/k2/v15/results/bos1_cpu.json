@@ -1,0 +1,34 @@
+{
+  "prompt": "<|begin_of_text|>The capital of Japan is",
+  "tokens": [
+    31028,
+    13
+  ],
+  "full_text": "The capital of Japan is Tokyo,",
+  "steps": [
+    {
+      "winner": 31028,
+      "top5": [
+        31028,
+        4811,
+        6783,
+        265,
+        4823
+      ],
+      "logit": 20.984331130981445,
+      "margin": 2.017671585083008
+    },
+    {
+      "winner": 13,
+      "top5": [
+        13,
+        15,
+        352,
+        328,
+        1778
+      ],
+      "logit": 23.003732681274414,
+      "margin": 0.17241859436035156
+    }
+  ]
+}

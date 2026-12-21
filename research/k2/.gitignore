@@ -1,0 +1,10 @@
+**/.venv/
+**/data/
+**/cache/
+**/out/
+**/target/
+**/__pycache__/
+**/results/index.bin
+*.safetensors
+*.dylib
+*.so
