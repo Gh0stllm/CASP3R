@@ -75,10 +75,19 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('--name',required=True)
     p.add_argument('--cases',type=int,choices=[1,2],default=2)
+    p.add_argument('--prompt',help='Use a new completion prompt instead of the reference tests')
+    p.add_argument('--tokens',type=int,default=1)
     args=p.parse_args()
     output=here/'results'/(args.name+'.json')
     assert args.name.isidentifier() and not output.exists()
-    refs=json.loads((here/'results/reference.json').read_text())
+    tokenizer=v.Tokenizer.from_file(str(v.cache/'tokenizer.json'))
+    if args.prompt is None:
+        refs=json.loads((here/'results/reference.json').read_text())
+    else:
+        ids=tokenizer.encode('<|begin_of_text|>'+args.prompt,add_special_tokens=False).ids
+        if not 1<=args.tokens<=33-len(ids):
+            p.error('Allow 32 processed positions, including BOS and feedback')
+        refs=[dict(ids=ids)]
     start=clock()
     hashes=v.provision(spec,True)
     assert sha(hashes).hex()==spec['tile_hashes_sha256']
@@ -110,18 +119,23 @@ def main():
     info['rejected']=['invalid token','overlong context','changed projection']
     for ref in refs[:args.cases]:
         ids=ref['ids']
-        count=len(ref['tokens'])
+        count=len(ref['tokens']) if args.prompt is None else args.tokens
         print('generating',ids)
         with tempfile.TemporaryDirectory() as cwd:
             raw=subprocess.check_output([sys.executable,'-I','-S','-B',str(here/'client.py'),str(evm.port),
                                          model,selector,str(CAP),str(count),*map(str,ids)],cwd=cwd)
         result=json.loads(raw)
         print(result)
-        assert result['tokens']==ref['tokens']
-        assert result['states']==fold(h for t in ref['states'] for h in t)
-        assert result['logits']==fold(ref['logits'])
+        answer=tokenizer.decode(result['tokens'])
+        print('completion',repr(answer))
+        if args.prompt is None:
+            assert result['tokens']==ref['tokens'] and answer==ref['answer']
+            assert result['states']==fold(h for t in ref['states'] for h in t)
+            assert result['logits']==fold(ref['logits'])
+        else:
+            info['prompt']=args.prompt
         assert evm.rpc('eth_blockNumber')==block
-        info['runs'].append(dict(ids=ids,answer=ref['answer'],**result))
+        info['runs'].append(dict(ids=ids,answer=answer,**result))
         output.write_text(json.dumps(info,indent=2)+'\n')
 
 if __name__=='__main__':
