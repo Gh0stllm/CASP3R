@@ -1,0 +1,371 @@
+{
+  "chain": 31337,
+  "node": "revm 19.7.0",
+  "cap": 500000000,
+  "pages_per_call": 54,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "dictionary": "9041f7a446945fe5876206a5af0e58572c52d913d0cba88a10a5f5337f92a84b",
+  "code": "075ae0f80271064394f7e00c9528bb841daace09c61c5f479b43ed6795002d35",
+  "contracts": {
+    "128": "075ae0f80271064394f7e00c9528bb841daace09c61c5f479b43ed6795002d35",
+    "129": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "130": "a0c296c990374717d8f05f8e45ba0f4fa3de9580ca83467ff5bb2ad18a9378b8"
+  },
+  "accounts": 87765,
+  "engine": "fast",
+  "profile": "tight",
+  "pages_per_child": 27,
+  "memo_pages": true,
+  "setup": 2.427090917,
+  "runs": [
+    {
+      "prompt": "A bag contains 3 blue balls and 5 red balls. The total number of balls is",
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            34,
+            4499,
+            9129,
+            222,
+            20
+          ],
+          "emitted": null,
+          "seconds": 6.54859175,
+          "audit_seconds": 0.19811200000000007,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "60f466717c1fd925de6b2bf415e3b9714c67e17ab300524259d01aca96b0eb29",
+            "11498cd3e97d57f154981bdc8485806afc97e026fbdaeaedb23b304a0e52fda1",
+            "2466a6b38347cd26aa9cf79247ca119d130fd273b64eadd6a5fcada2ebed8229",
+            "83867da8be4b7ea3c97ac95c5b50160ae302fbfb3bc7426a106e95cde6116bd9",
+            "9fe530c1470e1ddfde9b9bebd93e6f9f863f1340f1bf1e07549f1c29734c31de"
+          ],
+          "feature_calls": 3024,
+          "products": 5284823040,
+          "pages": 21672,
+          "matrix_calls": 1092,
+          "projection_reads": 476,
+          "feature_reads": 196,
+          "transport_groups": 308,
+          "raw_bytes": 200574864,
+          "gas_inside": 185274239132,
+          "eth_calls": 672,
+          "evm_gas": 189925766159,
+          "peak": 466645571,
+          "http_posts": 308,
+          "io_bytes": 401276008,
+          "fused_products": 2642411520
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            9453,
+            28148,
+            328,
+            222,
+            22,
+            4898
+          ],
+          "emitted": null,
+          "seconds": 6.634591457999999,
+          "audit_seconds": 0.22692137499999987,
+          "hashes": [
+            "177e249f0c15b5ff1a29271d4891ce066a7cc71e069d1c390457cf71de18acb2",
+            "3201f9a7589341edc97d730cf84fdacf6463c076fdd1eb47f7fea90713c09d97",
+            "0fdf3d94010bcf4087342f7d3a03541f4667b69720f81389a2fec73c38aa62b9",
+            "dee2e05cdb48629971352030341059dbbfdba4dd90558cac73b7ed3d3abe55df",
+            "4691eb7310a7ce33db277e9fb5b0fdb257a5f7d2c8b1bcdd9ce4ea4ed60ff64a",
+            "771019ec200429a0f22fecbea5eb48da22e9d4777d5e838d6baa062211dcbbcc"
+          ],
+          "feature_calls": 3024,
+          "products": 5284823040,
+          "pages": 21672,
+          "matrix_calls": 1092,
+          "projection_reads": 476,
+          "feature_reads": 224,
+          "transport_groups": 308,
+          "raw_bytes": 212961196,
+          "gas_inside": 185274239132,
+          "eth_calls": 700,
+          "evm_gas": 190588937594,
+          "peak": 466593581,
+          "http_posts": 308,
+          "io_bytes": 426053908,
+          "fused_products": 2642411520
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            28148,
+            15,
+            585,
+            3851,
+            2033,
+            329
+          ],
+          "emitted": null,
+          "seconds": 6.289258750000002,
+          "audit_seconds": 0.1940596250000013,
+          "hashes": [
+            "15a5186a6ad1002ed5f3a7ac15649a66bff11bda4049e9b80fa6ac97db4a487d",
+            "a7649f6e9fee7281abda10a36fe1a4a941f35371f5c8db31fd4fa2294587d8b2",
+            "bab2ac4bb01e7b014f80c46058f4b289f8ce706e9e87fd180efb7571129202a2",
+            "c9b8894f3eefda6098bf83b6b5ff7587da7baacd50f9d4e0beb320104086fe26",
+            "b6633024dc3ee2eddf80df3ea4e27c8ca64bfb0388342ca129b94c0fe66c8e7c",
+            "d86e5e8e2b44e922947f9b25e85dfca707263ea557995762dbe84ccc2845c140"
+          ],
+          "feature_calls": 3024,
+          "products": 5284823040,
+          "pages": 21672,
+          "matrix_calls": 1092,
+          "projection_reads": 476,
+          "feature_reads": 224,
+          "transport_groups": 308,
+          "raw_bytes": 225347500,
+          "gas_inside": 185274239132,
+          "eth_calls": 700,
+          "evm_gas": 191247131360,
+          "peak": 466573073,
+          "http_posts": 308,
+          "io_bytes": 450826516,
+          "fused_products": 2642411520
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            28148,
+            394
+          ],
+          "emitted": 222,
+          "seconds": 2.762405874999999,
+          "audit_seconds": 0.07264449999999911,
+          "hashes": [
+            "051a5bd4f19e5595c1e8626d19ba9dabc275551a17dfeef02fd53a4b34c0232b",
+            "158530dc9f76ec22b928102683c698ee3327bb5455eceb1d182990e50253d764"
+          ],
+          "feature_calls": 1026,
+          "products": 1860304896,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 80813226,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 70841876153,
+          "peak": 466566881,
+          "http_posts": 312,
+          "io_bytes": 161703756,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 25,
+          "seconds": 2.179554125000003,
+          "audit_seconds": 0.04073612499999868,
+          "hashes": [
+            "459ebf9a35f3b308a7a5d0be67e7d182e939c4423a6ebfc829bc4b40e229c3e3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 50954250,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 69910234899,
+          "peak": 466183770,
+          "http_posts": 312,
+          "io_bytes": 101985804,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            25
+          ],
+          "emitted": 15,
+          "seconds": 2.1767706669999995,
+          "audit_seconds": 0.043632833000000204,
+          "hashes": [
+            "3a99f1f57526918b7bb45da92c0469fb5a4cef837e25d8def608fcf523489abb"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 51298314,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 69928812596,
+          "peak": 466174602,
+          "http_posts": 312,
+          "io_bytes": 102673932,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            15
+          ],
+          "emitted": 1975,
+          "seconds": 2.473130707999996,
+          "audit_seconds": 0.03768525000000267,
+          "hashes": [
+            "173ef99fb5db98bf88ab2d2d1d6b45312b2126826e8139c927f129392e091fa5"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 51642378,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 69951187365,
+          "peak": 466179282,
+          "http_posts": 312,
+          "io_bytes": 103362060,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            1975
+          ],
+          "emitted": 222,
+          "seconds": 2.3647005420000013,
+          "audit_seconds": 0.040049334000002546,
+          "hashes": [
+            "b783ea745a79602542e04c4f986cade2bfe91329ae6f819d43616ce48b39819f"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 51986442,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 69967238998,
+          "peak": 466185690,
+          "http_posts": 312,
+          "io_bytes": 104050188,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 19,
+          "seconds": 2.156487584000004,
+          "audit_seconds": 0.03809670800000475,
+          "hashes": [
+            "1aaf24a24c06a8a39071103299ae544f635bd57bdf16142ae55fbedadc4e22e3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 52330506,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 69982390250,
+          "peak": 466178514,
+          "http_posts": 312,
+          "io_bytes": 104738316,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            19
+          ],
+          "emitted": 28148,
+          "seconds": 2.2189750000000004,
+          "audit_seconds": 0.0396566670000027,
+          "hashes": [
+            "d2c5e638886e138afeb289821f092549499c77866959a4264c4742fc1dd0b135"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 52674570,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 70002346628,
+          "peak": 466189026,
+          "http_posts": 312,
+          "io_bytes": 105426444,
+          "fused_products": 979501056
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            28148
+          ],
+          "emitted": 536,
+          "seconds": 2.214426957999997,
+          "audit_seconds": 0.03929758299999975,
+          "hashes": [
+            "04f66f89be59aff202019625c7b9d44cb66768fc3ee7414dac1215cd29ec6038"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 394,
+          "projection_reads": 211,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 53018634,
+          "gas_inside": 68667633544,
+          "eth_calls": 410,
+          "evm_gas": 70021675410,
+          "peak": 466170330,
+          "http_posts": 312,
+          "io_bytes": 106114572,
+          "fused_products": 979501056
+        }
+      ],
+      "tokens": [
+        222,
+        25,
+        15,
+        1975,
+        222,
+        19,
+        28148,
+        536
+      ],
+      "answer": " 8. If 2 balls are",
+      "wall_seconds": 38.995932209,
+      "first_wall": 22.927646375000002
+    }
+  ]
+}

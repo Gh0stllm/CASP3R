@@ -1,0 +1,122 @@
+[
+  {
+    "test": "model.layers.0.mlp.gate_proj distinct inputs",
+    "packet": "1f4c084ac3301f7c45aa5c73273033863ea59125417d7246c0c1c9a40d666474",
+    "gas": 463175743,
+    "status": 0,
+    "result": "4d0eec73369ac5276a4dc68bf941358fc55560d10ceb4232c461113957501009",
+    "products": 6635520
+  },
+  {
+    "test": "model.layers.0.mlp.gate_proj single",
+    "packet": "3b7e3a3a6316e5044a6f4c1cd2939b2b9c43275b0abd3092c49aa32413586420",
+    "gas": 232069043,
+    "status": 0,
+    "result": "5154a09003aa1953e7ae2e9d0b23f5a68dfc28528ed5670a8a9261f7e717562e",
+    "products": 3317760
+  },
+  {
+    "test": "model.layers.0.mlp.gate_proj corrupted second proof",
+    "packet": "0e99a3eb424814b0e93d97400e9dddc1d114d8e7f170fdfb6d5ad24a1ff7cadf",
+    "gas": 236052056,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 3317760
+  },
+  {
+    "test": "model.layers.0.mlp.gate_proj low gas",
+    "packet": "1f4c084ac3301f7c45aa5c73273033863ea59125417d7246c0c1c9a40d666474",
+    "gas": 14785559,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 145920
+  },
+  {
+    "test": "model.layers.0.mlp.gate_proj bad upper lane",
+    "packet": "4bab9d41335a5d80440493af308ec909bb5840027708fbfc17e5f9a912049337",
+    "gas": 231971492,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 3317760
+  },
+  {
+    "test": "model.layers.17.self_attn.o_proj distinct inputs",
+    "packet": "a3e9a1f4db632a6e801e3f704c83076144533c8c0c69c5c81c0d25f79e67ecb7",
+    "gas": 439827483,
+    "status": 0,
+    "result": "b94bb66cfecde1ed5812d005500be4bc74e8f4e44bbfaf62fccf05dd7adb2386",
+    "products": 6291456
+  },
+  {
+    "test": "model.layers.17.self_attn.o_proj single",
+    "packet": "d5b96e324506a5a64226d671b3664ff2f7e9d2fa3f300dbfe956e2cd4d3ccfe8",
+    "gas": 220268691,
+    "status": 0,
+    "result": "10000274e4b913380c05568f72d41abbadc00de3eec62c2f347dc473e1132f16",
+    "products": 3145728
+  },
+  {
+    "test": "model.layers.17.self_attn.o_proj corrupted second proof",
+    "packet": "dab539d52e174b190760421a1e69a8f928bbbb0d66801589b8fe4c1d1ac0b5fc",
+    "gas": 224552388,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 3145728
+  },
+  {
+    "test": "model.layers.17.self_attn.o_proj low gas",
+    "packet": "a3e9a1f4db632a6e801e3f704c83076144533c8c0c69c5c81c0d25f79e67ecb7",
+    "gas": 14788712,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 141312
+  },
+  {
+    "test": "model.layers.17.self_attn.o_proj bad upper lane",
+    "packet": "7941da0e6b42d38e3dc0edf80197e731150a85027b601553d79a4290ab05d334",
+    "gas": 220290660,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 3145728
+  },
+  {
+    "test": "model.layers.27.mlp.down_proj distinct inputs",
+    "packet": "7b8297df87d6264b3a7c930f0f5810c2784abf353b984e889f37bfd3b3823054",
+    "gas": 466731590,
+    "status": 0,
+    "result": "1213857159c92d084efbb0340ced0b548d837f6e94ad9b7855f1fd8d55e9922c",
+    "products": 6635520
+  },
+  {
+    "test": "model.layers.27.mlp.down_proj single",
+    "packet": "0f49d934af1c2d1925be50d35cd0b032286eba63ff199d951c60949f17248cf1",
+    "gas": 233365480,
+    "status": 0,
+    "result": "bb813b48c891277ac6479b366112c97fd64951d0024173deb480cee7b734db4b",
+    "products": 3317760
+  },
+  {
+    "test": "model.layers.27.mlp.down_proj corrupted second proof",
+    "packet": "32fc9d1ea7418c58865fa81dfe7758d2770567677945371445eba408ab0b1980",
+    "gas": 239785893,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 3317760
+  },
+  {
+    "test": "model.layers.27.mlp.down_proj low gas",
+    "packet": "7b8297df87d6264b3a7c930f0f5810c2784abf353b984e889f37bfd3b3823054",
+    "gas": 14813346,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 102400
+  },
+  {
+    "test": "model.layers.27.mlp.down_proj bad upper lane",
+    "packet": "9f22b13560bd736f9e103e9b581c766c18471dbea32a58ab638d812093efaa28",
+    "gas": 233781097,
+    "status": 1,
+    "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "products": 3317760
+  }
+]
