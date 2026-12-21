@@ -31,7 +31,8 @@ class Network:
         return list(live.rpcmap(self.pool,'0x'+format(to,'040x'),msgs,gas))
 
 class Packed(Node):
-    def __init__(self,a,engine):
+    def __init__(self,a,engine,profile):
+        self.profile=profile
         self.engine=engine
         self.fast=engine=='fast'
         self.pending={}
@@ -39,7 +40,7 @@ class Packed(Node):
             os.chdir(old)
             super().__init__(a,None)
         finally:os.chdir(here)
-        self.info.update(engine=engine,pages_per_call=54,pages_per_child=self.chunk,
+        self.info.update(engine=engine,profile=profile,pages_per_call=self.page_bound,pages_per_child=self.chunk,
                          memo_pages=self.fast and os.getenv('MEMO_PAGES')=='1' and sys.platform=='darwin')
         if engine=='anvil':
             self.rpc=Network()
@@ -54,6 +55,15 @@ class Packed(Node):
         saved=json.loads((here.parent/'v16/results/system.json').read_text())
         for k in ('dictionary','code','checkpoint','norm','root'):assert self.info[k]==saved[k]
         for k in ('128','129'):assert self.info['contracts'][k]==saved['contracts'][k]
+        self.page_bound=54
+        if self.profile!='pilot':
+            vector=json.loads((here/'out/Vector.sol/Vector.json').read_text())
+            assert vector['methodIdentifiers']==json.loads(Path('out/Nonlinear.sol/Nonlinear.json').read_text())['methodIdentifiers']
+            init=vector['bytecode']['object']+self.info['norm']
+            programs[129]=code(evm.send(dict(data=init))['contractAddress'])
+            self.info['contracts']['129']=sha(programs[129]).hex()
+            if self.profile=='wide':
+                self.page_bound=self.chunk=32
         if self.engine=='anvil':
             for i,b in programs.items():
                 addr='0x'+format(i,'040x')
@@ -64,9 +74,9 @@ class Packed(Node):
             global provider
             import provider
             self.info['accounts']=provider.install(programs,table,self.a.m,self.ix)
-    def issue(self,records,category):
+    def issue(self,records,category,target=130):
         assert all(len(v)<=2000000 for v in records)
-        result=self.rpc.call(130,records,CAP)
+        result=self.rpc.call(target,records,CAP)
         assert len(result)==len(records)
         self.stats[category]+=len(records)
         self.stats['transport_groups']+=1
@@ -75,7 +85,10 @@ class Packed(Node):
     def rpc_features(self,msgs,d):
         self.d['calls']+=len(msgs)
         parts=[record(m,64+32*d) for m in msgs]
-        group=min(32,1800000//len(parts[0]))
+        group=min(48,1800000//max(map(len,parts)))
+        if d==256 and self.profile!='pilot':
+            # Cap total attention work per call for long prefixes.
+            group=min(group, max(8, 480//(max(map(len,parts))//1536)))
         records=[b'\x02'+b''.join(parts[j:j+group]) for j in range(0,len(parts),group)]
         raw=b''.join(self.issue(records,'feature_reads'))
         assert len(raw)==len(parts)*16*d
@@ -98,6 +111,14 @@ class Packed(Node):
         return winner
     def group(self,keys,v):
         assert not self.pending
+        if self.profile=='wide':
+            all_jobs=[list(self.prepare(key,v)) for key in keys]
+            outputs=self.issue([j[-1] for jobs in all_jobs for j in jobs],'projection_reads',128)
+            for key,jobs in zip(keys,all_jobs):
+                self.pending[key]=jobs,outputs[:len(jobs)]
+                outputs=outputs[len(jobs):]
+            assert not outputs
+            return
         bins=[]
         for key in keys:
             jobs=list(self.prepare(key,v))
@@ -142,7 +163,26 @@ class Packed(Node):
                 sign=np.where(block[:,2]>>63,np.uint64(2**64-1),np.uint64(0))
                 assert (block[:,0]==sign).all() and (block[:,1]==sign).all()
         return output
-    def layer(self,i,x):return Batch.layer(self,i,x)
+    def layer(self,i,x):
+        if self.profile=='pilot':return Batch.layer(self,i,x)
+        def p(name,v):return self.project(f'model.layers.{i}.'+name+'_proj',v)
+        def residual(x,y):return self.request([self.simple('residual',torch.cat([a,b])) for a,b in zip(x,y)])
+        z=self.normalize(i*2,x)
+        q,k,v=[p('self_attn.'+a,z) for a in 'qkv']
+        hist=self.kv[i];start=len(hist)
+        r=self.request([self.simple('rotate',torch.cat([a,b,self.table[start+j]])) for j,(a,b) in enumerate(zip(q,k))])
+        att=[]
+        for j,row in enumerate(r):
+            query=row[:2048].view(32,64)
+            hist.append(torch.stack([row[2048:].view(8,64),v[j].view(8,64)]))
+            kv=torch.stack(hist)
+            heads=[self.simple('attention',torch.cat([query[g*4:g*4+4],kv[:,0,g],kv[:,1,g]])) for g in range(8)]
+            att.extend(heads)
+        x=residual(x,p('self_attn.o',self.rpc_features(att,256).reshape(len(x),2048)))
+        z=self.normalize(i*2+1,x)
+        g=p('mlp.gate',z);up=p('mlp.up',z)
+        ff=self.request([self.simple('gate',torch.cat([aa,bb])) for aa,bb in zip(g.reshape(-1,1024),up.reshape(-1,1024))])
+        return residual(x,p('mlp.down',ff.reshape(len(x),5120)))
     def attempt(self,ids,reset,emit=True):
         self.stats=dict(pages=0,matrix_calls=0,projection_reads=0,feature_reads=0,
                         transport_groups=0,raw_bytes=0,gas_inside=0)
@@ -164,6 +204,7 @@ class Packed(Node):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--engine',choices=['anvil','stock','fast'],default='anvil')
+    p.add_argument('--profile',choices=['pilot','tight','wide'],default='tight')
     p.add_argument('--case',choices=['math','japan','both'],default='both')
     p.add_argument('--tokens',type=int,default=2)
     p.add_argument('--prompt')
@@ -179,7 +220,7 @@ def main():
     if args.prompt is not None:items=[(args.prompt,None)]
     with evm.anvil():
         begin=clock()
-        node=Packed(Run(single=True),args.engine)
+        node=Packed(Run(single=True),args.engine,args.profile)
         try:
             info=node.info
             block=evm.rpc('eth_blockNumber')
