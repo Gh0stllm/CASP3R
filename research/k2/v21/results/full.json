@@ -1,0 +1,256 @@
+{
+  "chain": 31337,
+  "node": "anvil/v1.8.5",
+  "cap": 50000000,
+  "setup_contracts": [
+    {
+      "name": "Vector",
+      "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+      "gas": 609665,
+      "size": 2568,
+      "sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e"
+    },
+    {
+      "name": "Features",
+      "address": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+      "gas": 176759,
+      "size": 563,
+      "sha256": "6d8f590b7d4f94bff50f5eecf0f8c5a0bd0bd2a73ea2724a0e3b6089db6dd9c1"
+    },
+    {
+      "name": "dictionary",
+      "address": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "gas": 5138250,
+      "size": 24576,
+      "sha256": "3e4b2d8a2e6a1afdf063742fdca7fcfab0245fcb840e29499e3bcac1c56f63b5"
+    },
+    {
+      "name": "dictionary",
+      "address": "0xcf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+      "gas": 5270430,
+      "size": 24576,
+      "sha256": "e321bb423021d9d25ad60a759fb6868f6819f128ad0737b20fa2033ba9d8cebd"
+    },
+    {
+      "name": "dictionary",
+      "address": "0xdc64a140aa3e981100a9beca4e685f962f0cf6c9",
+      "gas": 1126742,
+      "size": 5107,
+      "sha256": "d05a7ee1b007f56c28a84b0388bd63c995e51d3dad3470867bca255c671b8a05"
+    },
+    {
+      "name": "Witness",
+      "address": "0x5fc8d32690cc91d4c39d9d3abcbd16989f875707",
+      "gas": 611870,
+      "size": 2570,
+      "sha256": "72b24fe3ec5331b8dd0b7673de3d62eb9b8b96d4196880a0c10835766172f4f1"
+    }
+  ],
+  "setup_gas": 12933716,
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "original_root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "root": "61eee3374f2ff3c8e551550c13dcf26abf9de3d1cef1458fe46dd245ded8a946",
+  "table": "20c150e3eeb9f94f71b301af86db8df42bb2f8cfc23a877206df28a0a4a08dfd",
+  "table_bytes": 54256,
+  "values": 6782,
+  "weights": 979501056,
+  "weight_bytes": 1959002112,
+  "pages": 8028,
+  "stripe": 8,
+  "base": 1024,
+  "setup_seconds": 1.4792344590000006,
+  "probe": false,
+  "runs": [
+    {
+      "prompt": "<|begin_of_text|>17 + 28 =",
+      "tokens": [
+        222,
+        921
+      ],
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            717,
+            1085,
+            222,
+            813,
+            468
+          ],
+          "emitted": 222,
+          "seconds": 34.878121833,
+          "audit_seconds": 0.15570558399999612,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "80f3a3b59122ad240cd7f12f5ab79c7c43ac0f8ba8781d0e8b6ab02865e808c0",
+            "6644c77814538d47270f9fe9ec2baebb37e804dd77db23d92f2a3c6ff573ebbe",
+            "4fd9b0d0fb1ab39e3c68ee2ce860e3a302ecce4734f7e5dfb2eac5b3d3e3d4fc",
+            "c7d86b701bddd4c2bca6d817be75f4672194698eca0c0b4a5ad66c7bf8fd4ef0",
+            "33b847328e351ec0e7d78e7a52440240fab354b1529dcc70f71a28d9b55d69e1"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 7828,
+          "projection_reads": 7828,
+          "feature_reads": 423,
+          "transport_groups": 312,
+          "raw_bytes": 5951011855,
+          "gas_inside": 164060625798,
+          "feature_reads_seconds": 1.625631293999966,
+          "projection_reads_seconds": 32.51163995300002,
+          "peak_inside": 23030473,
+          "projection_input": 5798148560,
+          "eth_calls": 8251,
+          "http_posts": 8251
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 921,
+          "seconds": 14.352166291000003,
+          "audit_seconds": 0.03304183299999863,
+          "hashes": [
+            "0e0e1998c2c7668a8c384154aa9ce17c3e495c1208d1e51337e89a971ce335d3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 2788,
+          "projection_reads": 2788,
+          "feature_reads": 227,
+          "transport_groups": 312,
+          "raw_bytes": 2105546091,
+          "gas_inside": 58551355398,
+          "feature_reads_seconds": 0.7457427109999841,
+          "projection_reads_seconds": 13.329909624000045,
+          "peak_inside": 23030473,
+          "projection_input": 2068972816,
+          "eth_calls": 3015,
+          "http_posts": 3015
+        }
+      ],
+      "answer": " 45",
+      "wall_seconds": 49.420118209,
+      "first_wall": 35.033922709
+    },
+    {
+      "prompt": "<|begin_of_text|>The capital of Japan is",
+      "tokens": [
+        31028,
+        13
+      ],
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            856,
+            7030,
+            329,
+            7642,
+            394
+          ],
+          "emitted": 31028,
+          "seconds": 38.558011125,
+          "audit_seconds": 0.1653112919999984,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "483436bf94d45f966464fc1c9bdb9544deb656213e57331cbf0493ae32338082",
+            "f3f2f693cc5aec1e1d37d3d36c6795f7bffd29a4a01ee632494cd34331df1ba7",
+            "bf45c83c9c2a0e9cc2651b4ee837eba24e40b0b983de588887abee5711bf6e4f",
+            "68d457a98263d8d26e5c5d2d2229ae6295b29de9aef92956a53cd19bfc70504e",
+            "ab992e51b455cddffb2419a34c42c64fb4fd007195dbaf7c80f23472006eb56e"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 7828,
+          "projection_reads": 7828,
+          "feature_reads": 423,
+          "transport_groups": 312,
+          "raw_bytes": 5951011855,
+          "gas_inside": 164060625798,
+          "feature_reads_seconds": 1.7944351600000346,
+          "projection_reads_seconds": 35.937851416000015,
+          "peak_inside": 23030473,
+          "projection_input": 5798148560,
+          "eth_calls": 8251,
+          "http_posts": 8251
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            31028
+          ],
+          "emitted": 13,
+          "seconds": 14.485987582999996,
+          "audit_seconds": 0.034999250000012694,
+          "hashes": [
+            "cfd9fa1d02298a1813775e192afc6eaff3f95760db63ba48ce721b5653f3b85e"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 2788,
+          "projection_reads": 2788,
+          "feature_reads": 227,
+          "transport_groups": 312,
+          "raw_bytes": 2105546091,
+          "gas_inside": 58551355398,
+          "feature_reads_seconds": 0.7833303309999309,
+          "projection_reads_seconds": 13.421645910000066,
+          "peak_inside": 23030473,
+          "projection_input": 2068972816,
+          "eth_calls": 3015,
+          "http_posts": 3015
+        }
+      ],
+      "answer": " Tokyo,",
+      "wall_seconds": 53.24541695799999,
+      "first_wall": 38.723486541
+    }
+  ],
+  "checks": [
+    {
+      "width": 1536,
+      "rows": 240,
+      "bytes": 763364,
+      "gas": 21649850,
+      "digest": "f21ecdac89058852b2ae2ba6a686f99cba0aaf36e378ad49e054848121ef362f",
+      "bad_page": true,
+      "bad_proof": true,
+      "cache_bytes": 245760,
+      "cache_contracts": 11,
+      "cache_gas": 53700600,
+      "warm_bytes": 517956,
+      "warm_gas": 21684770,
+      "bad_cache": true
+    },
+    {
+      "width": 2048,
+      "rows": 180,
+      "bytes": 771556,
+      "gas": 21841501,
+      "digest": "b8425960c53780090bc1ecf84050f350bb3c806f8c3369f203bce52e5b004048",
+      "bad_page": true,
+      "bad_proof": true
+    },
+    {
+      "width": 5120,
+      "rows": 72,
+      "bytes": 820708,
+      "gas": 23030383,
+      "digest": "6e5a35bbb51672aa034434c2f1ecd991f4fb778435ca022a33d0217355d27e0b",
+      "bad_page": true,
+      "bad_proof": true
+    }
+  ],
+  "start": "0x11",
+  "publication_root": "8ac8c0d57c1b5da0555bb49232dd66f914bcbae454ba6f462a072814ca65d3c5",
+  "end": "0x11"
+}
