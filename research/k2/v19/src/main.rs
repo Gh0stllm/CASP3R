@@ -15,7 +15,7 @@ fn push2(code: &mut Vec<u8>, n: usize) {
     code.extend([0x61, (n >> 8) as u8, n as u8])
 }
 
-fn tile(matrix: &[u8], width: usize, id: usize) -> (Vec<u8>, [u8; 32]) {
+fn tile(matrix: &[u8], width: usize, id: usize, uniform: bool) -> (Vec<u8>, [u8; 32]) {
     let x = id % (width / W) * W;
     let y = id / (width / W) * H;
     let mut values = [[0u64; W]; H];
@@ -39,6 +39,27 @@ fn tile(matrix: &[u8], width: usize, id: usize) -> (Vec<u8>, [u8; 32]) {
     }
     let mut c = Vec::with_capacity(18000);
     let mut neg = [false; H];
+    // Optional uniform fold. A row offset B makes every multiplier nonnegative.
+    // The word below the activations holds the running sum of all inputs.
+    let mut bias = [0u64; H];
+    let mut width_bytes = [0usize; H];
+    if uniform {
+        c.push(0x5f);
+        for r in 0..H {
+            let mut pos = 0;
+            for j in 0..W {
+                let m = values[r][j] >> shift[r];
+                if words[r][j] >= 32768 {
+                    bias[r] = bias[r].max(m)
+                } else {
+                    pos = pos.max(m)
+                }
+            }
+            width_bytes[r] = (64 - (bias[r] + pos).leading_zeros() as usize)
+                .div_ceil(8)
+                .max(2);
+        }
+    }
     for base in (0..W).step_by(STRIP) {
         let end = (base + STRIP).min(W);
         for j in (base..end).rev() {
@@ -54,16 +75,27 @@ fn tile(matrix: &[u8], width: usize, id: usize) -> (Vec<u8>, [u8; 32]) {
             }
             for j in base..end {
                 let m = values[r][j] >> shift[r];
-                let n = (64 - m.leading_zeros() as usize).div_ceil(8);
+                let sign = words[r][j] >= 32768;
+                let (coefficient, n, op) = if uniform {
+                    (
+                        if sign { bias[r] - m } else { bias[r] + m },
+                        width_bytes[r],
+                        1,
+                    )
+                } else {
+                    // SUB is product minus accumulator. Fix the carried sign at the end.
+                    (
+                        m,
+                        (64 - m.leading_zeros() as usize).div_ceil(8),
+                        if sign == neg[r] { 1 } else { 3 },
+                    )
+                };
+                neg[r] = sign;
                 c.extend([0x81 + (j - base) as u8, 0x5f + n as u8]);
-                c.extend_from_slice(&m.to_be_bytes()[8 - n..]);
-                // SUB is product minus old accumulator. Carry the last sign
-                // separately in the compiler and fix it once per output row.
-                let s = words[r][j] >= 32768;
-                c.extend([2, if s == neg[r] { 1 } else { 3 }]);
-                neg[r] = s;
+                c.extend_from_slice(&coefficient.to_be_bytes()[8 - n..]);
+                c.extend([2, op]);
             }
-            if end == W {
+            if end == W && !uniform {
                 if neg[r] {
                     c.extend([0x5f, 3])
                 }
@@ -72,12 +104,25 @@ fn tile(matrix: &[u8], width: usize, id: usize) -> (Vec<u8>, [u8; 32]) {
             push2(&mut c, r * 32);
             c.push(0x52);
         }
-        c.extend((base..end).map(|_| 0x50));
+        c.extend((base..end).map(|_| if uniform { 1 } else { 0x50 }));
+    }
+    if uniform {
+        for r in 0..H {
+            // SUB takes the stored subtotal minus B times the sum of inputs.
+            c.extend([0x80, 0x65]);
+            c.extend_from_slice(&bias[r].to_be_bytes()[2..]);
+            c.push(2);
+            push2(&mut c, r * 32);
+            c.extend([0x51, 3, 0x60, shift[r], 0x1b]);
+            push2(&mut c, r * 32);
+            c.push(0x52);
+        }
+        c.push(0x50);
     }
     push2(&mut c, H * 32);
     c.extend([0x5f, 0xf3]);
     assert!(c.len() <= 24576);
-    audit(&c, &words);
+    audit(&c, &words, uniform);
     let mut k = Keccak::v256();
     k.update(&c);
     let mut digest = [0; 32];
@@ -87,7 +132,7 @@ fn tile(matrix: &[u8], width: usize, id: usize) -> (Vec<u8>, [u8; 32]) {
 
 // Parse the actual instructions. Derive the sign from ADD/SUB and check each
 // reconstructed coefficient against the directly expanded original BF16 word.
-fn audit(code: &[u8], words: &[[u16; W]; H]) {
+fn audit(code: &[u8], words: &[[u16; W]; H], uniform: bool) {
     let mut it = code.iter().copied();
     let mut sign = [false; H];
     let mut decoded = [[0i64; W]; H];
@@ -107,6 +152,10 @@ fn audit(code: &[u8], words: &[[u16; W]; H]) {
             assert_eq!(u16::from_be_bytes([take!(), take!()]) as usize, 32 * ($i));
         }};
     }
+    if uniform {
+        expect!(0x5f)
+    }
+    let mut scales = [0u8; H];
     for base in (0..W).step_by(STRIP) {
         let stop = (base + STRIP).min(W);
         for j in (base..stop).rev() {
@@ -123,7 +172,7 @@ fn audit(code: &[u8], words: &[[u16; W]; H]) {
             for j in base..stop {
                 expect!(0x80 + (j - base + 1) as u8);
                 let n = take!();
-                assert!((0x5f..=0x65).contains(&n));
+                assert!((0x5f..=0x66).contains(&n));
                 let mut m = 0i64;
                 for _ in 0x5f..n {
                     m = (m << 8) + take!() as i64
@@ -131,33 +180,58 @@ fn audit(code: &[u8], words: &[[u16; W]; H]) {
                 expect!(2);
                 match take!() {
                     1 => {}
-                    3 => sign[r] = !sign[r],
+                    3 if !uniform => sign[r] = !sign[r],
                     _ => panic!("bad fold"),
                 }
                 decoded[r][j] = if sign[r] { -m } else { m };
             }
-            if stop == W {
+            if stop == W && !uniform {
                 if sign[r] {
                     expect!(0x5f);
                     expect!(3)
                 }
                 expect!(0x60);
-                let s = take!();
-                assert!(s < 48);
+                scales[r] = take!();
                 expect!(0x1b);
-                for j in 0..W {
-                    let exact =
-                        f32::from_bits((words[r][j] as u32) << 16) as f64 * (1u64 << 45) as f64;
-                    let scaled = (decoded[r][j] as i128) << s;
-                    assert!(scaled.abs() < 1 << 48);
-                    assert_eq!(exact, scaled as f64);
-                }
             }
             offset!(r);
             expect!(0x52);
         }
         for _ in base..stop {
-            expect!(0x50)
+            expect!(if uniform { 1 } else { 0x50 })
+        }
+    }
+    if uniform {
+        for r in 0..H {
+            expect!(0x80);
+            expect!(0x65);
+            let mut bias = 0i64;
+            for _ in 0..6 {
+                bias = bias * 256 + take!() as i64
+            }
+            expect!(2);
+            offset!(r);
+            expect!(0x51);
+            expect!(3);
+            expect!(0x60);
+            scales[r] = take!();
+            expect!(0x1b);
+            offset!(r);
+            expect!(0x52);
+            for m in &mut decoded[r] {
+                *m -= bias
+            }
+        }
+        expect!(0x50);
+    }
+    for r in 0..H {
+        let s = scales[r];
+        assert!(s < 48);
+        for j in 0..W {
+            let exact = f32::from_bits((words[r][j] as u32) << 16) as f64 * (1u64 << 45) as f64;
+            let scaled = (decoded[r][j] as i128) << s;
+            assert!(scaled.abs() < 1 << 48);
+            assert_eq!(exact, scaled as f64);
         }
     }
     offset!(H);
@@ -168,7 +242,8 @@ fn audit(code: &[u8], words: &[[u16; W]; H]) {
 
 fn main() {
     let cache = PathBuf::from(env::var_os("K2CACHE").unwrap());
-    let out = cache.join("tiles19");
+    let uniform = env::args().nth(1).as_deref() == Some("uniform");
+    let out = cache.join(if uniform { "tiles19u" } else { "tiles19" });
     let mut f = File::open(cache.join("restored.safetensors")).unwrap();
     let mut data = BufWriter::with_capacity(1 << 22, File::create(out.join("data.part")).unwrap());
     let mut hashes = BufWriter::new(File::create(out.join("hashes.part")).unwrap());
@@ -188,7 +263,7 @@ fn main() {
         for first in (0..n).step_by(1024) {
             let batch: Vec<_> = (first..n.min(first + 1024))
                 .into_par_iter()
-                .map(|i| tile(&matrix, w, i))
+                .map(|i| tile(&matrix, w, i, uniform))
                 .collect();
             for (c, k) in batch {
                 data.write_all(&(c.len() as u16).to_be_bytes()).unwrap();

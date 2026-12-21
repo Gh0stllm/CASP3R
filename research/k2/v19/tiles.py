@@ -7,7 +7,9 @@ sys.path.insert(0, str(here.parent/'v18'))
 import layout
 from layout import cache, sha, word, digest, tree
 
-directory = cache/'tiles19'
+uniform = os.getenv('K2_UNIFORM') == '1'
+directory = cache/('tiles19u' if uniform else 'tiles19')
+manifest = here/('results/uniform.json' if uniform else 'results/layout.json')
 assert __debug__ and cache.is_absolute() and Path.cwd() == here
 
 
@@ -56,14 +58,14 @@ def build():
     assert next(it, None) is None and len(plan) == 197
     (directory/'plan').write_text(''.join(plan))
     exe = Path(os.getenv('CARGO_TARGET_DIR', 'target')).resolve()/'release/k2-tiles'
-    n, size, peak = map(int, subprocess.check_output([exe]).split())
+    n, size, peak = map(int, subprocess.check_output([exe, 'uniform' if uniform else 'signed']).split())
     hashes = (directory/'hashes.part').read_bytes()
     _, levels = directory_tree(hashes)
     assert (directory/'data.part').stat().st_size == size+2*n
     info = dict(checkpoint=digest, original_root=orig, root=levels[-1][0].hex(),
                 weights=n*2048, tiles=n, code_bytes=size, max_tile_bytes=peak,
                 tile_hashes_sha256=sha(hashes).hex(), groups=8172)
-    path = here/'results/layout.json'
+    path = manifest
     if path.exists():
         assert info == json.loads(path.read_text())
     else:

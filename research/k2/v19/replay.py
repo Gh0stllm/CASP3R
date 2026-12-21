@@ -53,10 +53,10 @@ class Compiled(b.Standard):
             os.chdir(here)
         for k in ('dictionary','pages_per_call','pages_per_child','balance'):
             self.info.pop(k)
-        self.info.update(groups_per_read=groups, kernel='tiles')
+        self.info.update(groups_per_read=groups, kernel='uniform' if tiles.uniform else 'tiles')
 
     def prime(self, unused):
-        spec = json.loads((here/'results/layout.json').read_text())
+        spec = json.loads(tiles.manifest.read_text())
         assert spec['checkpoint'] == self.info['checkpoint'] and spec['original_root'] == self.info['root']
         hashes = (directory/'hashes.bin').read_bytes()
         assert sha(hashes).hex() == spec['tile_hashes_sha256']
@@ -69,6 +69,12 @@ class Compiled(b.Standard):
         assert self.selmat.hex() in art['methodIdentifiers'].values()
         programs = {128: art['deployedBytecode']['object'], 129: evm.rpc('eth_getCode', addr, 'latest'),
                     130: artifact(b.previous, 'Pack')['deployedBytecode']['object']}
+        if tiles.uniform:
+            # Specialize the sole PUSH32 commitment, keeping every other byte.
+            original = json.loads((here/'results/layout.json').read_text())['root']
+            assert sha(bytes.fromhex(programs[128][2:])).hex() == '18a1b6197793708bac412af8fb53d2f31518fbe0e7a2232a21dda154cc158de5'
+            assert programs[128].count('7f'+original) == 1
+            programs[128] = programs[128].replace('7f'+original, '7f'+spec['root'])
         assert spec['root'] in programs[128]
         codes = {}
         for n, code in programs.items():
@@ -113,44 +119,96 @@ class Compiled(b.Standard):
             self.stats['max_inside'] = max(self.stats.get('max_inside', 0), peak)
         return result
 
+class Tuned(Compiled):
+    def __init__(self, a, schedule):
+        super().__init__(a, 26)
+        self.rpc.close()
+        self.rpc.pool = ThreadPoolExecutor(max_workers=10)
+        self.balanced = schedule == 'balanced'
+        self.info.update(schedule=schedule, workers=10)
+
+    def prepare(self, key, v):
+        pre = len(v)>2
+        if key.endswith('.q_proj'): n=16 if pre else (8 if self.balanced else 6)
+        elif key.endswith(('.k_proj', '.v_proj')): n=8 if pre else 4
+        elif key.endswith(('.gate_proj', '.up_proj')): n=20 if pre or self.balanced else 16
+        elif key.endswith(('.o_proj', '.down_proj')): n=8 if pre else 3
+        else: n=26
+        self.limit=n
+        yield from super().prepare(key,v)
+
+    def rpc_features(self, msgs, d):
+        if self.balanced and d not in (1024, 256):
+            return super().rpc_features(msgs, d)
+        # Parallelize heavy packs, with the same execution order inside each.
+        n=min(8,max(1,(len(msgs)+5)//6)) if len(msgs)>1 else 1
+        if d==256:
+            n=min(n,max(1,64//(max(map(len,msgs))//1536)))
+        parts=[b.run.record(m,64+32*d) for m in msgs]
+        self.d['calls']+=len(parts)
+        packets=[b'\x02'+b''.join(parts[j:j+n]) for j in range(0,len(parts),n)]
+        raw=b''.join(self.issue(packets,'feature_reads'))
+        assert len(raw)==len(parts)*16*d
+        a=np.frombuffer(raw,dtype='>i8').reshape(len(msgs),d,2)
+        vals=a[:,:,0]+(a[:,:,1]<0)+np.ldexp(a[:,:,1].astype('float64'),-64)
+        return torch.from_numpy(vals.astype('float32'))
+
 @torch.inference_mode()
 def main():
-    p=argparse.ArgumentParser()
-    p.add_argument('--case',choices=['math','japan','both'],default='math')
-    p.add_argument('--groups',type=int,choices=range(1,161),default=12)
-    p.add_argument('--name',required=True)
-    args=p.parse_args()
-    if not args.name.isidentifier() or Path('results',args.name+'.json').exists():p.error('Use an unused record name')
-
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--case', choices=['math', 'japan', 'both', 'long'], default='both')
+    parser.add_argument('--schedule', choices=['compiled', 'shape', 'balanced'], default='compiled')
+    parser.add_argument('--groups', type=int, choices=range(1,161), default=12,
+                        help='Maximum 64-row groups for the compiled schedule')
+    parser.add_argument('--name', required=True)
+    args = parser.parse_args()
+    output = Path('results', args.name+'.json')
+    if not args.name.isidentifier() or output.exists():
+        parser.error('Use an unused record name')
     torch.set_num_threads(1)
-    tok=Tokenizer.from_file(str(cache/'tokenizer.json'))
-    refs=json.loads((previous/'results/scheduled.json').read_text())['runs']
+    tok = Tokenizer.from_file(str(cache/'tokenizer.json'))
+    if args.case == 'long':
+        refs = json.loads((b.previous/'results/tight8.json').read_text())['runs']
+    else:
+        refs = json.loads((previous/'results/scheduled.json').read_text())['runs']
+        if args.case != 'both':
+            refs = [refs[int(args.case == 'japan')]]
     with evm.anvil():
-        begin=clock()
-        node=Compiled(Run(single=True),args.groups)
+        begin = clock()
+        if args.schedule == 'compiled':
+            node = Compiled(Run(single=True), args.groups)
+        else:
+            b.run.CAP = 50_000_000
+            node = Tuned(Run(single=True), args.schedule)
         try:
-            info=node.info
-            block=evm.rpc('eth_blockNumber')
-            info.update(setup=clock()-begin,start=block,runs=[])
-            print('Setup',info['setup'],info['node'],flush=True)
-            info['checks']=b.controls(node)
-            for ix in {'math':[0],'japan':[1],'both':[0,1]}[args.case]:
-                ref=refs[ix]
-                ids=tok.encode(ref['prompt'],add_special_tokens=False).ids
-                row=dict(prompt=ref['prompt'],steps=[],tokens=[])
+            info = node.info
+            block = evm.rpc('eth_blockNumber')
+            info.update(setup=clock()-begin, start=block, runs=[])
+            print('Setup', info['setup'], info['node'], flush=True)
+            info['checks'] = b.controls(node)
+            for ref in refs:
+                ids = tok.encode(ref['prompt'], add_special_tokens=False).ids
+                row = dict(prompt=ref['prompt'], steps=[], tokens=[])
                 info['runs'].append(row)
-                t0=clock()
-                for j in range(2):
-                    t=node.attempt(ids if not j else row['tokens'][-1:],j==0)
+                t0 = clock()
+                for j, expected in enumerate(ref['steps']):
+                    t = node.attempt(ids if not j else row['tokens'][-1:], j == 0)
                     for k in ('hashes','ids','emitted','products','pages','feature_calls'):
-                        assert t[k]==ref['steps'][j][k],k
-                    row['steps'].append(t);row['tokens'].append(t['emitted'])
-                    row['answer']=tok.decode(row['tokens'])
-                    row['wall_seconds']=clock()-t0
-                    if not j:row['first_wall']=row['wall_seconds']
-                    print(repr(row['answer']),row['wall_seconds'],t['gas_inside'],flush=True)
-                    info['end']=evm.rpc('eth_blockNumber')
-                    assert info['end']==block
-                    save(args.name,info)
-        finally:node.rpc.close()
-if __name__=='__main__':main()
+                        assert t[k] == expected[k], k
+                    row['steps'].append(t)
+                    row['tokens'].append(t['emitted'])
+                    row['answer'] = tok.decode(row['tokens'])
+                    row['wall_seconds'] = clock()-t0
+                    if not j:
+                        row['first_wall'] = row['wall_seconds']
+                    print(repr(row['answer']), row['wall_seconds'], t['gas_inside'], flush=True)
+                    info['end'] = evm.rpc('eth_blockNumber')
+                    assert info['end'] == block
+                    save(args.name, info)
+                assert row['answer'] == ref['answer'] and row['tokens'] == ref['tokens']
+        finally:
+            node.rpc.close()
+
+
+if __name__ == '__main__':
+    main()

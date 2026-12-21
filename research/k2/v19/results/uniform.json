@@ -1,0 +1,11 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "original_root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "root": "fbdcacc6625bdae2cebf3b60cd109e22af453fa393f09c348f2d2e7f50952d94",
+  "weights": 979501056,
+  "tiles": 478272,
+  "code_bytes": 7490620992,
+  "max_tile_bytes": 16679,
+  "tile_hashes_sha256": "45a83f9d72bbe75eb53de4c58cbbf75f1f2724a6c81e3530898caf4720b8144e",
+  "groups": 8172
+}
