@@ -1,0 +1,106 @@
+{
+  "node": "anvil/v1.8.5",
+  "chain": 31337,
+  "cap": 900000000000,
+  "pages": {
+    "0x200": {
+      "count": 3,
+      "size": 54267,
+      "gas": 11537056
+    },
+    "0x205": {
+      "count": 1,
+      "size": 18913,
+      "gas": 4006332
+    },
+    "0x100": {
+      "count": 57822,
+      "size": 1418747162,
+      "gas": 309854997090
+    },
+    "0x302": {
+      "count": 57,
+      "size": 1061625,
+      "gas": 221739435
+    },
+    "0x303": {
+      "count": 32,
+      "size": 49184,
+      "gas": 11946680
+    },
+    "0x304": {
+      "count": 1,
+      "size": 7329,
+      "gas": 1564815
+    },
+    "0x400": {
+      "count": 5282,
+      "size": 129796100,
+      "gas": 28349074519
+    },
+    "0x500": {
+      "count": 11,
+      "size": 169035,
+      "gas": 37135583
+    },
+    "0x5ff": {
+      "count": 1,
+      "size": 353,
+      "gas": 129508
+    }
+  },
+  "contracts": {
+    "vector": {
+      "code_bytes": 2568,
+      "runtime_sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+      "gas": 609665
+    },
+    "dense": {
+      "code_bytes": 2798,
+      "runtime_sha256": "b8d60ab5d6dcbc6909ac630adc26ee13aa8d6a5a3eadb928e4695cc77fd69ecd",
+      "gas": 657867
+    },
+    "reader": {
+      "code_bytes": 4063,
+      "runtime_sha256": "d8a61e640eb827b39c6ccfe7a80133ee060655d5bf45c3bbf958e55926547754",
+      "gas": 931261
+    },
+    "model": {
+      "code_bytes": 8544,
+      "runtime_sha256": "7b1ce236e7cb2402c23af945eaf6b5225ccb1167955ca6092f92e5aa27d38de5",
+      "gas": 1925088
+    }
+  },
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "catalog": "af16bd5878f0e6debc2b8c6749fdfc35313262d767dec793259b63dded0896f3",
+  "root": "1fd6da3cffab81510d8a3b641612a7d062cf72ee03f4be0c8b6674e08548e283",
+  "page_bytes": 1549903968,
+  "page_gas": 338492131018,
+  "total_estimate": 338496254899,
+  "eth_at_005": 16.92481274495,
+  "block": "0x4",
+  "tested": [
+    0,
+    15,
+    16,
+    16977,
+    64255
+  ],
+  "prediction": {
+    "tokens": [
+      13
+    ],
+    "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+    "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+    "inner_gas": 62294439593,
+    "last_position_gas": 62293353558,
+    "seconds": 69.164562625,
+    "calldata_bytes": 164,
+    "result_bytes": 224,
+    "eth_calls": 1,
+    "ids": [
+      0,
+      16977
+    ]
+  }
+}

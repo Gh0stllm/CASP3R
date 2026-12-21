@@ -1,0 +1,51 @@
+{
+  "catalog": "6bcf4fbcbcb5c66ef34b18ffdec471884ffdd0966095290868b743d6cb92aab5",
+  "aux_bytes": 198831326,
+  "aux_accounts": 9342,
+  "parameters": 1078285824,
+  "vector": {
+    "code_bytes": 2568,
+    "runtime_sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "gas": 609665
+  },
+  "kernel": {
+    "code_bytes": 2798,
+    "runtime_sha256": "b8d60ab5d6dcbc6909ac630adc26ee13aa8d6a5a3eadb928e4695cc77fd69ecd",
+    "gas": 657867
+  },
+  "model": {
+    "code_bytes": 8833,
+    "runtime_sha256": "4b61e5bbc251c7a7a3f0226bd75521e4f7a5369b919670dcd801af420ad38194",
+    "gas": 1978455
+  },
+  "block": "0x3",
+  "chain": 31337,
+  "cap": 900000000000,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "setup": 10.79720025,
+  "node": "anvil/v1.8.5",
+  "parallel": false,
+  "probes": 9,
+  "tamper": 3,
+  "runs": [
+    {
+      "tokens": [
+        13
+      ],
+      "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+      "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+      "inner_gas": 62266726003,
+      "last_position_gas": 62265632103,
+      "seconds": 63.664247124999996,
+      "calldata_bytes": 164,
+      "result_bytes": 224,
+      "eth_calls": 1,
+      "ids": [
+        0,
+        16977
+      ],
+      "answer": ","
+    }
+  ],
+  "wall_seconds": 63.776013458
+}
