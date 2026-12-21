@@ -1,0 +1,294 @@
+{
+  "chain": 31337,
+  "node": "anvil/v1.8.5",
+  "cap": 50000000,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "root": "fbdcacc6625bdae2cebf3b60cd109e22af453fa393f09c348f2d2e7f50952d94",
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "code": "ba9f8a5c5cc5df280d4927d2a4525c9608bb6414e8ec600341207beedd090da6",
+  "original_root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "weights": 979501056,
+  "tiles": 478272,
+  "code_bytes": 7490620992,
+  "max_tile_bytes": 16679,
+  "tile_hashes_sha256": "45a83f9d72bbe75eb53de4c58cbbf75f1f2724a6c81e3530898caf4720b8144e",
+  "groups": 8172,
+  "contracts": {
+    "128": "ba9f8a5c5cc5df280d4927d2a4525c9608bb6414e8ec600341207beedd090da6",
+    "129": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "130": "a0c296c990374717d8f05f8e45ba0f4fa3de9580ca83467ff5bb2ad18a9378b8"
+  },
+  "accounts": 478272,
+  "load_seconds": 24.177831166,
+  "engine": "anvil",
+  "profile": "wide",
+  "memo_pages": false,
+  "groups_per_read": 26,
+  "kernel": "uniform",
+  "schedule": "shape",
+  "workers": 10,
+  "setup": 25.015673125,
+  "start": "0x3",
+  "runs": [
+    {
+      "prompt": "<|begin_of_text|>The capital of Japan is",
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            856,
+            7030,
+            329,
+            7642,
+            394
+          ],
+          "emitted": 31028,
+          "seconds": 12.537150125,
+          "audit_seconds": 0.2280677920000045,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "483436bf94d45f966464fc1c9bdb9544deb656213e57331cbf0493ae32338082",
+            "f3f2f693cc5aec1e1d37d3d36c6795f7bffd29a4a01ee632494cd34331df1ba7",
+            "bf45c83c9c2a0e9cc2651b4ee837eba24e40b0b983de588887abee5711bf6e4f",
+            "68d457a98263d8d26e5c5d2d2229ae6295b29de9aef92956a53cd19bfc70504e",
+            "ab992e51b455cddffb2419a34c42c64fb4fd007195dbaf7c80f23472006eb56e"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 1551,
+          "projection_reads": 1551,
+          "feature_reads": 1179,
+          "transport_groups": 312,
+          "raw_bytes": 216610863,
+          "gas_inside": 49819366221,
+          "feature_reads_seconds": 1.4399558479999683,
+          "projection_reads_seconds": 10.80911254199998,
+          "max_inside": 47919908,
+          "eth_calls": 2730,
+          "http_posts": 2730
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            31028
+          ],
+          "emitted": 13,
+          "seconds": 4.705672415999999,
+          "audit_seconds": 0.04627112499999697,
+          "hashes": [
+            "cfd9fa1d02298a1813775e192afc6eaff3f95760db63ba48ce721b5653f3b85e"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 80455711,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.4671947060000434,
+          "projection_reads_seconds": 4.143893084999995,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            13
+          ],
+          "emitted": 6783,
+          "seconds": 4.548920584000001,
+          "audit_seconds": 0.04715449999999777,
+          "hashes": [
+            "6c8bdd4127b58e80a1131520c25ec3bf6b9a8ef20e7b682bc310bae73fc9d7f3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 80799775,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.47941291500005434,
+          "projection_reads_seconds": 3.9779330439999967,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            6783
+          ],
+          "emitted": 316,
+          "seconds": 4.726737667000002,
+          "audit_seconds": 0.04843766699999463,
+          "hashes": [
+            "748628aca70b7572cfb6faccfc6111245af5ba46541543f32e3eecc45dad928c"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 81143839,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.5105446719999591,
+          "projection_reads_seconds": 4.119535125999995,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            316
+          ],
+          "emitted": 294,
+          "seconds": 5.030516124999998,
+          "audit_seconds": 0.053152332999999885,
+          "hashes": [
+            "2239ec54ef801cb9ad578643dcfa5f2843ea49e107827658983d111ffcff8e1d"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 81487903,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.5472305829999442,
+          "projection_reads_seconds": 4.377541005000026,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            294
+          ],
+          "emitted": 633,
+          "seconds": 5.030032083000002,
+          "audit_seconds": 0.05363816599999893,
+          "hashes": [
+            "a6619e059e3b8e151876f0961fa20cfe9092b927fd007007d8eadf55acca7adf"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 81831967,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.5684172050000456,
+          "projection_reads_seconds": 4.353890420000106,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            633
+          ],
+          "emitted": 7419,
+          "seconds": 5.181413166000006,
+          "audit_seconds": 0.05355900000000702,
+          "hashes": [
+            "34eecb96a9e80045765d386a89142ac1248f633a0a9a0e6e96f5f733d1d3a4a8"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 82176031,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.6059764270000585,
+          "projection_reads_seconds": 4.460823296999962,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            7419
+          ],
+          "emitted": 7301,
+          "seconds": 5.586587792000003,
+          "audit_seconds": 0.05489641699999481,
+          "hashes": [
+            "7d135145948f5e46db7ade36c62656cafd15735dab026d4f84389872f27e2859"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 1047,
+          "projection_reads": 1047,
+          "feature_reads": 395,
+          "transport_groups": 312,
+          "raw_bytes": 82520095,
+          "gas_inside": 18098098533,
+          "feature_reads_seconds": 0.6400101700001102,
+          "projection_reads_seconds": 4.825847781000093,
+          "max_inside": 46143529,
+          "eth_calls": 1442,
+          "http_posts": 1442
+        }
+      ],
+      "tokens": [
+        31028,
+        13,
+        6783,
+        316,
+        294,
+        633,
+        7419,
+        7301
+      ],
+      "answer": " Tokyo, located in the Kanto region",
+      "wall_seconds": 47.941702125,
+      "first_wall": 12.765788416999996
+    }
+  ],
+  "checks": [
+    {
+      "key": "model.layers.0.mlp.gate_proj",
+      "pages": 13,
+      "gas": 28523065,
+      "result": "e35092930f3fccfe7a745d17e3d07cc6160b615bae4b155e5d001c8ee2785f87",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.17.self_attn.o_proj",
+      "pages": 4,
+      "gas": 7489370,
+      "result": "151a697f02fff90d1fdd8e6f19b2e12ae5b5af72569c9ba25278e1668fc54539",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.27.mlp.down_proj",
+      "pages": 8,
+      "gas": 18702330,
+      "result": "8700c2895974aaf159c08ec2a61a77170a8e01e6fce785d849470e271d684398",
+      "tamper_reverted": true
+    }
+  ],
+  "end": "0x3"
+}

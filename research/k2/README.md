@@ -6,6 +6,8 @@ These are local, read-only experiments using the IFM K2-Horizon-0.9B checkpoint.
 | --- | ---: | ---: | ---: |
 | [v15 on Anvil](v15/) | 6,610 | 45.69–54.41 s | 23.50–31.58 s |
 | [v18 scheduled on Anvil](v18/) | 3,444 | 31.62–37.93 s | 14.84–19.17 s |
+| [v19 signed tiles on Anvil](v19/) | 3,142 | 15.23–15.25 s | 6.93–6.96 s |
+| [v19 shape schedule on Anvil](v19/) | 4,172 | 12.63–13.42 s | 4.78–5.00 s |
 | [v16 custom revm](v16/) | 1,824 | 5.50–5.78 s | 2.20–2.21 s |
 | [v16 with immutable page cache](v16/#faster-first-token-on-macos) | 1,824 | 4.74–4.92 s | 1.91–2.05 s |
 | [v17 tight, custom revm](v17/) | 1,100 | 4.87–5.46 s | 1.57–1.62 s |
@@ -16,4 +18,6 @@ For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results 
 
 [v18](v18/) returns to unmodified Anvil. With a 12-page limit it used 47.9% fewer read calls and 34.25% less gas inside the projection routines than v15. The model steps took 46.46 s for arithmetic and 57.10 s for Japan across two generated tokens. The five-second target remains open for this backend.
 
-Start with the [v18 results and replay instructions](v18/) for standard EVM execution or [v17](v17/) for the customized interpreter. The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. Both paths use a host to orchestrate calls and maintain conversation state. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
+[v19](v19/) compiles the same 979,501,056 projection coefficients into standard EVM code. Signed tiles reduced projection gas per decode step by 61.8% and calls by 8.8% across two tokens. The faster shape schedule uses more calls. An [eight-token uniform run](v19/results/uniform8.json) took 47.94 s after setup, including 12.77 s for the first token and an average of 5.03 s for each of the next seven, with audits included. That run required 7.49 GB of executable tiles. Sustained sub-five-second delivery remains open.
+
+Start with the [v19 results and replay instructions](v19/) for standard EVM execution or [v17](v17/) for the customized interpreter. The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. Both paths use a host to orchestrate calls and maintain conversation state. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
