@@ -37,8 +37,7 @@ def directory_tree(hashes):
     return groups, tree(leaves)
 
 
-def build():
-    directory.mkdir(exist_ok=True)
+def checked_plan():
     source = cache/'restored.safetensors'
     assert layout.hashfile(source) == digest
     ix = layout.index()
@@ -55,8 +54,18 @@ def build():
                 r = min(h-j, per)
                 assert next(it) == (f.tell(), w, r, sha(word(w)+word(r)+sha(f.read(2*w*r))))
     assert next(it, None) is None and len(plan) == 197
-    (directory/'plan').write_text(''.join(plan))
-    exe = Path(os.getenv('CARGO_TARGET_DIR', 'target')).resolve()/'release/k2-tiles'
+    return ''.join(plan), orig
+
+
+def compiler():
+    return (here/os.getenv('CARGO_TARGET_DIR', 'target')).resolve()/'release/k2-tiles'
+
+
+def build():
+    directory.mkdir(exist_ok=True)
+    plan, orig = checked_plan()
+    (directory/'plan').write_text(plan)
+    exe = compiler()
     n, size, peak = map(int, subprocess.check_output([exe]).split())
     hashes = (directory/'hashes.part').read_bytes()
     _, levels = directory_tree(hashes)

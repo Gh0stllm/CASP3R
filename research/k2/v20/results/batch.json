@@ -1,0 +1,209 @@
+{
+  "chain": 31337,
+  "node": "anvil/v1.8.5",
+  "cap": 50000000,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "root": "ade51f3cba426818995902a30b70147cbede7cf4c24c9ce4e418c11efbe1646e",
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "code": "d139e773ffe181a410f52cce682d260cb52d283c62dd3ddfc499e9313e3f2940",
+  "original_root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "weights": 979501056,
+  "tile_columns": 192,
+  "tiles": 320640,
+  "code_bytes": 6804144809,
+  "max_tile_bytes": 23662,
+  "tile_hashes_sha256": "fc9d927638820eb16f48b5c25c15e044ac43453818c4b7893ad71d21be6d694c",
+  "groups": 8172,
+  "contracts": {
+    "128": "d139e773ffe181a410f52cce682d260cb52d283c62dd3ddfc499e9313e3f2940",
+    "129": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "130": "a0c296c990374717d8f05f8e45ba0f4fa3de9580ca83467ff5bb2ad18a9378b8"
+  },
+  "accounts": 320640,
+  "load_seconds": 29.555237709,
+  "stream": true,
+  "engine": "anvil",
+  "profile": "wide",
+  "memo_pages": false,
+  "groups_per_read": 26,
+  "kernel": "residue",
+  "schedule": "shape",
+  "workers": 10,
+  "setup": 30.459050125,
+  "start": "0x3",
+  "runs": [
+    {
+      "prompt": "<|begin_of_text|>17 + 28 =",
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            717,
+            1085,
+            222,
+            813,
+            468
+          ],
+          "emitted": 222,
+          "seconds": 13.578737208,
+          "audit_seconds": 0.21670466600000537,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "80f3a3b59122ad240cd7f12f5ab79c7c43ac0f8ba8781d0e8b6ab02865e808c0",
+            "6644c77814538d47270f9fe9ec2baebb37e804dd77db23d92f2a3c6ff573ebbe",
+            "4fd9b0d0fb1ab39e3c68ee2ce860e3a302ecce4734f7e5dfb2eac5b3d3e3d4fc",
+            "c7d86b701bddd4c2bca6d817be75f4672194698eca0c0b4a5ad66c7bf8fd4ef0",
+            "33b847328e351ec0e7d78e7a52440240fab354b1529dcc70f71a28d9b55d69e1"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 1551,
+          "projection_reads": 1551,
+          "feature_reads": 451,
+          "transport_groups": 312,
+          "raw_bytes": 216610135,
+          "gas_inside": 47303653777,
+          "feature_reads_seconds": 2.486764924999939,
+          "projection_reads_seconds": 10.787519044000007,
+          "max_inside": 45573945,
+          "eth_calls": 2002,
+          "http_posts": 313
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 921,
+          "seconds": 4.7778080829999965,
+          "audit_seconds": 0.05398112499999996,
+          "hashes": [
+            "0e0e1998c2c7668a8c384154aa9ce17c3e495c1208d1e51337e89a971ce335d3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 935,
+          "projection_reads": 935,
+          "feature_reads": 339,
+          "transport_groups": 312,
+          "raw_bytes": 77666855,
+          "gas_inside": 17160070059,
+          "feature_reads_seconds": 0.5500342020000133,
+          "projection_reads_seconds": 4.132493835999938,
+          "max_inside": 43796449,
+          "eth_calls": 1274,
+          "http_posts": 313
+        }
+      ],
+      "tokens": [
+        222,
+        921
+      ],
+      "answer": " 45",
+      "wall_seconds": 18.628692083000004,
+      "first_wall": 13.795601166000004
+    },
+    {
+      "prompt": "<|begin_of_text|>The capital of Japan is",
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            856,
+            7030,
+            329,
+            7642,
+            394
+          ],
+          "emitted": 31028,
+          "seconds": 13.692172708999998,
+          "audit_seconds": 0.23039933300000826,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "483436bf94d45f966464fc1c9bdb9544deb656213e57331cbf0493ae32338082",
+            "f3f2f693cc5aec1e1d37d3d36c6795f7bffd29a4a01ee632494cd34331df1ba7",
+            "bf45c83c9c2a0e9cc2651b4ee837eba24e40b0b983de588887abee5711bf6e4f",
+            "68d457a98263d8d26e5c5d2d2229ae6295b29de9aef92956a53cd19bfc70504e",
+            "ab992e51b455cddffb2419a34c42c64fb4fd007195dbaf7c80f23472006eb56e"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 1551,
+          "projection_reads": 1551,
+          "feature_reads": 451,
+          "transport_groups": 312,
+          "raw_bytes": 216610135,
+          "gas_inside": 47303653777,
+          "feature_reads_seconds": 2.5552019219999664,
+          "projection_reads_seconds": 10.827546132000009,
+          "max_inside": 45573945,
+          "eth_calls": 2002,
+          "http_posts": 313
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            31028
+          ],
+          "emitted": 13,
+          "seconds": 4.846361541999997,
+          "audit_seconds": 0.05426624999999774,
+          "hashes": [
+            "cfd9fa1d02298a1813775e192afc6eaff3f95760db63ba48ce721b5653f3b85e"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 935,
+          "projection_reads": 935,
+          "feature_reads": 339,
+          "transport_groups": 312,
+          "raw_bytes": 77666855,
+          "gas_inside": 17160070059,
+          "feature_reads_seconds": 0.5689449209999253,
+          "projection_reads_seconds": 4.18053616500012,
+          "max_inside": 43796449,
+          "eth_calls": 1274,
+          "http_posts": 313
+        }
+      ],
+      "tokens": [
+        31028,
+        13
+      ],
+      "answer": " Tokyo,",
+      "wall_seconds": 18.82468875,
+      "first_wall": 13.922803875000007
+    }
+  ],
+  "batch": true,
+  "checks": [
+    {
+      "key": "model.layers.0.mlp.gate_proj",
+      "pages": 13,
+      "gas": 27057464,
+      "result": "e2828f91d8c0000b3c47d4f7fbd1a9d1480d11262be3f0d2cfc9abb0a9031bed",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.17.self_attn.o_proj",
+      "pages": 4,
+      "gas": 7144737,
+      "result": "748496441e7cef31df66e5d55657a8bc8bbfa86453c336dd57fb6c9aa9cc4914",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.27.mlp.down_proj",
+      "pages": 8,
+      "gas": 17814715,
+      "result": "2d30ed534020104d2829f58b662b98e3e65d2abe703426769f4574bfa4879f1c",
+      "tamper_reverted": true
+    }
+  ],
+  "end": "0x3"
+}

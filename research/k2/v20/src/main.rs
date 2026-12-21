@@ -211,10 +211,27 @@ fn main() {
     let cache = PathBuf::from(env::var_os("K2CACHE").unwrap());
     let out = cache.join("tiles20");
     let mut f = File::open(cache.join("restored.safetensors")).unwrap();
-    let mut data = BufWriter::with_capacity(1 << 22, File::create(out.join("data.part")).unwrap());
-    let mut hashes = BufWriter::new(File::create(out.join("hashes.part")).unwrap());
+    // Stream mode consumes a pinned plan on stdin, emits length, code,
+    // and Keccak digest per tile, and never opens a cache output file.
+    let stream = env::args().nth(1).as_deref() == Some("--stream");
+    let mut plan = String::new();
+    let dest: Box<dyn Write> = if stream {
+        std::io::stdin().read_to_string(&mut plan).unwrap();
+        Box::new(std::io::stdout().lock())
+    } else {
+        plan = fs::read_to_string(out.join("plan")).unwrap();
+        Box::new(File::create(out.join("data.part")).unwrap())
+    };
+    let mut data = BufWriter::with_capacity(1 << 20, dest);
+    let mut hashes = if stream {
+        None
+    } else {
+        Some(BufWriter::new(
+            File::create(out.join("hashes.part")).unwrap(),
+        ))
+    };
     let (mut total, mut bytes, mut max) = (0usize, 0usize, 0usize);
-    for line in fs::read_to_string(out.join("plan")).unwrap().lines() {
+    for line in plan.lines() {
         let [off, w, h]: [usize; 3] = line
             .split_whitespace()
             .map(|x| x.parse().unwrap())
@@ -234,7 +251,11 @@ fn main() {
             for (c, k) in batch {
                 data.write_all(&(c.len() as u16).to_be_bytes()).unwrap();
                 data.write_all(&c).unwrap();
-                hashes.write_all(&k).unwrap();
+                if let Some(h) = hashes.as_mut() {
+                    h.write_all(&k).unwrap()
+                } else {
+                    data.write_all(&k).unwrap()
+                }
                 total += 1;
                 bytes += c.len();
                 max = max.max(c.len());
@@ -243,6 +264,9 @@ fn main() {
     }
 
     data.flush().unwrap();
-    hashes.flush().unwrap();
-    println!("{total} {bytes} {max}");
+    assert_eq!(total, 320640);
+    if let Some(mut h) = hashes {
+        h.flush().unwrap();
+        println!("{total} {bytes} {max}");
+    }
 }
