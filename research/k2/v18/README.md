@@ -19,6 +19,14 @@ All entries use six prompt positions including BOS and two generated tokens. Com
 
 The arithmetic result begins with whitespace, so the visible 45 arrived at the second step. The other result was “ Tokyo,”. With the same 12-page limit as v15, the scheduled path cut computation time by 32.84% and 33.59% respectively. Both two-token measurements used 174,922,069,152 gas **inside the projection routines**, down 34.25% from 266,021,923,384. These sums exclude other contracts, transaction overhead and deployment. They are simulated gas accounting across many calls. Each prompt was measured once per configuration. Timing differences reflect the whole harness, including call scheduling, client workload and the v17 vector code.
 
+## Alternative request sizes
+
+The [isolated 50 million gas run](results/isolated50.json) used eight pages per projection request and split large feature packs. The arithmetic answer took 63.72 s across 4,660 successful reads. Model steps took 63.39 s, down 32.69% from 94.17 s for [v15 at the same cap](../v15/results/custom.json). The older run needed 10,046 reads. Every v18 inference request here was submitted with a gas field of 50 million. A public RPC may still enforce tighter constraints, and would need the actual state.
+
+The [isolated load-balancing run](results/isolatedBalance.json) varied projection group size by matrix. It used **2,692 calls** at the higher ceiling and finished in **63.88 s**. It cut requests by 59.27% relative to v15. The fixed 12-page schedule was faster in this set of trials, making it the preferred latency configuration. The parameter --pages is an upper bound in balanced mode.
+
+The [first cap test](results/cap50.json) and [first load-balancing test](results/balance.json) overlapped on the same computer. They are retained as correctness controls only. Their elapsed times are excluded. The two configurations ran again sequentially.
+
 ## What changed
 
 1. [layout.py](layout.py) checks the pinned IFM/K2-Horizon-0.9B checkpoint, v15 index hash and all 8,028 original page hashes. It rearranges each page into groups of eight adjacent columns across rows. Each original BF16 pattern maps to a two-byte offset into a 54,256-byte dictionary of signed integers scaled by 2^45. All 6,782 distinct encodings convert exactly. The builder reconstructs and compares all 979,501,056 source projection entries before finishing. The projection payload remains 1,959,002,112 bytes.

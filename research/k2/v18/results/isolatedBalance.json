@@ -1,0 +1,129 @@
+{
+  "chain": 31337,
+  "node": "anvil/v1.8.5",
+  "cap": 500000000,
+  "pages_per_call": 32,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "root": "61eee3374f2ff3c8e551550c13dcf26abf9de3d1cef1458fe46dd245ded8a946",
+  "norm": "290b2c83102a8264d12dd78b2c440511d3c44b53d1a3951decb8ee56bcac9c0e",
+  "dictionary": "20c150e3eeb9f94f71b301af86db8df42bb2f8cfc23a877206df28a0a4a08dfd",
+  "code": "ec1fad89af88452635d64c031655d7ceb5612609e04b57d4b3ff8d3dd8fec37b",
+  "kernel": "scheduled",
+  "original_root": "6c2230f53bb8d389974e6622f6b61531647e17affdb430d51073e2a3ed8e3f34",
+  "table": "20c150e3eeb9f94f71b301af86db8df42bb2f8cfc23a877206df28a0a4a08dfd",
+  "table_bytes": 54256,
+  "values": 6782,
+  "weights": 979501056,
+  "weight_bytes": 1959002112,
+  "pages": 8028,
+  "stripe": 8,
+  "base": 1024,
+  "contracts": {
+    "128": "ec1fad89af88452635d64c031655d7ceb5612609e04b57d4b3ff8d3dd8fec37b",
+    "129": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "130": "a0c296c990374717d8f05f8e45ba0f4fa3de9580ca83467ff5bb2ad18a9378b8"
+  },
+  "accounts": 87743,
+  "load_seconds": 13.34438975,
+  "engine": "anvil",
+  "profile": "wide",
+  "pages_per_child": 32,
+  "memo_pages": false,
+  "balance": true,
+  "setup": 14.193746208,
+  "start": "0x3",
+  "runs": [
+    {
+      "prompt": "<|begin_of_text|>17 + 28 =",
+      "steps": [
+        {
+          "mode": "eth_call",
+          "ids": [
+            0,
+            717,
+            1085,
+            222,
+            813,
+            468
+          ],
+          "emitted": 222,
+          "seconds": 46.517113916,
+          "audit_seconds": 0.2564318750000041,
+          "hashes": [
+            "00f2c3f456608e28e152f477def3084b2f3da4975a13b2c7a083ff8e95ce4ace",
+            "80f3a3b59122ad240cd7f12f5ab79c7c43ac0f8ba8781d0e8b6ab02865e808c0",
+            "6644c77814538d47270f9fe9ec2baebb37e804dd77db23d92f2a3c6ff573ebbe",
+            "4fd9b0d0fb1ab39e3c68ee2ce860e3a302ecce4734f7e5dfb2eac5b3d3e3d4fc",
+            "c7d86b701bddd4c2bca6d817be75f4672194698eca0c0b4a5ad66c7bf8fd4ef0",
+            "33b847328e351ec0e7d78e7a52440240fab354b1529dcc70f71a28d9b55d69e1"
+          ],
+          "feature_calls": 3042,
+          "products": 5383520256,
+          "pages": 22476,
+          "matrix_calls": 1371,
+          "projection_reads": 1371,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 212114571,
+          "gas_inside": 127638420746,
+          "eth_calls": 1570,
+          "http_posts": 1570
+        },
+        {
+          "mode": "eth_call",
+          "ids": [
+            222
+          ],
+          "emitted": 921,
+          "seconds": 17.043482249999997,
+          "audit_seconds": 0.05934770800000422,
+          "hashes": [
+            "0e0e1998c2c7668a8c384154aa9ce17c3e495c1208d1e51337e89a971ce335d3"
+          ],
+          "feature_calls": 522,
+          "products": 979501056,
+          "pages": 8028,
+          "matrix_calls": 923,
+          "projection_reads": 923,
+          "feature_reads": 199,
+          "transport_groups": 312,
+          "raw_bytes": 77537387,
+          "gas_inside": 46254850406,
+          "eth_calls": 1122,
+          "http_posts": 1122
+        }
+      ],
+      "tokens": [
+        222,
+        921
+      ],
+      "answer": " 45",
+      "wall_seconds": 63.878013833000004,
+      "first_wall": 46.773785125
+    }
+  ],
+  "checks": [
+    {
+      "key": "model.layers.0.mlp.gate_proj",
+      "pages": 16,
+      "gas": 91017315,
+      "result": "7ab72451da7ca53ea19bfceceafc6f69626e4198fbd0bfdd69f329f0b0aa7674",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.17.self_attn.o_proj",
+      "pages": 3,
+      "gas": 18163018,
+      "result": "a13d3c13300816ad135784297c243c4b7b8886c8218917129840c80975f3ce0c",
+      "tamper_reverted": true
+    },
+    {
+      "key": "model.layers.27.mlp.down_proj",
+      "pages": 8,
+      "gas": 47782275,
+      "result": "46cbc079180238e106a34b688b3318d21d3dab6f81d09f091f70fb234401e0fb",
+      "tamper_reverted": true
+    }
+  ],
+  "end": "0x3"
+}
