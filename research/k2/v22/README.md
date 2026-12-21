@@ -13,6 +13,8 @@ The [main replay](results/full.json) used Anvil 1.8.5, with 27.03 seconds for fi
 | The capital of Japan is | ` Tokyo,` | 1 | 91.77 s | 117,406,960,542 | 17,801,112,853 |
 | 17 + 28 = | ` 45` | 1 | 92.56 s | 117,414,362,078 | 17,801,023,846 |
 
+A [fresh prompt](results/fresh.json) sent through the custom prompt path used four input IDs. The contract predicted token 294 (` the`) after `Paris is in` in 51.81 seconds. A [separate CPU run](results/fresh_cpu.json) then selected the same ID. This one-token continuation tests numerical agreement only. It does not answer the geography question.
+
 The [v20 comparison](../v20/results/batch.json) used 3,276 calls, 294,276,990 raw bytes across requests and responses, and 18.63–18.82 seconds on the same two completions. Here the ABI input is 292 bytes and the return data is 256 bytes including the audit digests. The counts exclude JSON and HTTP overhead, provisioning, controls, and independent validation. The single call executes serially. It loses v20's concurrent RPC scheduling and paired prefill. All timing figures are single local observations.
 
 The reported gas is the difference between gasleft() readings inside generate, including tile verification. The final position figure includes the last full forward pass with output head and greedy choice. Neither figure is the cost of deploying the model or a fee paid to a network. The high simulation ceiling is essential for these measurements.
@@ -52,6 +54,7 @@ python -Bu edges.py
 python -Bu generate.py --name reproduction
 python -B verify.py reproduction
 python -Bu generate.py --prompt 'Paris is in' --tokens 1 --name custom
+NAME=custom PROMPT='<|begin_of_text|>Paris is in' STEPS=1 python -B ../v15/reference.py
 ~~~
 
 The harness starts and stops a private loopback node. The client runs with Python -I -S in an empty temporary working directory. The benchmark harness decodes returned IDs and checks the digests after the call. The --prompt path accepts a new completion without reading the v22 reference. To regenerate the control run use python -Bu fixture.py in a scratch copy. To regenerate the storage estimate move its saved report out of that copy first and run python -Bu footprint.py. Model weights are excluded from this repository.

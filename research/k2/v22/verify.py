@@ -45,3 +45,24 @@ for i,(ref,result) in enumerate(zip(refs,report['runs'])):
     assert result['seconds']>0
     print(cpu['full_text'],result['inner_gas'],'gas',round(result['seconds'],2),'s')
 print('Verified records for 392 layer states with KV, 4 logit arrays and 4 greedy decisions.')
+
+footprint=read('results/footprint.json')
+assert footprint['catalog']==report['catalog']
+assert footprint['byte_count']==report['tile_bytes']+report['aux_bytes']==7002976135
+assert footprint['pages']==report['tiles']+report['aux_accounts']==329982
+assert len(footprint['samples'])==17
+assert footprint['peak_gas']==max(s['local_creation_gas'] for s in footprint['samples'])
+assert footprint['estimated_creation_gas']==1529711457703
+assert 200*footprint['byte_count'] < footprint['estimated_creation_gas'] <= footprint['pages']*footprint['peak_gas']
+print('Storage estimate matches the model catalog and byte counts.')
+
+fresh=read('results/fresh.json')
+cpu=read('results/fresh_cpu.json')
+assert cpu['prompt']=='<|begin_of_text|>'+fresh['prompt']
+assert fresh['catalog']==report['catalog'] and fresh['checkpoint']==report['checkpoint']
+assert fresh['model']['runtime_sha256']==report['model']['runtime_sha256']
+test,=fresh['runs']
+assert test['tokens']==cpu['tokens']==[294] and test['ids']==[0,55243,394,316]
+assert fresh['prompt']+test['answer']==cpu['full_text']
+assert test['eth_calls']==1 and test['calldata_bytes']==228 and test['result_bytes']==224
+print('Custom prompt matched the independent CPU next-token ID:',test['tokens'][0])

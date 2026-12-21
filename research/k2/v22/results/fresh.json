@@ -1,0 +1,52 @@
+{
+  "catalog": "b70ad37fde89c1fd300f2384d2254ebdb99c11bc8afac83cc39b1f1274423ddc",
+  "aux_bytes": 198831326,
+  "aux_accounts": 9342,
+  "parameters": 1078285824,
+  "node": "anvil/v1.8.5",
+  "chain": 31337,
+  "cap": 900000000000,
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "tile_bytes": 6804144809,
+  "tiles": 320640,
+  "vector": {
+    "code_bytes": 2568,
+    "runtime_sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "gas": 609665
+  },
+  "model": {
+    "code_bytes": 9421,
+    "runtime_sha256": "561027e6e5922c45048e614211327810913098c44cab2a76d751104a1ebcb91d",
+    "gas": 2097068
+  },
+  "block": "0x2",
+  "setup_seconds": 28.11868425,
+  "runs": [
+    {
+      "ids": [
+        0,
+        55243,
+        394,
+        316
+      ],
+      "answer": " the",
+      "tokens": [
+        294
+      ],
+      "states": "72511ebd9c8947e789f0fcd775a5a63e5dd2fbc4df6e798492485248a2d9054c",
+      "logits": "e031bbbb94aadd485aca968ec66df409fb2a786ba14a54ccddf062ff43b5e7a8",
+      "inner_gas": 67437153110,
+      "last_position_gas": 17741717529,
+      "seconds": 51.81384625,
+      "calldata_bytes": 228,
+      "result_bytes": 224,
+      "eth_calls": 1
+    }
+  ],
+  "rejected": [
+    "invalid token",
+    "overlong context",
+    "changed projection"
+  ],
+  "prompt": "Paris is in"
+}

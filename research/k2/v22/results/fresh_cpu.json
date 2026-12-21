@@ -1,0 +1,21 @@
+{
+  "prompt": "<|begin_of_text|>Paris is in",
+  "tokens": [
+    294
+  ],
+  "full_text": "Paris is in the",
+  "steps": [
+    {
+      "winner": 294,
+      "top5": [
+        294,
+        265,
+        2926,
+        1268,
+        310
+      ],
+      "logit": 18.954687118530273,
+      "margin": 0.9280967712402344
+    }
+  ]
+}
