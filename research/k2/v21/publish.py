@@ -39,6 +39,8 @@ def main():
     a=json.load(open('out/Inscription.sol/Inscription.json'))
     sel=bytes.fromhex(next(v for k,v in a['methodIdentifiers'].items() if k.startswith('publish(')))
     result=Path('results/publication.json')
+    if result.exists():
+        raise FileExistsError('Use a fresh working copy for publication measurements')
     records=[]
     with evm.anvil(), packed.open('rb') as f, tempfile.TemporaryFile(dir=cache) as recovered:
         assert int(evm.rpc('eth_chainId'),16)==31337

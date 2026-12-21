@@ -132,10 +132,9 @@ contract Witness {
                 let v := sar(192, lanes)
                 let t := signextend(7, shr(128, lanes))
                 let bound := shl(61, 1)
-                if or(iszero(lt(add(v, bound), shl(1, bound))), iszero(lt(add(t, bound), shl(1, bound)))) { revert(
-                    0,
-                    0
-                ) }
+                if or(iszero(lt(add(v, bound), shl(1, bound))), iszero(lt(add(t, bound), shl(1, bound)))) {
+                    revert(0, 0)
+                }
                 mstore(add(add(input, 32), shl(5, i)), add(v, shl(128, t)))
             }
         }

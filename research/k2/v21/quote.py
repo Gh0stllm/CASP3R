@@ -4,6 +4,15 @@ from decimal import Decimal
 from pathlib import Path
 
 
+def capacity(price, setup, largest, count):
+    """Conservative chunk count at the largest gas usage in the rehearsal."""
+    if price==0:
+        return count
+    n,d=price.as_integer_ratio()
+    units=(10**9*d-1)//n
+    return max(0,min(count,(units-setup)//largest))
+
+
 def quote(price):
     if not price.is_finite() or price<0:
         raise ValueError('Use a nonnegative finite effective gas price in gwei')
@@ -24,6 +33,12 @@ def quote(price):
     print('Combined (ETH)',cost)
     print('Strictly below 1 ETH',cost<1)
     print('Break-even gas-weighted average (gwei)',billion/total)
+    at_peak=capacity(price,gas,p['largest_gas'],p['transactions'])
+    if cost<1:
+        print('All chunks fit at measured gas (no buffer).')
+    else:
+        print('Chunks below 1 ETH using the largest observed payload gas for every chunk',at_peak)
+        print('Corresponding archive bytes',min(p['archive_bytes'],at_peak*p['payload_per_tx']))
     print('Excludes optional cache, provider costs, failed transactions and retries.')
     return total
 

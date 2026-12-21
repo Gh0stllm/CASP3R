@@ -55,10 +55,9 @@ contract Features {
                 if iszero(eq(returndatasize(), r)) { revert(0, 0) }
                 switch mode
                 case 2 {
-                    if or(iszero(eq(mload(tmp), 32)), iszero(eq(mload(add(tmp, 32)), shr(5, sub(r, 64))))) { revert(
-                        0,
-                        0
-                    ) }
+                    if or(iszero(eq(mload(tmp), 32)), iszero(eq(mload(add(tmp, 32)), shr(5, sub(r, 64))))) {
+                        revert(0, 0)
+                    }
                     for { let z := 64 } lt(z, r) { z := add(z, 32) } {
                         let v := mload(add(tmp, z))
                         if iszero(eq(signextend(15, v), v)) { revert(0, 0) }
