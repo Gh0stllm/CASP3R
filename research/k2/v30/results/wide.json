@@ -1,0 +1,172 @@
+{
+  "catalog": "af16bd5878f0e6debc2b8c6749fdfc35313262d767dec793259b63dded0896f3",
+  "root": "1fd6da3cffab81510d8a3b641612a7d062cf72ee03f4be0c8b6674e08548e283",
+  "programs": [
+    "eb43493115595fab9369541f075440ec2ed278ac5fb6f7505b854bbcd82c495d",
+    "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "16ddd5daa502cf7b1b603422651733649d225bd35f7a1dcbde1bf37340f5c762",
+    "d8a61e640eb827b39c6ccfe7a80133ee060655d5bf45c3bbf958e55926547754"
+  ],
+  "accounts": 61618,
+  "backend": "v30 custom revm, numeric Reader address 131",
+  "setup": 2.6648109159999995,
+  "runs": [
+    {
+      "ids": [
+        0,
+        16977
+      ],
+      "tokens": [
+        13
+      ],
+      "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+      "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+      "inner_gas": 45125897572,
+      "accelerated": 979501056,
+      "seconds": 5.034193417,
+      "completed_seconds": [
+        5.032948917
+      ],
+      "cap": 900000000000,
+      "range_checked": 0
+    },
+    {
+      "ids": [
+        0,
+        856,
+        7030,
+        329,
+        7642,
+        394
+      ],
+      "tokens": [
+        31028,
+        13,
+        6783,
+        316,
+        294,
+        633,
+        7419,
+        7301
+      ],
+      "states": "6a0b03d1355eeaee5abd7354ca439b64e297a0cccf49bd9a54c88d1193cd685e",
+      "logits": "b15bcd826e6ff396161caa6f4101826e1aeb3ec3629926939767616d6d4632e0",
+      "inner_gas": 423508918935,
+      "accelerated": 9597616128,
+      "seconds": 37.279822125,
+      "completed_seconds": [
+        4.508530834,
+        9.150637542,
+        14.173638584,
+        17.622589625,
+        20.897724292,
+        24.10880775,
+        27.336000167,
+        30.7447875,
+        33.90722975,
+        37.277811084
+      ],
+      "cap": 900000000000,
+      "mean_followup": 3.300596071428571,
+      "range_checked": 0
+    }
+  ],
+  "controls": [
+    {
+      "width": 1536,
+      "mode": "one",
+      "status": 0,
+      "gas": 32974119,
+      "accelerated": 786432,
+      "sha256": "029938a8d5f23b0b8d6b87227514da05dbed4403b9dee545ebcd0b70c1a85297"
+    },
+    {
+      "width": 1536,
+      "mode": "pair",
+      "status": 0,
+      "gas": 33728164,
+      "accelerated": 786432,
+      "sha256": "a679eec85fc4b1e761f0cf5c154686d56a40633680eed1a725b55d5e8398625f"
+    },
+    {
+      "width": 1536,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 65943023,
+      "accelerated": 0,
+      "sha256": "aad3161ec87f01d10fcce62daa69ff2ff3f2a5dc3911a6a056b9dacf78960448"
+    },
+    {
+      "width": 1536,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 196608,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "width": 2048,
+      "mode": "one",
+      "status": 0,
+      "gas": 127956036,
+      "accelerated": 3145728,
+      "sha256": "d52e9949ea6108a2637e4adb1e03afe7efb4648e19aa51a799f6ab02c383a886"
+    },
+    {
+      "width": 2048,
+      "mode": "pair",
+      "status": 0,
+      "gas": 129257381,
+      "accelerated": 3145728,
+      "sha256": "ebcf5ee5c8533d8e13d415111677b088ed9f93d63846e89e01b1aba1325bb124"
+    },
+    {
+      "width": 2048,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 255783856,
+      "accelerated": 0,
+      "sha256": "40c8fa2aafe3ca9a98ca0aeab1b0b6f2626920d402a68ca7d1412a27246edc4d"
+    },
+    {
+      "width": 2048,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 131072,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "width": 5120,
+      "mode": "one",
+      "status": 0,
+      "gas": 351263044,
+      "accelerated": 7864320,
+      "sha256": "e6d5992ae8f1d8a762391268294445b047343c3bd70de7e103e8ac87218af86c"
+    },
+    {
+      "width": 5120,
+      "mode": "pair",
+      "status": 0,
+      "gas": 353949476,
+      "accelerated": 7864320,
+      "sha256": "337aba86cac1864471d76161ae18955e9f31c2294fedb271735bc7ab0aed8ab1"
+    },
+    {
+      "width": 5120,
+      "mode": "fallback",
+      "status": 0,
+      "gas": 702946092,
+      "accelerated": 0,
+      "sha256": "c8184c4877ed0bac9e0a5bf85243a813d6ba070f60a1d95ebc0f4b5f01e1c174"
+    },
+    {
+      "width": 5120,
+      "mode": "low_gas",
+      "status": 2,
+      "gas": 9000000,
+      "accelerated": 122880,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
