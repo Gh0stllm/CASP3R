@@ -1,0 +1,98 @@
+[
+  {
+    "width": 1536,
+    "mode": "one",
+    "status": 0,
+    "gas": 32974119,
+    "accelerated": 786432,
+    "sha256": "029938a8d5f23b0b8d6b87227514da05dbed4403b9dee545ebcd0b70c1a85297"
+  },
+  {
+    "width": 1536,
+    "mode": "pair",
+    "status": 0,
+    "gas": 33728164,
+    "accelerated": 786432,
+    "sha256": "a679eec85fc4b1e761f0cf5c154686d56a40633680eed1a725b55d5e8398625f"
+  },
+  {
+    "width": 1536,
+    "mode": "fallback",
+    "status": 0,
+    "gas": 65943023,
+    "accelerated": 0,
+    "sha256": "aad3161ec87f01d10fcce62daa69ff2ff3f2a5dc3911a6a056b9dacf78960448"
+  },
+  {
+    "width": 1536,
+    "mode": "low_gas",
+    "status": 2,
+    "gas": 9000000,
+    "accelerated": 196608,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "width": 2048,
+    "mode": "one",
+    "status": 0,
+    "gas": 127956036,
+    "accelerated": 3145728,
+    "sha256": "d52e9949ea6108a2637e4adb1e03afe7efb4648e19aa51a799f6ab02c383a886"
+  },
+  {
+    "width": 2048,
+    "mode": "pair",
+    "status": 0,
+    "gas": 129257381,
+    "accelerated": 3145728,
+    "sha256": "ebcf5ee5c8533d8e13d415111677b088ed9f93d63846e89e01b1aba1325bb124"
+  },
+  {
+    "width": 2048,
+    "mode": "fallback",
+    "status": 0,
+    "gas": 255783856,
+    "accelerated": 0,
+    "sha256": "40c8fa2aafe3ca9a98ca0aeab1b0b6f2626920d402a68ca7d1412a27246edc4d"
+  },
+  {
+    "width": 2048,
+    "mode": "low_gas",
+    "status": 2,
+    "gas": 9000000,
+    "accelerated": 131072,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "width": 5120,
+    "mode": "one",
+    "status": 0,
+    "gas": 351263044,
+    "accelerated": 7864320,
+    "sha256": "e6d5992ae8f1d8a762391268294445b047343c3bd70de7e103e8ac87218af86c"
+  },
+  {
+    "width": 5120,
+    "mode": "pair",
+    "status": 0,
+    "gas": 353949476,
+    "accelerated": 7864320,
+    "sha256": "337aba86cac1864471d76161ae18955e9f31c2294fedb271735bc7ab0aed8ab1"
+  },
+  {
+    "width": 5120,
+    "mode": "fallback",
+    "status": 0,
+    "gas": 702946092,
+    "accelerated": 0,
+    "sha256": "c8184c4877ed0bac9e0a5bf85243a813d6ba070f60a1d95ebc0f4b5f01e1c174"
+  },
+  {
+    "width": 5120,
+    "mode": "low_gas",
+    "status": 2,
+    "gas": 9000000,
+    "accelerated": 122880,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

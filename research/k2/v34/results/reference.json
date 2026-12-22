@@ -1,0 +1,29 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "turns": [
+    {
+      "prompt": "Context: We are taking the train to Kochi on Saturday. I booked a room at the Lotus Inn. My dog is named Pixel and he is coming too.\nThat sounds like a fun trip. What else do you have planned?\nFirst we will walk along the waterfront and have coffee. My sister will meet us near the old bridge at noon. She is bringing her camera.\nDo you already have plans for dinner?\nWe will have dinner at the hotel after the boat ride. On Sunday we will catch the afternoon train home.\nQuestion: What is the name of my dog?\nGive only the answer.",
+      "input_tokens": 134,
+      "output_tokens": 5,
+      "answer": "Pixel",
+      "completed": true,
+      "token_digest": "654e990acb92c7e4d97ea43a9bb8a6fc23bf93aa90f2a48746b977d1f6e6a518"
+    },
+    {
+      "prompt": "Context: We are taking the train to Kochi on Saturday. I booked a room at the Lotus Inn. My dog is named Pixel and he is coming too.\nThat sounds like a fun trip. What else do you have planned?\nFirst we will walk along the waterfront and have coffee. My sister will meet us near the old bridge at noon. She is bringing her camera.\nDo you already have plans for dinner?\nWe will have dinner at the hotel after the boat ride. On Sunday we will catch the afternoon train home.\nWhat is the name of my dog?\nPixel\nQuestion: Which hotel did I book?\nGive only the answer.",
+      "input_tokens": 143,
+      "output_tokens": 6,
+      "answer": "Lotus Inn",
+      "completed": true,
+      "token_digest": "f9375696fcb25bf9e97ce155bf745cee59f270abc4be160e5eedb850b7f9f5a4"
+    },
+    {
+      "prompt": "Context: We are taking the train to Kochi on Saturday. I booked a room at the Lotus Inn. My dog is named Pixel and he is coming too.\nThat sounds like a fun trip. What else do you have planned?\nFirst we will walk along the waterfront and have coffee. My sister will meet us near the old bridge at noon. She is bringing her camera.\nDo you already have plans for dinner?\nWe will have dinner at the hotel after the boat ride. On Sunday we will catch the afternoon train home.\nWhat is the name of my dog?\nPixel\nWhich hotel did I book?\nLotus Inn\nQuestion: Where are we going?\nGive only the answer.",
+      "input_tokens": 152,
+      "output_tokens": 5,
+      "answer": "Kochi",
+      "completed": true,
+      "token_digest": "13f218f524a5d3a35f05a5cbc815bd84d4108dc0080cd2419fb96fe0377ba1a3"
+    }
+  ]
+}

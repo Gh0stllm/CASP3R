@@ -1,0 +1,14 @@
+{
+  "backend": "CPU checkpoint only",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "history_messages": 15,
+  "seconds": 19.994347416,
+  "result": {
+    "prompt": "Can you write a short message to my family with our final plans? Include the name of my dog, the hotel we kept, when and where we meet my sister, what we chose instead of the boat ride and when we head home.",
+    "input_tokens": 549,
+    "output_tokens": 172,
+    "answer": "Subject: Final Plans for Saturday – Train to Kochi  \n\nHi everyone,  \n\nI’m writing to share our final plans for Saturday. We’re traveling to Kochi by train from Lotus Inn and will be staying at the pet-friendly room at Harbour House near the old bridge. Pixel is a large dog, so we’ll need to confirm the weight limit with the hotel.  \n\nWe’ll leave the bags at reception and walk to the waterfront for coffee. My sister will meet us at the lighthouse at two in the afternoon instead of noon. We’ll walk to the garden behind the museum (shaded, dog-friendly) and enjoy lunch there. We’ll have dinner at the hotel and then take the afternoon train back Sunday.  \n\nLooking forward to seeing you all!  \n\nBest,  \n[Your Name]",
+    "completed": true,
+    "token_digest": "e13a603b86e280ef4f8bb46131ea83806db7391cb14dfe6edceb90d77132f176"
+  }
+}

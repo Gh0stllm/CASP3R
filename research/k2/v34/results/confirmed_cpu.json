@@ -1,0 +1,14 @@
+{
+  "backend": "CPU checkpoint only",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "history_messages": 15,
+  "seconds": 10.893378417,
+  "result": {
+    "prompt": "Can you write a short message to my family with our final plans? Include the name of my dog, the hotel we kept, when and where we meet my sister, what we chose instead of the boat ride and when we head home. Use only facts explicitly confirmed in the conversation. Follow the latest change to each plan. Omit cancelled or unconfirmed details. Do not invent anything.",
+    "input_tokens": 579,
+    "output_tokens": 73,
+    "answer": "Final plans: Train arrives at 9:00 AM Saturday. Bags left at Lotus Inn reception. Walk to Harbour House near the old bridge for coffee. Meet sister at lighthouse on 2:00 PM Saturday. Walk to the garden behind the museum instead of boat ride. Dinner at Harbour House. Return by Sunday afternoon train.",
+    "completed": true,
+    "token_digest": "617bbd63ea39574d3f709b12ae99ec4a551770154798cc703494acb27c30694d"
+  }
+}

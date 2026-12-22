@@ -1,0 +1,14 @@
+{
+  "backend": "CPU checkpoint only",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "history_messages": 1,
+  "seconds": 7.08979,
+  "result": {
+    "prompt": "Context: We are taking the train to Kochi on Saturday. The booking is at Lotus Inn. My dog Pixel is coming too. What should I remember to pack?\nI spoke to the hotel. They have rooms but will only take dogs below five kilos. Pixel is larger than that. I need to change the booking.\nI found a pet-friendly room at Harbour House near the old bridge. I have cancelled Lotus Inn and confirmed the room at Harbour House for Saturday night.\nOur train gets in at nine in the morning. We will leave the bags at reception and walk to the waterfront for coffee. My sister is bringing her camera and meeting us at noon by the lighthouse.\nYes. We had planned a boat ride but my sister thinks the dog will be nervous on the water. We might take a short walk instead. What should we check first?\nThere is a garden with plenty of shade behind the museum, and dogs are allowed. We are going there instead of taking the boat. We will have dinner at the hotel.\nWe have seats on the afternoon train on Sunday, so I want to keep the morning free. My sister has just called. She will now meet us at two in the afternoon at the lighthouse on Saturday, instead of noon.\nQuestion: Can you write a short message to my family with our final plans? Include the name of my dog, the hotel we kept, when and where we meet my sister, what we chose instead of the boat ride and when we head home.\nGive only the answer.",
+    "input_tokens": 324,
+    "output_tokens": 59,
+    "answer": "My dog Pixel is coming with us. We are staying at Harbour House near the old bridge. We will meet my sister at the lighthouse at two in the afternoon on Saturday. We are taking a short walk instead of the boat ride. We will head home after dinner.",
+    "completed": true,
+    "token_digest": "05889de76fa9006fcf481625612e2807b79317942858cbe808959176fe9ca52e"
+  }
+}

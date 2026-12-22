@@ -1,0 +1,14 @@
+{
+  "backend": "CPU checkpoint only",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "history_messages": 1,
+  "seconds": 12.703470542,
+  "result": {
+    "prompt": "Context: We are taking the train to Kochi on Saturday. The booking is at Lotus Inn. My dog Pixel is coming too. What should I remember to pack?\nBring his usual food, a collapsible water bowl, his lead, waste bags and a familiar blanket. Check the train and hotel pet rules before leaving.\nI spoke to the hotel. They have rooms but will only take dogs below five kilos. Pixel is larger than that. I need to change the booking.\nLook for a place that confirms the weight limit in writing. How close do you want to be to the waterfront?\nI found a pet-friendly room at Harbour House near the old bridge. I have cancelled Lotus Inn and confirmed the room at Harbour House for Saturday night.\nGood. With the hotel sorted, what time are you getting into town?\nOur train gets in at nine in the morning. We will leave the bags at reception and walk to the waterfront for coffee. My sister is bringing her camera and meeting us at noon by the lighthouse.\nThat gives you time for a relaxed morning. Would you like to set aside a break before the afternoon activities?\nYes. We had planned a boat ride but my sister thinks the dog will be nervous on the water. We might take a short walk instead. What should we check first?\nCheck the weather and whether dogs are allowed on the path. Keep the route flexible and take a water break in the shade.\nThere is a garden with plenty of shade behind the museum, and dogs are allowed. We are going there instead of taking the boat. We will have dinner at the hotel.\nThat should leave enough time for a walk before dinner. What about the return journey?\nWe have seats on the afternoon train on Sunday, so I want to keep the morning free. My sister has just called. She will now meet us at two in the afternoon at the lighthouse on Saturday, instead of noon.\nGot it. That leaves a little more time for lunch on Saturday.\nQuestion: Can you write a short message to my family with our final plans? Include the name of my dog, the hotel we kept, when and where we meet my sister, what we chose instead of the boat ride and when we head home.\nGive only the answer.",
+    "input_tokens": 474,
+    "output_tokens": 111,
+    "answer": "Hi everyone!\n\nWe’re heading to Kochi on Saturday. Our dog, Pixel, is staying at Harbour House near the old bridge (he’s over 5kg, so we’ve confirmed the pet policy). We’ll be leaving at 9 AM, walking to the waterfront for coffee, and meeting my sister at the lighthouse at 2 PM instead of noon. We’re taking a short walk instead of the boat ride and will have dinner at the hotel. We’ll return to the hotel on Sunday.",
+    "completed": true,
+    "token_digest": "9fc32a6ad59d2a5cef9bd0dd610953dbb5dfb7b1f44a2e97fbec44fc65d75af3"
+  }
+}
