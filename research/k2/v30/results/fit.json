@@ -1,0 +1,37 @@
+[
+  {
+    "entries": 15,
+    "adjusted": 10106254,
+    "nonzero_anchors": 10022889,
+    "absolute": 3570546,
+    "coverage": 0.7389341073935424
+  },
+  {
+    "entries": 31,
+    "adjusted": 12238255,
+    "nonzero_anchors": 12133468,
+    "absolute": 1438545,
+    "coverage": 0.8948185979176415
+  },
+  {
+    "entries": 63,
+    "adjusted": 13258864,
+    "nonzero_anchors": 13142224,
+    "absolute": 417936,
+    "coverage": 0.9694419747309312
+  },
+  {
+    "entries": 127,
+    "adjusted": 13567329,
+    "nonzero_anchors": 13449278,
+    "absolute": 109471,
+    "coverage": 0.9919958616050538
+  },
+  {
+    "entries": 255,
+    "adjusted": 13647097,
+    "nonzero_anchors": 13512865,
+    "absolute": 29703,
+    "coverage": 0.997828220051474
+  }
+]

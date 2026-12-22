@@ -1,0 +1,177 @@
+[
+  {
+    "unroll": "Adjusted",
+    "contract": {
+      "code_bytes": 6607,
+      "runtime_sha256": "7272a98fc2c52855291bdd5f2a090192eff69ee649f9921ade2c4fd5dad689a7",
+      "gas": 1481393
+    },
+    "cases": [
+      {
+        "width": 1536,
+        "height": 512,
+        "index": 4,
+        "gas": 34472745,
+        "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e",
+        "seconds": 0.027591542000000135
+      },
+      {
+        "width": 2048,
+        "height": 1536,
+        "index": 5,
+        "gas": 132330364,
+        "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582",
+        "seconds": 0.10937791599999991
+      },
+      {
+        "width": 5120,
+        "height": 1536,
+        "index": 1,
+        "gas": 360083447,
+        "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6",
+        "seconds": 0.29769404200000005
+      }
+    ],
+    "total_gas": 526886556
+  },
+  {
+    "unroll": "Loop1",
+    "contract": {
+      "code_bytes": 6256,
+      "runtime_sha256": "04c9dee5c834a227fb6c069ab790b16bd8e13fed3b9cb5b57c39e9ab43df9c65",
+      "gas": 1405589
+    },
+    "cases": [
+      {
+        "width": 1536,
+        "height": 512,
+        "index": 4,
+        "gas": 34210572,
+        "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e",
+        "seconds": 0.028767666999999886
+      },
+      {
+        "width": 2048,
+        "height": 1536,
+        "index": 5,
+        "gas": 131413270,
+        "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582",
+        "seconds": 0.10915891599999994
+      },
+      {
+        "width": 5120,
+        "height": 1536,
+        "index": 1,
+        "gas": 357947846,
+        "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6",
+        "seconds": 0.29565750000000013
+      }
+    ],
+    "total_gas": 523571688
+  },
+  {
+    "unroll": "Loop2",
+    "contract": {
+      "code_bytes": 6346,
+      "runtime_sha256": "b432f7a3fca677490607516a4031b519cae47ce22026bc50a3ade764782fbbe4",
+      "gas": 1425019
+    },
+    "cases": [
+      {
+        "width": 1536,
+        "height": 512,
+        "index": 4,
+        "gas": 34007910,
+        "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e",
+        "seconds": 0.02851008300000002
+      },
+      {
+        "width": 2048,
+        "height": 1536,
+        "index": 5,
+        "gas": 130704306,
+        "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582",
+        "seconds": 0.11075349999999995
+      },
+      {
+        "width": 5120,
+        "height": 1536,
+        "index": 1,
+        "gas": 356297336,
+        "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6",
+        "seconds": 0.3030948750000002
+      }
+    ],
+    "total_gas": 521009552
+  },
+  {
+    "unroll": "Shared",
+    "contract": {
+      "code_bytes": 6435,
+      "runtime_sha256": "0b6e9f52da10338ba22d1583799333b546be2328a7e2812f670ca76a133178d1",
+      "gas": 1444303
+    },
+    "cases": [
+      {
+        "width": 1536,
+        "height": 512,
+        "index": 4,
+        "gas": 34168792,
+        "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e",
+        "seconds": 0.028994249999999777
+      },
+      {
+        "width": 2048,
+        "height": 1536,
+        "index": 5,
+        "gas": 131267038,
+        "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582",
+        "seconds": 0.11107945899999994
+      },
+      {
+        "width": 5120,
+        "height": 1536,
+        "index": 1,
+        "gas": 357608162,
+        "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6",
+        "seconds": 0.30331679199999995
+      }
+    ],
+    "total_gas": 523043992
+  },
+  {
+    "unroll": "Span",
+    "contract": {
+      "code_bytes": 6481,
+      "runtime_sha256": "eb43493115595fab9369541f075440ec2ed278ac5fb6f7505b854bbcd82c495d",
+      "gas": 1454154
+    },
+    "cases": [
+      {
+        "width": 1536,
+        "height": 512,
+        "index": 4,
+        "gas": 33455102,
+        "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e",
+        "seconds": 0.031002707999999934
+      },
+      {
+        "width": 2048,
+        "height": 1536,
+        "index": 5,
+        "gas": 128924102,
+        "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582",
+        "seconds": 0.11635366700000027
+      },
+      {
+        "width": 5120,
+        "height": 1536,
+        "index": 1,
+        "gas": 353102035,
+        "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6",
+        "seconds": 0.3214636670000002
+      }
+    ],
+    "total_gas": 515481239
+  }
+]
