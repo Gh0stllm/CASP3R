@@ -1,0 +1,97 @@
+{
+  "seed": 2801,
+  "epochs": 100,
+  "input_types": 1034,
+  "output_types": 761,
+  "examples": 2255,
+  "positions": 8678,
+  "training": [
+    {
+      "epoch": 1,
+      "language": 0.4084051847457886,
+      "arithmetic": 0.5646395683288574
+    },
+    {
+      "epoch": 11,
+      "language": 0.998383641242981,
+      "arithmetic": 0.772251307964325
+    },
+    {
+      "epoch": 21,
+      "language": 0.9994612336158752,
+      "arithmetic": 0.8743455410003662
+    },
+    {
+      "epoch": 31,
+      "language": 0.998383641242981,
+      "arithmetic": 0.9571083188056946
+    },
+    {
+      "epoch": 41,
+      "language": 1.0,
+      "arithmetic": 0.9961739778518677
+    },
+    {
+      "epoch": 51,
+      "language": 1.0,
+      "arithmetic": 1.0
+    },
+    {
+      "epoch": 61,
+      "language": 1.0,
+      "arithmetic": 1.0
+    },
+    {
+      "epoch": 71,
+      "language": 1.0,
+      "arithmetic": 1.0
+    },
+    {
+      "epoch": 81,
+      "language": 1.0,
+      "arithmetic": 1.0
+    },
+    {
+      "epoch": 91,
+      "language": 1.0,
+      "arithmetic": 1.0
+    },
+    {
+      "epoch": 100,
+      "language": 1.0,
+      "arithmetic": 1.0
+    }
+  ],
+  "logit_unit": 1.2281931711812374e-05,
+  "parameters": 110441,
+  "numeric_train": [
+    {
+      "token": 445,
+      "n": 432,
+      "teacher_correct": 295
+    },
+    {
+      "token": 1085,
+      "n": 895,
+      "teacher_correct": 861
+    }
+  ],
+  "array_hashes": {
+    "imap": "3d8c5176af95d85aa842ebc71c85283d01d0f908936ea78f37c141d8798a3693",
+    "tokens": "1aee75242495ab3fd6ff362ce9a5a96f6fdad81bcb56d34faa03a161a14444e7",
+    "emb": "609eb2d6530b370c8fb347947148d709bd0147ba4bdb27fb7d161cedd0dc4adc",
+    "hidden": "b538db6f6871cdec85a7fe67521bb608a37b0e72b39f6736ea20f35975cb7325",
+    "bias": "73c14de87e694f899b65d8ea1af7cad7c29372cde5a770afce495e6527bf2061",
+    "head": "37dfa9a72ff36ae7e737bb5b06754227af213d528dc40b1c0be6acd4e58319b8",
+    "offset": "f6ec4dad02d6cadfdb4c3a5448bc09cda0f9c9d4ca4c1d34ad46f8287c31c102",
+    "number_ids": "32ef49d4959e6c7e8cd561cefc3e5f79b28fb981031db4ff614666ba9fe8d2c6",
+    "operators": "b2685df8f3d093e9ebae8429a8719363173fe23353833537ab34ef3da41ec1cf",
+    "fourier": "f28d0ca9ecaf519beca79960c4cdcdbfd91cb69db2a61d21a763e2e422514488",
+    "linear": "080a0e73ec54968461531741650964e7e21a478688591a11daafa194d4f02724",
+    "teacher": "f1794df8b5192c29953e3942a1d7e282760c6934584b0e7988981f59b689008f",
+    "checked": "925536bb8294ec9a28608342fd5efc46f95de332ce58869ca383c21d3e88f2b5",
+    "linear_gain": "39ec1eb6b3023573002ee50f6603281f4f2b7454cdfa0ce13306971524a70836",
+    "teacher_gain": "215add46c701b6b386e9defe67bafeb9cba670b906fabf977355874716b718c9",
+    "checked_gain": "3c509a7791957bfb98d5b0f05b0b8e8f616c7b3681d1ccb2e129f8e85d98a3c3"
+  }
+}

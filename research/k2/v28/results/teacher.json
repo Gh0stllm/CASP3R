@@ -1,0 +1,8 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "train": 2255,
+  "test": 112,
+  "unique": 2367,
+  "max_len": 17,
+  "prompt_sha256": "e56ff5e8d69e38e68ae5bff22b720bde9a1c768a81ed20bf799be62b9a100a0c"
+}
