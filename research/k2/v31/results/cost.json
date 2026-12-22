@@ -1,0 +1,26 @@
+{
+  "plain": {
+    "pages": 57478,
+    "page_bytes": 1412572790,
+    "creation_gas": 308520487591,
+    "eth_at_005": 15.42602437955
+  },
+  "tree": {
+    "pages": 57478,
+    "page_bytes": 1412573697,
+    "creation_gas": 308520590980,
+    "eth_at_005": 15.426029549
+  },
+  "sparse": {
+    "pages": 57479,
+    "page_bytes": 1412583752,
+    "creation_gas": 308522941165,
+    "eth_at_005": 15.42614705825
+  },
+  "pruned": {
+    "pages": 57478,
+    "page_bytes": 1412566224,
+    "creation_gas": 308519064301,
+    "eth_at_005": 15.42595321505
+  }
+}
