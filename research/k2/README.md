@@ -53,4 +53,6 @@ For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results 
 
 [v35](v35/) resumes a prediction on a second fresh stock Anvil process using only the compact attention cache carried by ordinary HTTP `eth_call`. The next token took 33.37 seconds and 42.41 billion simulated inner gas. KV uses 114,688 bytes per position. Both nodes still required preloaded model state and a raised gas limit.
 
+[v36](v36/) reduces inner gas by 7.20% and 7.65% on the two v35 stock predictions and removes 10,502,220 bytes of position and catalog data. These are local measurements.
+
 Start with the [v25 comparison](v25/) for executable storage and latency tradeoffs, the [v23 compact model](v23/) for the projection kernel, the [v22 contract and results](v22/) for the smallest client, the [v20 results and replay instructions](v20/) for standard EVM execution or [v17](v17/) for the customized interpreter. The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. The v20 and v17 paths use a host to orchestrate calls and maintain conversation state. The v22 path keeps history inside the call. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
