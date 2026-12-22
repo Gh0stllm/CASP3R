@@ -1,0 +1,39 @@
+{
+  "reference": {
+    "pages": 61614,
+    "page_bytes": 1506769188,
+    "transactions": 20538,
+    "input_bytes": 1506933492,
+    "zero_bytes": 7769405,
+    "sha256": "632cca56385dce08bfe477cd0fd3df84abacb5ff7451cb6ca85aa714c15a96b5",
+    "deposit": 301353837600,
+    "calldata": 24017703012,
+    "fixed": 2402946000
+  },
+  "measured_v32_pages": 328790024732,
+  "residual_v32": 1015538120,
+  "v37": {
+    "pages": 61669,
+    "page_bytes": 1508837691,
+    "transactions": 20557,
+    "input_bytes": 1509002143,
+    "zero_bytes": 7759395,
+    "sha256": "71ea156192352af293a1f806833ff0d6dfc06c0d8918eb3e61a6bf989502d44f",
+    "deposit": 301767538200,
+    "calldata": 24050921548,
+    "fixed": 2405105000,
+    "estimated_page_gas": 329240497006
+  },
+  "v38": {
+    "pages": 61516,
+    "page_bytes": 1505114452,
+    "transactions": 20506,
+    "input_bytes": 1505278496,
+    "zero_bytes": 8342846,
+    "sha256": "33f57ad542092ea949af44cab05a4b899ae33e4d4c14e6a8ae5768d6cd348f6c",
+    "deposit": 301022890400,
+    "calldata": 23984341784,
+    "fixed": 2399138000,
+    "estimated_page_gas": 328420793039
+  }
+}

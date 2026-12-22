@@ -1,0 +1,162 @@
+[
+  {
+    "gap": 8,
+    "selector": 6,
+    "records": 14040704,
+    "padding": 781840,
+    "literals": 417936,
+    "bytes": 26242976
+  },
+  {
+    "gap": 8,
+    "selector": 5,
+    "records": 13440128,
+    "padding": 1201873,
+    "literals": 1438545,
+    "bytes": 27594388
+  },
+  {
+    "gap": 9,
+    "selector": 7,
+    "records": 13613392,
+    "padding": 46063,
+    "literals": 109471,
+    "bytes": 27664668
+  },
+  {
+    "gap": 9,
+    "selector": 5,
+    "records": 12578368,
+    "padding": 340113,
+    "literals": 1438545,
+    "bytes": 27766324
+  },
+  {
+    "gap": 9,
+    "selector": 6,
+    "records": 13918592,
+    "padding": 659728,
+    "literals": 417936,
+    "bytes": 27769104
+  },
+  {
+    "gap": 8,
+    "selector": 7,
+    "records": 14654016,
+    "padding": 1086687,
+    "literals": 109471,
+    "bytes": 27914164
+  },
+  {
+    "gap": 8,
+    "selector": 8,
+    "records": 14114316,
+    "padding": 467219,
+    "literals": 29703,
+    "bytes": 28347444
+  },
+  {
+    "gap": 7,
+    "selector": 6,
+    "records": 16819456,
+    "padding": 3560592,
+    "literals": 417936,
+    "bytes": 29003360
+  },
+  {
+    "gap": 7,
+    "selector": 5,
+    "records": 15558448,
+    "padding": 3320193,
+    "literals": 1438545,
+    "bytes": 29091852
+  },
+  {
+    "gap": 7,
+    "selector": 7,
+    "records": 16741504,
+    "padding": 3174175,
+    "literals": 109471,
+    "bytes": 29735516
+  },
+  {
+    "gap": 9,
+    "selector": 8,
+    "records": 14297664,
+    "padding": 650567,
+    "literals": 29703,
+    "bytes": 30501348
+  },
+  {
+    "gap": 8,
+    "selector": 4,
+    "records": 11072128,
+    "padding": 965874,
+    "literals": 3570546,
+    "bytes": 30890376
+  },
+  {
+    "gap": 9,
+    "selector": 4,
+    "records": 10813312,
+    "padding": 707058,
+    "literals": 3570546,
+    "bytes": 31853816
+  },
+  {
+    "gap": 7,
+    "selector": 8,
+    "records": 17135488,
+    "padding": 3488391,
+    "literals": 29703,
+    "bytes": 32247852
+  },
+  {
+    "gap": 7,
+    "selector": 4,
+    "records": 14477376,
+    "padding": 4371122,
+    "literals": 3570546,
+    "bytes": 34188576
+  },
+  {
+    "gap": 6,
+    "selector": 6,
+    "records": 23210672,
+    "padding": 9951808,
+    "literals": 417936,
+    "bytes": 36487752
+  },
+  {
+    "gap": 6,
+    "selector": 5,
+    "records": 23072768,
+    "padding": 10834513,
+    "literals": 1438545,
+    "bytes": 37479236
+  },
+  {
+    "gap": 6,
+    "selector": 7,
+    "records": 23886464,
+    "padding": 10319135,
+    "literals": 109471,
+    "bytes": 39253388
+  },
+  {
+    "gap": 6,
+    "selector": 4,
+    "records": 21388352,
+    "padding": 11282098,
+    "literals": 3570546,
+    "bytes": 41017624
+  },
+  {
+    "gap": 6,
+    "selector": 8,
+    "records": 23626528,
+    "padding": 9979431,
+    "literals": 29703,
+    "bytes": 41465236
+  }
+]
