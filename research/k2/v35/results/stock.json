@@ -1,0 +1,73 @@
+{
+  "catalog": "2b98fa965dcb67c6663aef1602705c38d17f1ea9a3e3fbfbe910c31629feb179",
+  "root": "1fd6da3cffab81510d8a3b641612a7d062cf72ee03f4be0c8b6674e08548e283",
+  "programs": [
+    "eb43493115595fab9369541f075440ec2ed278ac5fb6f7505b854bbcd82c495d",
+    "56e9949a6fdf2685ac2e12e90451c7f7dcbe62a2a87fd5c0f475474c073a03d4",
+    "a8919f8098544af187716dab9b6bbf05af24ec88d518ff271ca914b714e18654",
+    "d8a61e640eb827b39c6ccfe7a80133ee060655d5bf45c3bbf958e55926547754"
+  ],
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "pages": 62129,
+  "page_bytes": 1519339911,
+  "node": "anvil/v1.8.5",
+  "chain": 31337,
+  "cap": 900000000000,
+  "ids": [
+    0,
+    856,
+    7030,
+    329,
+    7642,
+    394
+  ],
+  "tokens": [
+    31028,
+    13
+  ],
+  "calls": [
+    {
+      "seconds": 93.838948458,
+      "http_request_body": 1053,
+      "http_response_body": 1376934,
+      "prior": 0,
+      "input_tokens": 6,
+      "processed": 6,
+      "output_tokens": 1,
+      "count": 1,
+      "calldata_bytes": 452,
+      "result_bytes": 688448,
+      "delta_bytes": 688128,
+      "digest": "5683d4ed3d6ad7ef0663850bc08956eefc0a465942a7f188603796cb196a3635",
+      "states": "a52f663c2b2bdb6bdaf9290662df0efb55964e654850cfb2b83f573c5e28dbba",
+      "logits": "1891c33f2579c3ddeadebbc0284757bc5dbdf0cc7693a9697c79174c6ee1681e",
+      "inner_gas": 126901832019,
+      "last_position_gas": 45096498925,
+      "setup_seconds": 8.969783708,
+      "block_number": 0,
+      "head_unchanged": true
+    },
+    {
+      "seconds": 33.36751275,
+      "http_request_body": 1376989,
+      "http_response_body": 230054,
+      "prior": 6,
+      "input_tokens": 1,
+      "processed": 1,
+      "output_tokens": 1,
+      "count": 1,
+      "calldata_bytes": 688420,
+      "result_bytes": 115008,
+      "delta_bytes": 114688,
+      "digest": "fb6fa5596aecd542abb330d0e622ff8f4e204a11a83a8039bb0c6729d072cdde",
+      "states": "eeee932f95e47158b8c2a552e6a319235bc67b2bbdfde5e95f488f0858292295",
+      "logits": "f737b573489e4934a1efdeb2b200879fadba87bf04c6e4c32f7a9ab39c8732de",
+      "inner_gas": 42407171430,
+      "last_position_gas": 42341354979,
+      "setup_seconds": 9.123059999999995,
+      "block_number": 0,
+      "head_unchanged": true
+    }
+  ],
+  "corruption_rejected": true
+}
