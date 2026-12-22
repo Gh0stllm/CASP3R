@@ -1,0 +1,27 @@
+{
+  "prompt": "The capital of Japan is",
+  "completion": " Tokyo,",
+  "prediction": {
+    "tokens": [
+      31028,
+      13
+    ],
+    "states": "eeee932f95e47158b8c2a552e6a319235bc67b2bbdfde5e95f488f0858292295",
+    "logits": "f737b573489e4934a1efdeb2b200879fadba87bf04c6e4c32f7a9ab39c8732de",
+    "inner_gas": 169654009748,
+    "last_position_gas": 42273923098,
+    "seconds": 128.308222708,
+    "calldata_bytes": 292,
+    "result_bytes": 256,
+    "eth_calls": 1,
+    "ids": [
+      0,
+      856,
+      7030,
+      329,
+      7642,
+      394
+    ]
+  },
+  "controller": "0x3efe7275dc4a1fd62d90ee0d89ac1da168ae59b6"
+}

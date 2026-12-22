@@ -1,6 +1,6 @@
 # K2 execution research
 
-These are local, read-only experiments using the IFM K2-Horizon-0.9B checkpoint. CASP3R's public chat and deployed contracts are separate. The checkpoint is loaded into a private development state for the test.
+These are local experiments using the IFM K2-Horizon-0.9B checkpoint. CASP3R's public chat and deployed contracts are separate. Earlier runs preload private development state. The v32 rehearsal creates the model pages through local transactions.
 
 | Experiment | Read calls for two tokens | First token | Second token |
 | --- | ---: | ---: | ---: |
@@ -44,5 +44,7 @@ For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results 
 [v30](v30/) encodes rare values using shared exact differences. It saves 553 executable pages versus v29 and lowers simulated gas by 1.44–1.45% across three standard calls. The matched Anvil test took 44.48 seconds versus 40.94 seconds on v29. The smaller representation trades some measured latency for space.
 
 [v31](v31/) tests 3D blocks, simulated qubit transforms and octrees. The best lossless CPU archive is 1,412,508,746 bytes. It recovered the full checkpoint and matched all 64 tested output tokens. Only 6,566 bytes of savings came from the tree. The simulated Hadamard transforms increased prefix length. The archive has no EVM decoder.
+
+[v32](v32/) creates and checks all 61,614 model pages through ordinary local transactions. The first deployment used 328,795,422,924 gas across 20,543 transactions, equivalent to 16.44 ETH at a fixed 0.05 gwei. An alternate projection kernel and controller reused the same data in two transactions for another 3,601,896 gas. Inference still needs a very high private read limit. The sign-only experiment helps explain why the 1 ETH initial deployment target remains open.
 
 Start with the [v25 comparison](v25/) for executable storage and latency tradeoffs, the [v23 compact model](v23/) for the projection kernel, the [v22 contract and results](v22/) for the smallest client, the [v20 results and replay instructions](v20/) for standard EVM execution or [v17](v17/) for the customized interpreter. The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. The v20 and v17 paths use a host to orchestrate calls and maintain conversation state. The v22 path keeps history inside the call. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.
