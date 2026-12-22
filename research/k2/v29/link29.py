@@ -56,16 +56,14 @@ def kernel():
 ''' +s[s.index('    function evaluate'):]
     # Authenticate each palette via the existing per-matrix rolling hash.
     # Install once per projection. Reuse for fallback's two evaluations.
-    s=s.replace('    function evaluate(','''    function seedFor(uint i) private view returns (bytes32 seed) {
+    s=s.replace('    function evaluate(','''    function seedFor() private pure returns (bytes32 seed) {
         assembly ("memory-safe") {seed:=mload(960)}
     }
-    function evaluate(''').replace('        bytes32 acc;','        bytes32 acc=seedFor(i);')
-    s=s.replace('function seedFor(uint i) private view','function seedFor() private pure').replace('seedFor(i);','seedFor();')
+    function evaluate(''').replace('        bytes32 acc;','        bytes32 acc=seedFor();')
     s=s.replace('extra%4','extra%3').replace('        dictionary();','''        bytes32 seed=dictionary(i);
         assembly ("memory-safe") {mstore(960,seed)}''')
     assert 'extra%3' in s and s.count('65504)')==8
     return s
-if __name__=='__main__':(here/'src/Dense.sol').write_text(kernel())
 
 def unroll(n,base=None):
     assert n in (1,2,4,8)
@@ -86,7 +84,6 @@ def unroll(n,base=None):
 def generate():
     for n in (2,4,8):
         (here/f'src/Wide{n}.sol').write_text(unroll(n).replace('contract Dense {',f'contract Wide{n} {{'))
-if __name__=='__main__':generate()
 
 def straight(pair):
     s=kernel()
@@ -106,5 +103,7 @@ def straight(pair):
     lines+=['                }','                p:=add(p,mul(rows,11))','            }']
     return (s[:start]+'\n'.join(lines)+'\n'+s[stop:]).replace('            let stopAt:=add(start,mul(rows,32))\n','')
 if __name__=='__main__':
+    (here/'src/Dense.sol').write_text(kernel())
+    generate()
     for pair,name in [(False,'Flat'),(True,'Twin')]:
         (here/f'src/{name}.sol').write_text(straight(pair).replace('contract Dense {',f'contract {name} {{'))
