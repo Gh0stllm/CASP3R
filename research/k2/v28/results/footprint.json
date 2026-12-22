@@ -1,0 +1,26 @@
+{
+  "transfer": {
+    "bytes": 33685504,
+    "pages": 1371,
+    "data_gas": 7341674287,
+    "data_eth_at_005_gwei": 0.36708371435
+  },
+  "transfer256_cross": {
+    "bytes": 34471936,
+    "pages": 1403,
+    "data_gas": 7508122013,
+    "data_eth_at_005_gwei": 0.37540610065
+  },
+  "transfer512": {
+    "bytes": 68943872,
+    "pages": 2806,
+    "data_gas": 15011467721,
+    "data_eth_at_005_gwei": 0.75057338605
+  },
+  "transfer512_cross": {
+    "bytes": 72089600,
+    "pages": 2934,
+    "data_gas": 15676382142,
+    "data_eth_at_005_gwei": 0.7838191071
+  }
+}

@@ -38,7 +38,7 @@ def pack():
         layout+=f'    uint internal constant {k} = {v};\n'
     (here/'src/Layout.sol').write_text(layout+'}\n')
     (scratch/'student.bin').write_bytes(blob)
-    meta=dict(max_hidden=peak,max_lane=bound,sha256=hsh(blob),bytes=len(blob),parts={k:len(v) for k,v in parts.items()})
+    meta=dict(number_ids=m['number_ids'].tolist(),max_hidden=peak,max_lane=bound,sha256=hsh(blob),bytes=len(blob),parts={k:len(v) for k,v in parts.items()})
     save('layout',meta)
     print(meta)
 if __name__=='__main__':pack()
