@@ -1,0 +1,14 @@
+{
+  "price_wei": 50000000,
+  "budget_gas": 20000000000,
+  "archive_bytes": 1412508746,
+  "zero_bytes": 5815085,
+  "archive_sha256": "a6307c9d3f84fb9815179a57e3b13cd1a1869de163c35e4ce6bbf329206feb85",
+  "calldata_chunks": 14126,
+  "calldata_floor_gas": 56622543290,
+  "calldata_chunk_bytes": 100000,
+  "hypothetical_code_deposit_only": 282501749200,
+  "archive_estimate": 308519064301,
+  "max_bytes_deposit_only": 100000000,
+  "deposit_only_ratio": 14.12508746
+}

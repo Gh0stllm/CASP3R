@@ -1,0 +1,21 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "parameters": 1078285824,
+  "negative": 538681399,
+  "tensors": 255,
+  "bytes": 134785728,
+  "sha256": "dbaaca96573f9ebc2fb3d96a0bc46f712dee8110bc99af6cec112c06ec9442e1",
+  "zlib_bytes": 134771655,
+  "raw_creation_gas": 29439992652,
+  "zlib_creation_gas": 29436989334,
+  "conditioned_bits_per_sign": {
+    "per_tensor": 0.9999080395595558,
+    "per_tensor_and_magnitude": 0.9995645749016814,
+    "per_row": 0.9995199376289099,
+    "per_column": 0.9927941576563114,
+    "per_tensor_and_causal_neighbors": 0.9994468265135505,
+    "per_tensor_magnitude_and_neighbors": 0.9970504295079223
+  },
+  "cross_validated_magnitude_bits_per_sign": 1.0000148377523865,
+  "budget_bits_per_weight_at_005": 0.7419183134879087
+}
