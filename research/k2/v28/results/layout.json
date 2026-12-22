@@ -1,0 +1,17 @@
+{
+  "max_hidden": 531445,
+  "max_lane": 1084147800,
+  "sha256": "2fa2458265bf5f5f530961a1185c1050d24340854c3f86954ba46dc10beeeecf",
+  "bytes": 119814,
+  "parts": {
+    "INPUTS": 2068,
+    "EMB": 16560,
+    "HIDDEN": 18816,
+    "HEAD": 77622,
+    "BASIS": 4096,
+    "COEFF": 512,
+    "NUMBERS": 128,
+    "OPS": 4,
+    "GRAMMAR": 8
+  }
+}

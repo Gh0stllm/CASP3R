@@ -1,0 +1,49 @@
+{
+  "sha256": "2fa2458265bf5f5f530961a1185c1050d24340854c3f86954ba46dc10beeeecf",
+  "ops": [
+    {
+      "op": "-",
+      "valid": 2080,
+      "in_train": 432,
+      "unrouted": 2016,
+      "digest": "3ee7cdb65be6ecf5d2922a3acbc1784aabb00fdc446a7eee19c602811e03e68f",
+      "two_tokens": {
+        "n": 2080,
+        "inner_gas": {
+          "min": 482141,
+          "median": 509783.0,
+          "p95": 528967,
+          "max": 537077
+        },
+        "local_ms": {
+          "min": 0.3769,
+          "median": 0.42264999999999997,
+          "p95": 0.4706,
+          "max": 4.2825
+        }
+      }
+    },
+    {
+      "op": "+",
+      "valid": 2080,
+      "in_train": 895,
+      "unrouted": 2016,
+      "digest": "ed09c8d79407b55aac3f80e5b15425634e0d644043393575e7d0b923e2540a3e",
+      "two_tokens": {
+        "n": 2080,
+        "inner_gas": {
+          "min": 482049,
+          "median": 501843.0,
+          "p95": 509255,
+          "max": 509807
+        },
+        "local_ms": {
+          "min": 0.3613,
+          "median": 0.4198,
+          "p95": 0.4652,
+          "max": 1.7412
+        }
+      }
+    }
+  ]
+}
