@@ -1,0 +1,37 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "turns": [
+    {
+      "prompt": "my dog is named Pixel. say hi to him",
+      "input_tokens": 21,
+      "output_tokens": 21,
+      "answer": "Hello, Pixel! How's your day going? 🐾",
+      "completed": true,
+      "token_digest": "23aa5290bde37669c95e92bb3a0af0e8e71ac215de7389dd2956d1cd3cb1ed8e"
+    },
+    {
+      "prompt": "What was my dog called?",
+      "input_tokens": 52,
+      "output_tokens": 42,
+      "answer": "Oh, I'm sorry, but I don't have any information about your dog's name. Could you tell me what your dog is called? I'd love to hear about Pixel! 😊",
+      "completed": true,
+      "token_digest": "3009d419ac1020887e03a8c7857b1f7e84bc829ae3141226fcaa358f39280bab"
+    },
+    {
+      "prompt": "hey cas, how are you?",
+      "input_tokens": 18,
+      "output_tokens": 33,
+      "answer": "Hey! I'm doing great, thanks for asking. How about you? Anything fun or interesting on your mind today?",
+      "completed": true,
+      "token_digest": "5c1bfe876d8adeafc268816a4b10187882b901d940cdb108d0906d24a1043697"
+    },
+    {
+      "prompt": "had a rough day. just listen, no advice please",
+      "input_tokens": 22,
+      "output_tokens": 57,
+      "answer": "I hear you. It sounds like you’re feeling a bit down right now. If you’d like to talk about what’s going on, I’m here to listen.",
+      "completed": true,
+      "token_digest": "c3992e6a4e4298109ca14c33eb6c31e5c726b2a3d07491b4c3586fa001706ef8"
+    }
+  ]
+}

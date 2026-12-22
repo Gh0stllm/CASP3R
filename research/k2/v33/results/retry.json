@@ -1,0 +1,17 @@
+{
+  "gas": 1282975371264,
+  "accelerated": 26917601280,
+  "seconds": 112.40197975000001,
+  "inner_gas": 1282975341235,
+  "last_position_gas": 43465256124,
+  "input_tokens": 51,
+  "output_tokens": 5,
+  "count": 70,
+  "eth_calls": 1,
+  "states": "fe54560676b02584df62c4d0da9f3172b93291f14775450db7c94d216eaa44fd",
+  "logits": "83f9d928eb96bfecf0ebd75f5914677c1fcf7cf8b6adcd2472bf4883b90ce663",
+  "token_digest": "654e990acb92c7e4d97ea43a9bb8a6fc23bf93aa90f2a48746b977d1f6e6a518",
+  "prompt": "Context: my dog is named Pixel. say hi to him\nHello, Pixel! How's your day going? 🐾\nQuestion: What was my dog called?\nGive only the answer.",
+  "answer": "Pixel",
+  "completed": true
+}

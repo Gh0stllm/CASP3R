@@ -1,0 +1,134 @@
+{
+  "context": [
+    {
+      "prompt": "Context: my dog is named Pixel. say hi to him\nHello, Pixel! How's your day going? 🐾\nQuestion: What was my dog called?\nGive only the answer.",
+      "input_tokens": 51,
+      "output_tokens": 5,
+      "answer": "Pixel",
+      "completed": true,
+      "token_digest": "654e990acb92c7e4d97ea43a9bb8a6fc23bf93aa90f2a48746b977d1f6e6a518"
+    },
+    {
+      "prompt": "Context: My name is Ada.\nHi Ada!\nQuestion: What is my name?\nGive only the answer.",
+      "input_tokens": 33,
+      "output_tokens": 11,
+      "answer": "Ada",
+      "completed": true,
+      "token_digest": "120b2231b7974f9237df801ff6c4317deabc39efc4649b9a0929e61a3870d556"
+    },
+    {
+      "prompt": "Context: My cat is named Pebble.\nHow old is your cat?\nQuestion: What is her name?\nGive only the answer.",
+      "input_tokens": 39,
+      "output_tokens": 37,
+      "answer": "Pebble",
+      "completed": true,
+      "token_digest": "78f684cd3e8133d9346a0184bc49c5db2780d2cf3dcf0e10380d2fc7d1de39bd"
+    },
+    {
+      "prompt": "Context: I live in Kochi.\nNice to meet you!\nQuestion: Where do I live?\nGive only the answer.",
+      "input_tokens": 36,
+      "output_tokens": 5,
+      "answer": "Kochi",
+      "completed": true,
+      "token_digest": "13f218f524a5d3a35f05a5cbc815bd84d4108dc0080cd2419fb96fe0377ba1a3"
+    },
+    {
+      "prompt": "Context: My favorite color is green.\nI like that choice.\nQuestion: What color did I pick?\nGive only the answer.",
+      "input_tokens": 37,
+      "output_tokens": 4,
+      "answer": "green",
+      "completed": true,
+      "token_digest": "b9aefc365eda11b900d2dc0ac46ec839851adee59c60f1b80cd784384c0f497b"
+    },
+    {
+      "prompt": "Context: I ordered tea.\nEnjoy your drink!\nQuestion: What did I order?\nGive only the answer.",
+      "input_tokens": 33,
+      "output_tokens": 5,
+      "answer": "Tea",
+      "completed": true,
+      "token_digest": "66832c8170f9ad39c9bcf0b721b3846527d345b779424b849d53478f3c55762f"
+    },
+    {
+      "prompt": "Context: My bike is red.\nSounds great!\nQuestion: What color is it?\nGive only the answer.",
+      "input_tokens": 34,
+      "output_tokens": 4,
+      "answer": "Red",
+      "completed": true,
+      "token_digest": "ebf7138bd05c7cf03de7404ba1a9da17293b008e1dab3d13c3968dbc4b94b36f"
+    },
+    {
+      "prompt": "Context: I called my project Iris.\nWhat does it do?\nQuestion: What did I call the project?\nGive only the answer.",
+      "input_tokens": 39,
+      "output_tokens": 5,
+      "answer": "Iris",
+      "completed": true,
+      "token_digest": "6e753fbe2661ad1bb6e98cce5e485570844c052fdb555cfd58f55da14cb642ef"
+    }
+  ],
+  "dialogue": [
+    {
+      "prompt": "Read the conversation.\nUser: my dog is named Pixel. say hi to him\nAssistant: Hello, Pixel! How's your day going? 🐾\nUser: What was my dog called?\nAnswer the user in one short sentence.",
+      "input_tokens": 61,
+      "output_tokens": 5,
+      "answer": "Pixel",
+      "completed": true,
+      "token_digest": "654e990acb92c7e4d97ea43a9bb8a6fc23bf93aa90f2a48746b977d1f6e6a518"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My name is Ada.\nAssistant: Hi Ada!\nUser: What is my name?\nAnswer the user in one short sentence.",
+      "input_tokens": 43,
+      "output_tokens": 8,
+      "answer": "Your name is Ada.",
+      "completed": true,
+      "token_digest": "b1908dddd663423e7404df0228ba161acb6050017e3ed96d47bf398b80809e03"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My cat is named Pebble.\nAssistant: How old is your cat?\nUser: What is her name?\nAnswer the user in one short sentence.",
+      "input_tokens": 49,
+      "output_tokens": 12,
+      "answer": "Pebble is your cat's name.",
+      "completed": true,
+      "token_digest": "71eeba92ec5e98410b68c3b33483413380b2372a03ce516480a5ac84196661b6"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I live in Kochi.\nAssistant: Nice to meet you!\nUser: Where do I live?\nAnswer the user in one short sentence.",
+      "input_tokens": 46,
+      "output_tokens": 9,
+      "answer": "You live in Kochi.",
+      "completed": true,
+      "token_digest": "22de0d1111742e7a384de8781b4c96ec141e9804868a519d25c318cb81eb9c67"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My favorite color is green.\nAssistant: I like that choice.\nUser: What color did I pick?\nAnswer the user in one short sentence.",
+      "input_tokens": 47,
+      "output_tokens": 7,
+      "answer": "You picked green.",
+      "completed": true,
+      "token_digest": "d1d9b33629779e80d08e0afe9a9a161718b4a26739cc8c72203e4ca95562f9aa"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I ordered tea.\nAssistant: Enjoy your drink!\nUser: What did I order?\nAnswer the user in one short sentence.",
+      "input_tokens": 43,
+      "output_tokens": 7,
+      "answer": "I ordered tea.",
+      "completed": true,
+      "token_digest": "ffccb4e8312cfb5db14743e8e9d5f2296d8b04d93dda24e250057d79023fc9bb"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My bike is red.\nAssistant: Sounds great!\nUser: What color is it?\nAnswer the user in one short sentence.",
+      "input_tokens": 44,
+      "output_tokens": 7,
+      "answer": "It's red.",
+      "completed": true,
+      "token_digest": "55b214ab40a6833077ea674d1833f06b50d97b03f59ac4c0cd74ad7790695fdc"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I called my project Iris.\nAssistant: What does it do?\nUser: What did I call the project?\nAnswer the user in one short sentence.",
+      "input_tokens": 49,
+      "output_tokens": 10,
+      "answer": "I called my project Iris.",
+      "completed": true,
+      "token_digest": "543c55695763331015cde3df9fd679579002eb423e22c06f549c894b2abde55d"
+    }
+  ]
+}

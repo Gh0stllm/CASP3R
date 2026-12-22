@@ -1,0 +1,177 @@
+{
+  "instruction": "You are CASP3R. Answer briefly using the conversation.",
+  "examples": [
+    [
+      "my dog is named Pixel. say hi to him",
+      "Hello, Pixel! How's your day going? 🐾",
+      "What was my dog called?"
+    ],
+    [
+      "My name is Ada.",
+      "Hi Ada!",
+      "What is my name?"
+    ],
+    [
+      "My cat is named Pebble.",
+      "How old is your cat?",
+      "What is her name?"
+    ],
+    [
+      "I live in Kochi.",
+      "Nice to meet you!",
+      "Where do I live?"
+    ],
+    [
+      "My favorite color is green.",
+      "I like that choice.",
+      "What color did I pick?"
+    ],
+    [
+      "I ordered tea.",
+      "Enjoy your drink!",
+      "What did I order?"
+    ],
+    [
+      "My bike is red.",
+      "Sounds great!",
+      "What color is it?"
+    ],
+    [
+      "I called my project Iris.",
+      "What does it do?",
+      "What did I call the project?"
+    ]
+  ],
+  "baseline": [
+    {
+      "prompt": "What was my dog called?",
+      "input_tokens": 52,
+      "output_tokens": 42,
+      "answer": "Oh, I'm sorry, but I don't have any information about your dog's name. Could you tell me what your dog is called? I'd love to hear about Pixel! 😊",
+      "completed": true,
+      "token_digest": "3009d419ac1020887e03a8c7857b1f7e84bc829ae3141226fcaa358f39280bab"
+    },
+    {
+      "prompt": "What is my name?",
+      "input_tokens": 36,
+      "output_tokens": 37,
+      "answer": "Ah, I see! I'm just an AI assistant, so I don't have a name like you. But I'm glad to meet you, Ada! 😊",
+      "completed": true,
+      "token_digest": "180a2d91ede5e3a63b7f8c04d31836c5d3357759086fc8b957b94422997a24f3"
+    },
+    {
+      "prompt": "What is her name?",
+      "input_tokens": 42,
+      "output_tokens": 7,
+      "answer": "Pebble!",
+      "completed": true,
+      "token_digest": "a53c6ed616d736a6701f54b69b03e1133505c2e3b00f67ba9a1b8e4da533b7a4"
+    },
+    {
+      "prompt": "Where do I live?",
+      "input_tokens": 39,
+      "output_tokens": 38,
+      "answer": "I'm not sure which city you're referring to—could you clarify? Are you asking about Kochi, Kerala, India? Or perhaps another city? 😊",
+      "completed": true,
+      "token_digest": "d241b4a59ad59e42c615e30c1b78c5ddbe57ef8dc64f6fb9ea15eea53a0afa98"
+    },
+    {
+      "prompt": "What color did I pick?",
+      "input_tokens": 40,
+      "output_tokens": 9,
+      "answer": "You picked green. 😊",
+      "completed": true,
+      "token_digest": "cbcc5c6fa90cd8a77bf7711f31a0a5883a15945495d1e6eca48318d4bfd536e6"
+    },
+    {
+      "prompt": "What did I order?",
+      "input_tokens": 36,
+      "output_tokens": 31,
+      "answer": "I'm sorry, but I don't have access to your order details. Could you please let me know what you'd like to order?",
+      "completed": true,
+      "token_digest": "873ec1741785f4628a081004c2399161327b1d3ae3d217be65397c2a73970b76"
+    },
+    {
+      "prompt": "What color is it?",
+      "input_tokens": 37,
+      "output_tokens": 12,
+      "answer": "It's red! 🚲💚",
+      "completed": true,
+      "token_digest": "30e0949aa1600bea5987bfd9a12decf82d033318761b0cb751ec1c3e7f922d8f"
+    },
+    {
+      "prompt": "What did I call the project?",
+      "input_tokens": 42,
+      "output_tokens": 21,
+      "answer": "I don't know what you called the project. Could you tell me more about it?",
+      "completed": true,
+      "token_digest": "6296bc77825ccbae78e07841157bf664ca3b3064c752c1cf2088997af32fa04a"
+    }
+  ],
+  "system": [
+    {
+      "prompt": "What was my dog called?",
+      "input_tokens": 69,
+      "output_tokens": 22,
+      "answer": "Oh, I'm sorry, but I don't have any information about your dog's name.",
+      "completed": true,
+      "token_digest": "49752cfb72461e94aceb7b76e6bca82a107ba47e323a4ee6430e0917d4ffff66"
+    },
+    {
+      "prompt": "What is my name?",
+      "input_tokens": 53,
+      "output_tokens": 8,
+      "answer": "My name is Ada.",
+      "completed": true,
+      "token_digest": "4d8c6ae81491f890f8dd65de12b26a98d800cd4079dfa6560c30a176bd7579f2"
+    },
+    {
+      "prompt": "What is her name?",
+      "input_tokens": 59,
+      "output_tokens": 7,
+      "answer": "Pebble.",
+      "completed": true,
+      "token_digest": "6c69ea94421f84dc305f24f793200bdd6b2d47f8e4e6139b546a687d2b96ada1"
+    },
+    {
+      "prompt": "Where do I live?",
+      "input_tokens": 56,
+      "output_tokens": 38,
+      "answer": "I don't have access to your personal information. But Kochi is a beautiful coastal city in Kerala, India, known for its beaches, temples, and culture.",
+      "completed": true,
+      "token_digest": "6c355a7cf581bec9dcc8edab55f5eca3e1fe5a03a4a111625cf7bdc183f1db35"
+    },
+    {
+      "prompt": "What color did I pick?",
+      "input_tokens": 57,
+      "output_tokens": 5,
+      "answer": "Green.",
+      "completed": true,
+      "token_digest": "50e533807f5a011c1c3fdecb79c176874d24968ff98f0ab75eab029904bf945f"
+    },
+    {
+      "prompt": "What did I order?",
+      "input_tokens": 53,
+      "output_tokens": 17,
+      "answer": "I don't know what you ordered. Could you please tell me?",
+      "completed": true,
+      "token_digest": "50e9c4f8e65d3e9e86ba26fc507a760efbcdb1f7f5d589a243e9c0ec7f2c268a"
+    },
+    {
+      "prompt": "What color is it?",
+      "input_tokens": 54,
+      "output_tokens": 7,
+      "answer": "It's red.",
+      "completed": true,
+      "token_digest": "55b214ab40a6833077ea674d1833f06b50d97b03f59ac4c0cd74ad7790695fdc"
+    },
+    {
+      "prompt": "What did I call the project?",
+      "input_tokens": 59,
+      "output_tokens": 6,
+      "answer": "Iris.",
+      "completed": true,
+      "token_digest": "0a4595753cfbcf6d30430d88ec8a77b892f1dc8e1e06c7732488865d6b012fa2"
+    }
+  ]
+}

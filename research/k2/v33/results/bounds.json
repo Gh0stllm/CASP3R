@@ -1,0 +1,77 @@
+{
+  "attention": [
+    {
+      "positions": 0,
+      "status": 1,
+      "gas": 52580
+    },
+    {
+      "positions": 1,
+      "status": 0,
+      "gas": 159815
+    },
+    {
+      "positions": 32,
+      "status": 0,
+      "gas": 2308878
+    },
+    {
+      "positions": 33,
+      "status": 0,
+      "gas": 2378302
+    },
+    {
+      "positions": 64,
+      "status": 0,
+      "gas": 4530717
+    },
+    {
+      "positions": 127,
+      "status": 0,
+      "gas": 8905966
+    },
+    {
+      "positions": 128,
+      "status": 0,
+      "gas": 8975415
+    },
+    {
+      "positions": 129,
+      "status": 1,
+      "gas": 3705740
+    }
+  ],
+  "rejected": [
+    {
+      "ids": [],
+      "count": 1,
+      "status": 1
+    },
+    {
+      "ids": [
+        0
+      ],
+      "count": 0,
+      "status": 1
+    },
+    {
+      "ids": [
+        0
+      ],
+      "count": 129,
+      "status": 1
+    },
+    {
+      "ids": [
+        64256
+      ],
+      "count": 1,
+      "status": 1
+    }
+  ],
+  "standard_seconds": 39.7379055,
+  "standard_gas": 45125947421,
+  "fast_gas": 45125947421,
+  "standard_sha256": "9415e9f34d2c153bc173337a7ff247337e7453fd55bab047d63551f0a7268083",
+  "fast_sha256": "9415e9f34d2c153bc173337a7ff247337e7453fd55bab047d63551f0a7268083"
+}

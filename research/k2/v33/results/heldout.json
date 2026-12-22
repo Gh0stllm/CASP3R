@@ -1,0 +1,364 @@
+{
+  "examples": [
+    [
+      "I named my parrot Mango.",
+      "Hi, Mango!",
+      "whats my birds name?"
+    ],
+    [
+      "Call me Jo.",
+      "Good to meet you.",
+      "what should u call me?"
+    ],
+    [
+      "I keep my bicycle in the garage.",
+      "Okay.",
+      "Where is the bicycle?"
+    ],
+    [
+      "My train leaves at 6 pm.",
+      "Have a good trip.",
+      "What time does my train leave?"
+    ],
+    [
+      "I chose the blue mug.",
+      "Nice.",
+      "Which color did I choose?"
+    ],
+    [
+      "I grew up in Pune and now live in Goa.",
+      "Thanks for telling me.",
+      "Where do I live now?"
+    ],
+    [
+      "Mira has a dog named Leo. I have a cat named Pippin.",
+      "Hi to them both!",
+      "What is my cat called?"
+    ],
+    [
+      "My lucky number is 17.",
+      "Great!",
+      "What is my lucky number?"
+    ],
+    [
+      "I will have coffee.",
+      "Okay.",
+      "Actually make that juice.",
+      "Sure.",
+      "What drink do I want now?"
+    ],
+    [
+      "My seat is A4.",
+      "Got it.",
+      "Sorry, I misread it. I am in B3.",
+      "Okay.",
+      "Which seat am I in?"
+    ],
+    [
+      "My name is Ria.",
+      "Hello Ria.",
+      "My brother is called Dev.",
+      "Hi Dev!",
+      "What is my name?"
+    ],
+    [
+      "I like jazz.",
+      "I prefer rock.",
+      "What music do I like?"
+    ]
+  ],
+  "baseline": [
+    {
+      "prompt": "whats my birds name?",
+      "input_tokens": 42,
+      "output_tokens": 70,
+      "answer": "Ah, I'm glad you're thinking of me! 😊  \nBut I don't have a name like that — I'm just a friendly AI assistant who helps with questions, stories, and fun things.  \nBut if you're naming your parrot Mango, I'd love to hear about it! What's the story behind the",
+      "completed": false,
+      "token_digest": "583225b22787a1740dd5041db1985e16f81e2ff2a4a1ea0dc617db2de7998769"
+    },
+    {
+      "prompt": "what should u call me?",
+      "input_tokens": 38,
+      "output_tokens": 24,
+      "answer": "I'm here to help you with whatever you need! 😊 What would you like to call me?",
+      "completed": true,
+      "token_digest": "08edc6a39e18ddafe12fc696bd3e895fea0ccbd43e29d01cf5686779496dd4c7"
+    },
+    {
+      "prompt": "Where is the bicycle?",
+      "input_tokens": 39,
+      "output_tokens": 24,
+      "answer": "I'm not sure where you are or where the bicycle is. Could you please tell me the location?",
+      "completed": true,
+      "token_digest": "ac3f19c7375b79196adbc605621e609610b47788036ee60dc279e8867aa01e0f"
+    },
+    {
+      "prompt": "What time does my train leave?",
+      "input_tokens": 43,
+      "output_tokens": 33,
+      "answer": "I'm sorry, but I don't have access to real-time information or your personal schedule. Could you please provide the time you're asking about?",
+      "completed": true,
+      "token_digest": "46a2ea4891322691ce0df9f29e684317da85a980f252264eeac6a4be11894794"
+    },
+    {
+      "prompt": "Which color did I choose?",
+      "input_tokens": 38,
+      "output_tokens": 15,
+      "answer": "I don't have access to your choice yet. 😊",
+      "completed": true,
+      "token_digest": "fb4296dd399012bb3b16b8c847f8d463b8d1aeea03a06cf2d5590e3e2d4e381b"
+    },
+    {
+      "prompt": "Where do I live now?",
+      "input_tokens": 46,
+      "output_tokens": 70,
+      "answer": "I'm not sure where you're currently living, but I'm happy to help! If you're in Goa, you're in a beautiful place—perfect for sun, beaches, and culture. If you're in Pune, you're in a vibrant city with rich history and culture. Let me know where you're now, and",
+      "completed": false,
+      "token_digest": "93d051941c43a9624ee011bbae1ba28442dde53215d0320e45fef9dcf8515c1b"
+    },
+    {
+      "prompt": "What is my cat called?",
+      "input_tokens": 51,
+      "output_tokens": 64,
+      "answer": "It seems like you might be referring to your cat, Pippin, but I'm not sure if you're asking about the name of your cat or something else. Could you clarify what you'd like to know? For example, are you asking about the name of your cat, or something else?",
+      "completed": true,
+      "token_digest": "d5e37e3e3308fe333c12ab96acafcfe84b417eb2ac184431524fda0759eeea56"
+    },
+    {
+      "prompt": "What is my lucky number?",
+      "input_tokens": 38,
+      "output_tokens": 67,
+      "answer": "It seems like you might be referring to your lucky number as 17, which is a common lucky number in many cultures. If you're asking about your lucky number, I'm happy to help! Let me know if you'd like to share more about it or if there's something specific you'd like to discuss!",
+      "completed": true,
+      "token_digest": "b1bc6bd542b6dbda104ab3506eef85d8e035b800d7c6c1693f87d8068cd3d535"
+    },
+    {
+      "prompt": "What drink do I want now?",
+      "input_tokens": 59,
+      "output_tokens": 17,
+      "answer": "I'm not sure what you're referring to. Could you clarify?",
+      "completed": true,
+      "token_digest": "50464a5d899d7645790f99ee45a37b76724f01331211879c7ac39c7a8bb17656"
+    },
+    {
+      "prompt": "Which seat am I in?",
+      "input_tokens": 66,
+      "output_tokens": 29,
+      "answer": "I don't have access to your seating information. Please let me know your seat number or location so I can assist you better.",
+      "completed": true,
+      "token_digest": "f55c528596a650f8e37da7ad8cbfc66814bb9ed1054c9a8ae6bbff315091bb80"
+    },
+    {
+      "prompt": "What is my name?",
+      "input_tokens": 59,
+      "output_tokens": 9,
+      "answer": "My name is Ria.",
+      "completed": true,
+      "token_digest": "08fddf567f650fcb9359b71d1b2adc3157be1dfc782d9447643d4cc2f3a29bd8"
+    },
+    {
+      "prompt": "What music do I like?",
+      "input_tokens": 37,
+      "output_tokens": 70,
+      "answer": "I don't have personal preferences, but I can tell you that many people enjoy jazz, rock, classical, pop, hip-hop, electronic, and folk music. If you're into jazz, you might also like other genres like blues, soul, or jazz fusion. If you're into rock, you might enjoy country, metal,",
+      "completed": false,
+      "token_digest": "32c366b1216fc1a18548544b4bac96f274c9757170127704d9ea707caa2880cb"
+    }
+  ],
+  "context": [
+    {
+      "prompt": "Context: I named my parrot Mango.\nHi, Mango!\nQuestion: whats my birds name?\nGive only the answer.",
+      "input_tokens": 38,
+      "output_tokens": 5,
+      "answer": "Mango",
+      "completed": true,
+      "token_digest": "817f2d1bbb8994d34af273bbb3f60f87693e849bea3b107e8bca0b27d7492811"
+    },
+    {
+      "prompt": "Context: Call me Jo.\nGood to meet you.\nQuestion: what should u call me?\nGive only the answer.",
+      "input_tokens": 35,
+      "output_tokens": 7,
+      "answer": "Call me Jo.",
+      "completed": true,
+      "token_digest": "a7b43e89617212a86734bde6fd7cc880e4722e54fbfd982c4b2a6789f5cc9091"
+    },
+    {
+      "prompt": "Context: I keep my bicycle in the garage.\nOkay.\nQuestion: Where is the bicycle?\nGive only the answer.",
+      "input_tokens": 36,
+      "output_tokens": 5,
+      "answer": "The garage",
+      "completed": true,
+      "token_digest": "19ab6aa49d9f2b28689bd00145f2cef032eb96b55eeda8eda097131ba97cb626"
+    },
+    {
+      "prompt": "Context: My train leaves at 6 pm.\nHave a good trip.\nQuestion: What time does my train leave?\nGive only the answer.",
+      "input_tokens": 40,
+      "output_tokens": 5,
+      "answer": "6 pm",
+      "completed": true,
+      "token_digest": "7ea64f5b15a5aae9c361c75d2239e61a521c3f7dc40a79c08652436dd4abe979"
+    },
+    {
+      "prompt": "Context: I chose the blue mug.\nNice.\nQuestion: Which color did I choose?\nGive only the answer.",
+      "input_tokens": 35,
+      "output_tokens": 4,
+      "answer": "Blue",
+      "completed": true,
+      "token_digest": "4ad5aee961866189aefdbc2a9b35a1f1b45a160acaf621e3633b709bdff0b089"
+    },
+    {
+      "prompt": "Context: I grew up in Pune and now live in Goa.\nThanks for telling me.\nQuestion: Where do I live now?\nGive only the answer.",
+      "input_tokens": 43,
+      "output_tokens": 5,
+      "answer": "Goa",
+      "completed": true,
+      "token_digest": "c36f9ffc94968993c7182de23cbaf47f74f340b9d757bd822cfe90084d09147e"
+    },
+    {
+      "prompt": "Context: Mira has a dog named Leo. I have a cat named Pippin.\nHi to them both!\nQuestion: What is my cat called?\nGive only the answer.",
+      "input_tokens": 48,
+      "output_tokens": 6,
+      "answer": "Pippin",
+      "completed": true,
+      "token_digest": "e1efd40dc1e873d6719a2aa3965d3b2ba61547ac49e6db8f518ed2dcba4c856c"
+    },
+    {
+      "prompt": "Context: My lucky number is 17.\nGreat!\nQuestion: What is my lucky number?\nGive only the answer.",
+      "input_tokens": 35,
+      "output_tokens": 4,
+      "answer": "17",
+      "completed": true,
+      "token_digest": "273d6f1dc9270077e094f1c3b415c56f1ede2a8f309dc1a5ebda05c0dc717199"
+    },
+    {
+      "prompt": "Context: I will have coffee.\nOkay.\nActually make that juice.\nSure.\nQuestion: What drink do I want now?\nGive only the answer.",
+      "input_tokens": 44,
+      "output_tokens": 5,
+      "answer": "Juice",
+      "completed": true,
+      "token_digest": "625a98a7ffc5ad75ae32878656eff58cc72551cf30b1005af04ac689088e8370"
+    },
+    {
+      "prompt": "Context: My seat is A4.\nGot it.\nSorry, I misread it. I am in B3.\nOkay.\nQuestion: Which seat am I in?\nGive only the answer.",
+      "input_tokens": 51,
+      "output_tokens": 13,
+      "answer": "B3",
+      "completed": true,
+      "token_digest": "8ee6ecb207a5af715fdcb3770c37ebfdcffd933121264496649138006dce65d4"
+    },
+    {
+      "prompt": "Context: My name is Ria.\nHello Ria.\nMy brother is called Dev.\nHi Dev!\nQuestion: What is my name?\nGive only the answer.",
+      "input_tokens": 44,
+      "output_tokens": 5,
+      "answer": "Ria",
+      "completed": true,
+      "token_digest": "dcc727d3296e1d0cc6da89ed0b6a728697c557be52bd69f5e6c86b999ffc5a10"
+    },
+    {
+      "prompt": "Context: I like jazz.\nI prefer rock.\nQuestion: What music do I like?\nGive only the answer.",
+      "input_tokens": 34,
+      "output_tokens": 5,
+      "answer": "Jazz",
+      "completed": true,
+      "token_digest": "3824b229555a01041104ae3933dd560897fef39b36e9ba7e49cbb8f317c2c154"
+    }
+  ],
+  "dialogue": [
+    {
+      "prompt": "Read the conversation.\nUser: I named my parrot Mango.\nAssistant: Hi, Mango!\nUser: whats my birds name?\nAnswer the user in one short sentence.",
+      "input_tokens": 48,
+      "output_tokens": 12,
+      "answer": "Mango is your parrot's name.",
+      "completed": true,
+      "token_digest": "a23224acad2ed9281e5901b0a46d472fef85f987d15f3da5a3688ceb0837bc41"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: Call me Jo.\nAssistant: Good to meet you.\nUser: what should u call me?\nAnswer the user in one short sentence.",
+      "input_tokens": 45,
+      "output_tokens": 10,
+      "answer": "Nice to meet you, Jo.",
+      "completed": true,
+      "token_digest": "215b2836227ead882327e01b42abebe2becd54d60862a20dad62929e229c8e73"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I keep my bicycle in the garage.\nAssistant: Okay.\nUser: Where is the bicycle?\nAnswer the user in one short sentence.",
+      "input_tokens": 45,
+      "output_tokens": 10,
+      "answer": "The bicycle is in the garage.",
+      "completed": true,
+      "token_digest": "b79ac3d8fd56191b3c273af2692cd4257228b6efbeaeeac448b3732dfb813318"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My train leaves at 6 pm.\nAssistant: Have a good trip.\nUser: What time does my train leave?\nAnswer the user in one short sentence.",
+      "input_tokens": 50,
+      "output_tokens": 11,
+      "answer": "Your train leaves at 6 pm.",
+      "completed": true,
+      "token_digest": "7f1aa95a372fc700900375e3b32532b80435a6bb6c5bfbda65b9e73934fc4f7d"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I chose the blue mug.\nAssistant: Nice.\nUser: Which color did I choose?\nAnswer the user in one short sentence.",
+      "input_tokens": 45,
+      "output_tokens": 11,
+      "answer": "The user chose the blue mug.",
+      "completed": true,
+      "token_digest": "a9497c0aa6c4146fe4d5095876796075c24a72281094b61fb47d845f592be991"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I grew up in Pune and now live in Goa.\nAssistant: Thanks for telling me.\nUser: Where do I live now?\nAnswer the user in one short sentence.",
+      "input_tokens": 53,
+      "output_tokens": 10,
+      "answer": "You live in Goa now.",
+      "completed": true,
+      "token_digest": "52c57aba93905f8f3e58530b0994f73e4f25ec8591ad68719898603385eb5ad4"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: Mira has a dog named Leo. I have a cat named Pippin.\nAssistant: Hi to them both!\nUser: What is my cat called?\nAnswer the user in one short sentence.",
+      "input_tokens": 58,
+      "output_tokens": 11,
+      "answer": "Your cat is called Pippin.",
+      "completed": true,
+      "token_digest": "31ac590b8aa302256e2919322f8d9a051d1b04d65f6d0d6b333bea358befaa63"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My lucky number is 17.\nAssistant: Great!\nUser: What is my lucky number?\nAnswer the user in one short sentence.",
+      "input_tokens": 45,
+      "output_tokens": 10,
+      "answer": "Your lucky number is 17.",
+      "completed": true,
+      "token_digest": "49afac3a592a98773fd4cd9159e800784666efe654e5b45b93f93581a36db5c0"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I will have coffee.\nAssistant: Okay.\nUser: Actually make that juice.\nAssistant: Sure.\nUser: What drink do I want now?\nAnswer the user in one short sentence.",
+      "input_tokens": 56,
+      "output_tokens": 10,
+      "answer": "What drink do I want now?",
+      "completed": true,
+      "token_digest": "dd8a83dbc6858de78cfc5587e94b1f0e7890d3a809979c91a61079f4c485cd05"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My seat is A4.\nAssistant: Got it.\nUser: Sorry, I misread it. I am in B3.\nAssistant: Okay.\nUser: Which seat am I in?\nAnswer the user in one short sentence.",
+      "input_tokens": 65,
+      "output_tokens": 10,
+      "answer": "You are in seat B3.",
+      "completed": true,
+      "token_digest": "f350b94d1d38eb64bd6594d7746652f31849c97640050ffbab6cd1fc5dfefe5b"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: My name is Ria.\nAssistant: Hello Ria.\nUser: My brother is called Dev.\nAssistant: Hi Dev!\nUser: What is my name?\nAnswer the user in one short sentence.",
+      "input_tokens": 59,
+      "output_tokens": 15,
+      "answer": "Hello Ria, and your brother's name is Dev.",
+      "completed": true,
+      "token_digest": "084dce1956482b097ba2cc42c799c8cf8de6b2a4acd0ca290ec57517f9d499d5"
+    },
+    {
+      "prompt": "Read the conversation.\nUser: I like jazz.\nAssistant: I prefer rock.\nUser: What music do I like?\nAnswer the user in one short sentence.",
+      "input_tokens": 44,
+      "output_tokens": 7,
+      "answer": "I like jazz.",
+      "completed": true,
+      "token_digest": "6a7f0be74f5dc1ab0777e4505b93e556137e189ab243046c3bda88c5e78fcb64"
+    }
+  ]
+}
