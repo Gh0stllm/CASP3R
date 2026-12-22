@@ -1,0 +1,46 @@
+{
+  "weights": 979501056,
+  "matrices": 197,
+  "palette": [
+    {
+      "slots": 991,
+      "global_exceptions": 147618078,
+      "local_exceptions": 142731495
+    },
+    {
+      "slots": 1503,
+      "global_exceptions": 48135260,
+      "local_exceptions": 45908839
+    },
+    {
+      "slots": 1759,
+      "global_exceptions": 26882437,
+      "local_exceptions": 25488999
+    },
+    {
+      "slots": 1919,
+      "global_exceptions": 17948471,
+      "local_exceptions": 17079414
+    },
+    {
+      "slots": 2015,
+      "global_exceptions": 14638837,
+      "local_exceptions": 13676800
+    },
+    {
+      "slots": 2031,
+      "global_exceptions": 14089752,
+      "local_exceptions": 13140628
+    },
+    {
+      "slots": 2043,
+      "global_exceptions": 13678536,
+      "local_exceptions": 12742967
+    },
+    {
+      "slots": 4063,
+      "global_exceptions": 116405,
+      "local_exceptions": 70710
+    }
+  ]
+}
