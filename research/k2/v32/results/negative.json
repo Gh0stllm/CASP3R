@@ -1,0 +1,12 @@
+{
+  "denied": [
+    "wrong owner",
+    "executable payload",
+    "bad nonce",
+    "truncation",
+    "four children",
+    "too large",
+    "replay"
+  ],
+  "success_gas": 55245
+}

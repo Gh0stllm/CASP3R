@@ -1,0 +1,64 @@
+{
+  "factory": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "contracts": {
+    "vector": {
+      "address": "0x8db0e34ce3c33af84a0e50cfbf733091f66ad52b",
+      "gas": 609665,
+      "bytes": 2568,
+      "sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e"
+    },
+    "kernel": {
+      "address": "0xc1537f24c036961dade68970aff8103de1110c8f",
+      "gas": 1525623,
+      "bytes": 6806,
+      "sha256": "1b660cb706f71b2e963dacc6e3d6dae0c2e22651f2b749f050b036b6c4c3b09e"
+    },
+    "reader": {
+      "address": "0x610d6f631ecce5858d37acab3afde4f6fa195fa6",
+      "gas": 970302,
+      "bytes": 4239,
+      "sha256": "b93a8ea036c26b06855b82fdde67a4a796cb4db7671b41385877cec2d1745efa"
+    },
+    "model": {
+      "address": "0xc77be67a9043d7ade933dd5dd9d5acc7154d90c5",
+      "gas": 2076273,
+      "bytes": 9231,
+      "sha256": "3aef52d34abf1289e8368acf9b53c744257c844080f79a4c2921755c3e858a0b"
+    }
+  },
+  "additional_pages": 0,
+  "transactions": 2,
+  "gas": 3601896,
+  "eth_at_005": 0.0001800948,
+  "probes": [
+    {
+      "width": 1536,
+      "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e"
+    },
+    {
+      "width": 2048,
+      "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582"
+    },
+    {
+      "width": 5120,
+      "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6"
+    }
+  ],
+  "prediction": {
+    "tokens": [
+      13
+    ],
+    "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+    "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+    "inner_gas": 45015482304,
+    "last_position_gas": 45014396109,
+    "seconds": 32.82430025,
+    "calldata_bytes": 164,
+    "result_bytes": 224,
+    "eth_calls": 1,
+    "ids": [
+      0,
+      16977
+    ]
+  }
+}

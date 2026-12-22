@@ -1,0 +1,73 @@
+{
+  "factory": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "audit": {
+    "pages": 61614,
+    "bytes": 1506769188,
+    "calls": 482,
+    "max_batch": 128,
+    "sha256_of_hashes": "00432e88179db5a421d70696d4754bb13d4505e5e11ce1e747d4daa8264dd5d0"
+  },
+  "contracts": {
+    "vector": {
+      "address": "0x8db0e34ce3c33af84a0e50cfbf733091f66ad52b",
+      "gas": 609665,
+      "bytes": 2568,
+      "sha256": "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e"
+    },
+    "kernel": {
+      "address": "0xb4ed6eddc9361d164c0deda1da5d02359f87df18",
+      "gas": 1542316,
+      "bytes": 6883,
+      "sha256": "efe83bbeedd726ef2b328f345b46eae260ad2fc6e87374d77367b6c0ca1cd863"
+    },
+    "reader": {
+      "address": "0x610d6f631ecce5858d37acab3afde4f6fa195fa6",
+      "gas": 970302,
+      "bytes": 4239,
+      "sha256": "b93a8ea036c26b06855b82fdde67a4a796cb4db7671b41385877cec2d1745efa"
+    },
+    "model": {
+      "address": "0x3efe7275dc4a1fd62d90ee0d89ac1da168ae59b6",
+      "gas": 2076344,
+      "bytes": 9231,
+      "sha256": "fb3b2f4566510b301ed87a1e717439bee5839ac9ea2ce95057f194287934e5bd"
+    }
+  },
+  "gas": 328795422924,
+  "transactions": 20543,
+  "at_005_eth": 16.439771146200002,
+  "max_price_wei": 3041404,
+  "probes": [
+    {
+      "width": 1536,
+      "sha256": "822d7b212ef41ed7125bdbc67edeec6e3970546bda7881b875d94d665fc76d4e"
+    },
+    {
+      "width": 2048,
+      "sha256": "4ad3aec5453c5ed615e61ef33966d4d1779ee7a700003e3f9c510359f39ea582"
+    },
+    {
+      "width": 5120,
+      "sha256": "c15746a6007ceb4ea415877bb54effc7aad0acc63706ba479b282fa23d5267f6"
+    }
+  ],
+  "regular_gas_error": "('eth_call', \"{'code': 3, 'message': 'execution reverted', 'data': '0x'}\")",
+  "prediction": {
+    "tokens": [
+      13
+    ],
+    "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+    "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+    "inner_gas": 45159719808,
+    "last_position_gas": 45158633613,
+    "seconds": 33.788693083999995,
+    "calldata_bytes": 164,
+    "result_bytes": 224,
+    "eth_calls": 1,
+    "ids": [
+      0,
+      16977
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "anvil/v1.8.5",
+  "chain_id": 31337,
+  "hardfork": "osaka",
+  "factory": {
+    "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "gas": 199565,
+    "bytes": 678,
+    "sha256": "7adb2ad072306a9e72e2bcc49ef34f50b2cf748dc5fdb93ba2360d8e4e5c5aa8"
+  },
+  "gas_limit_per_tx": 16777216,
+  "local_price_wei": 50000000,
+  "block_gas_limit": 900000000000,
+  "transactions": 20538,
+  "pages": 61614,
+  "gas": 328790024732,
+  "peak": 16091737,
+  "low": 1081884,
+  "median": 16088125.0,
+  "samples": {
+    "0": 11516903,
+    "1": 14725183,
+    "41": 16088293,
+    "42": 16088193,
+    "84": 16087807,
+    "85": 16087825,
+    "86": 16088137,
+    "2047": 16087993,
+    "16383": 16087729,
+    "20537": 3383317
+  },
+  "seconds": 250.849246083,
+  "gas_csv_sha256": "18334099ca3cfb98e39a5964b0b0b31358c0763abc08e7fc4aa636eeafa7c7bb",
+  "batch_sha256": "632cca56385dce08bfe477cd0fd3df84abacb5ff7451cb6ca85aa714c15a96b5"
+}
