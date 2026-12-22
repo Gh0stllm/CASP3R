@@ -1,0 +1,64 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "cubes": 3136,
+  "shape": [
+    4,
+    8,
+    8
+  ],
+  "seed": 30031,
+  "sampled": 802816,
+  "qubits": 8,
+  "full_numerical_rank_at_1e_10": 3136,
+  "smallest_singular": 3.384337129885268e-07,
+  "methods": {
+    "0": {
+      "symbols": 3750,
+      "tree_bits": 8477393,
+      "bits_per_weight": 10.559571558115433,
+      "zeros": 0
+    },
+    "7": {
+      "symbols": 137961,
+      "tree_bits": 12430838,
+      "bits_per_weight": 15.484043666294642,
+      "zeros": 92
+    },
+    "56": {
+      "symbols": 138139,
+      "tree_bits": 12428469,
+      "bits_per_weight": 15.48109280333227,
+      "zeros": 98
+    },
+    "192": {
+      "symbols": 82395,
+      "tree_bits": 11341898,
+      "bits_per_weight": 14.127643195950256,
+      "zeros": 226
+    },
+    "63": {
+      "symbols": 503929,
+      "tree_bits": 15034742,
+      "bits_per_weight": 18.727506676498724,
+      "zeros": 2
+    },
+    "199": {
+      "symbols": 347541,
+      "tree_bits": 14355791,
+      "bits_per_weight": 17.88179483219069,
+      "zeros": 16
+    },
+    "248": {
+      "symbols": 348705,
+      "tree_bits": 14359470,
+      "bits_per_weight": 17.886377451371175,
+      "zeros": 9
+    },
+    "255": {
+      "symbols": 738456,
+      "tree_bits": 15675285,
+      "bits_per_weight": 19.52537692323023,
+      "zeros": 0
+    }
+  }
+}

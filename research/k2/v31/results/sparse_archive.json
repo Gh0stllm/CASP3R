@@ -1,0 +1,10 @@
+{
+  "header": 3033,
+  "scales": 461620,
+  "octree": 16811,
+  "frequencies": 10955,
+  "metadata_bytes": 492439,
+  "archive_bytes": 1412526273,
+  "sha256": "f75b6b6f5d9c3d0dd16dd7802dcb95be53672317545e4e549d1b7087fd87d199",
+  "encode_seconds": 15.136516959
+}
