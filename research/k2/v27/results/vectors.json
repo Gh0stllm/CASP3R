@@ -1,0 +1,12 @@
+{
+  "label": "vectors",
+  "rank": 0,
+  "bits": 10,
+  "bytes": 88798236,
+  "sha256": "b921bb86bc90e0d115759fdf7f2504c68e4ef4b09142294f3e95bc24c607ff20",
+  "expanded": "16ad401c35e7775b9f877ddf43df948c4f02e67e8352d5b7302826e0ca9b3ba8",
+  "pages": 3614,
+  "page_bytes": 88801850,
+  "creation_gas": 19395734386,
+  "eth_at_005": 0.9697867193
+}

@@ -1,0 +1,12 @@
+{
+  "label": "combined",
+  "rank": 8,
+  "bits": 8,
+  "bytes": 87938076,
+  "sha256": "89266dab82c32ffc3258bbd9c4e973cf5249ab3595487f43c175087bcd99b275",
+  "expanded": "54107782e63bfd6efe8a7aada356f0944ec7bfa21d071162731e41754f3f49f1",
+  "pages": 3579,
+  "page_bytes": 87941655,
+  "creation_gas": 19208117071,
+  "eth_at_005": 0.96040585355
+}

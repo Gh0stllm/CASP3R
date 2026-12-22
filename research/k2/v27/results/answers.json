@@ -1,0 +1,507 @@
+{
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "prompts": [
+    "Hello",
+    "The capital of Japan is",
+    "The capital of Italy is",
+    "2 + 3 =",
+    "The native currency of Ethereum is",
+    "The opposite of hot is",
+    "The chemical formula for water is",
+    "The largest planet in our solar system is",
+    "A triangle has three",
+    "One hour contains 60",
+    "The square root of 81 is",
+    "The next number in 2, 4, 6, 8,",
+    "Monday, Tuesday, Wednesday,",
+    "In Python, a function definition starts with",
+    "def add(a, b):\n    return",
+    "On Ethereum, gas is used to"
+  ],
+  "original": {
+    "tokens": [
+      [
+        13,
+        372,
+        2978,
+        265
+      ],
+      [
+        31028,
+        13,
+        6783,
+        316
+      ],
+      [
+        26925,
+        13,
+        6783,
+        316
+      ],
+      [
+        222,
+        22,
+        492,
+        856
+      ],
+      [
+        52185,
+        383,
+        2514,
+        41
+      ],
+      [
+        11581,
+        15,
+        585,
+        23222
+      ],
+      [
+        459,
+        58248,
+        226,
+        48
+      ],
+      [
+        608,
+        58157,
+        15,
+        1123
+      ],
+      [
+        18434,
+        329,
+        46427,
+        222
+      ],
+      [
+        5332,
+        13,
+        328,
+        1322
+      ],
+      [
+        222,
+        26,
+        13,
+        481
+      ],
+      [
+        222,
+        504,
+        13,
+        222
+      ],
+      [
+        10525,
+        13,
+        7947,
+        13
+      ],
+      [
+        294,
+        28565,
+        321,
+        1883
+      ],
+      [
+        265,
+        1085,
+        303,
+        492
+      ],
+      [
+        2379,
+        388,
+        18275,
+        12424
+      ]
+    ],
+    "text": [
+      ", I'm a",
+      " Tokyo, located in",
+      " Rome, located in",
+      " 5\n\nThe",
+      " Ether (ETH",
+      " cold. The opposite",
+      " H\u2082O",
+      " Jupiter. It",
+      " sides of lengths ",
+      " minutes, and there",
+      " 9, as",
+      " 10, ",
+      " Thursday, Friday,",
+      " the keyword \"def",
+      " a + b\n\n",
+      " pay for transaction fees"
+    ]
+  },
+  "models": {
+    "vectors": {
+      "tokens": [
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          12270,
+          26425,
+          12270,
+          26425
+        ],
+        [
+          12270,
+          12270,
+          12270,
+          12270
+        ],
+        [
+          10368,
+          11133,
+          11133,
+          11133
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          46865,
+          46865,
+          46865,
+          46865
+        ],
+        [
+          26425,
+          19830,
+          19830,
+          12270
+        ],
+        [
+          11899,
+          11899,
+          4684,
+          11899
+        ],
+        [
+          26425,
+          26425,
+          26425,
+          26425
+        ],
+        [
+          19557,
+          19557,
+          12270,
+          19557
+        ]
+      ],
+      "text": [
+        "aliasaliasaliasalias",
+        "zhaliaszhalias",
+        "zhzhzhzh",
+        "612 reference reference reference",
+        "aliasaliasaliasalias",
+        "aliasaliasaliasalias",
+        "aliasaliasaliasalias",
+        "aliasaliasaliasalias",
+        "aliasaliasaliasalias",
+        "aliasaliasaliasalias",
+        "aliasaliasaliasalias",
+        " packs packs packs packs",
+        "aliasfeaturefeaturezh",
+        "\u4efb\u4efb media\u4efb",
+        "aliasaliasaliasalias",
+        " proport proportzh proport"
+      ],
+      "first_matches": 0,
+      "sequence_matches": 0,
+      "mean_first_kl": 10.45182027879598,
+      "top5_hits": 0
+    },
+    "rank": {
+      "tokens": [
+        [
+          40274,
+          40274,
+          40274,
+          40274
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          40274,
+          12558,
+          12558,
+          2971
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          40274
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          40274
+        ],
+        [
+          40274,
+          40274,
+          40274,
+          40274
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          40274,
+          40274,
+          40274,
+          40274
+        ],
+        [
+          15241,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          40274,
+          15241,
+          15241,
+          15241
+        ],
+        [
+          15241,
+          40274,
+          40274,
+          15241
+        ]
+      ],
+      "text": [
+        " consistency consistency consistency consistency",
+        " frequency frequency frequency frequency",
+        " frequency frequency frequency frequency",
+        " consistency fra fra \u201c",
+        " frequency frequency frequency consistency",
+        " frequency frequency frequency frequency",
+        " frequency frequency frequency frequency",
+        " frequency frequency frequency frequency",
+        " frequency frequency frequency consistency",
+        " consistency consistency consistency consistency",
+        " frequency frequency frequency frequency",
+        " frequency frequency frequency frequency",
+        " consistency consistency consistency consistency",
+        " frequency frequency frequency frequency",
+        " consistency frequency frequency frequency",
+        " frequency consistency consistency frequency"
+      ],
+      "first_matches": 0,
+      "sequence_matches": 0,
+      "mean_first_kl": 7.692285238356926,
+      "top5_hits": 0
+    },
+    "combined": {
+      "tokens": [
+        [
+          222,
+          222,
+          1897,
+          1897
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ],
+        [
+          222,
+          222,
+          222,
+          222
+        ]
+      ],
+      "text": [
+        "   form form",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    ",
+        "    "
+      ],
+      "first_matches": 3,
+      "sequence_matches": 0,
+      "mean_first_kl": 7.661500382162351,
+      "top5_hits": 3
+    }
+  }
+}
