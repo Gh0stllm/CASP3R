@@ -1,0 +1,34 @@
+{
+  "prompt": "<|begin_of_text|>The capital of Italy is",
+  "tokens": [
+    26925,
+    13
+  ],
+  "full_text": "The capital of Italy is Rome,",
+  "steps": [
+    {
+      "winner": 26925,
+      "top5": [
+        26925,
+        6783,
+        7797,
+        294,
+        667
+      ],
+      "logit": 20.44945526123047,
+      "margin": 2.2422657012939453
+    },
+    {
+      "winner": 13,
+      "top5": [
+        13,
+        15,
+        352,
+        328,
+        492
+      ],
+      "logit": 23.74910545349121,
+      "margin": 0.6418018341064453
+    }
+  ]
+}

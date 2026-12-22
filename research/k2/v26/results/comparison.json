@@ -1,0 +1,58 @@
+{
+  "catalog": "af16bd5878f0e6debc2b8c6749fdfc35313262d767dec793259b63dded0896f3",
+  "root": "1fd6da3cffab81510d8a3b641612a7d062cf72ee03f4be0c8b6674e08548e283",
+  "programs": [
+    "1a259bb20d3c24964dfec4c8bb063347d811a4938d7ef3be6cf391a8e68baf18",
+    "1c1e5b5c1132c50fb8798474f068be76a8c6c83f37507c9dcd0e78e270dd6d9e",
+    "16ddd5daa502cf7b1b603422651733649d225bd35f7a1dcbde1bf37340f5c762",
+    "d8a61e640eb827b39c6ccfe7a80133ee060655d5bf45c3bbf958e55926547754"
+  ],
+  "accounts": 58473,
+  "backend": "v26 custom revm, numeric Reader address 131",
+  "runs": [
+    {
+      "name": "geography",
+      "ids": [
+        0,
+        856,
+        7030,
+        329,
+        17397,
+        394
+      ],
+      "tokens": [
+        26925,
+        13
+      ],
+      "states": "f0205a3bf87e2ae86cf8467882e9b6ffcc5ddb3fe14b9c38770c088f0dbd0d04",
+      "logits": "b53d86364931135bbe0d0a9f4796f60edceb893ff7af1efb0f21ddf4b1d88117",
+      "inner_gas": 560409831191,
+      "accelerated": 3720609792,
+      "seconds": 16.954364166999998,
+      "cap": 900000000000,
+      "text": "The capital of Italy is Rome,"
+    },
+    {
+      "name": "arithmetic",
+      "ids": [
+        0,
+        19,
+        1085,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        222,
+        22
+      ],
+      "states": "9360b49d1ec1cbf2ab2f8a158b9168daae6582e9006bbca66477e3033607b618",
+      "logits": "1de4cd249b30c53307cf4a28d39c03af2d7da33648c204742c4d9474ff9fc44a",
+      "inner_gas": 560413201827,
+      "accelerated": 3720609792,
+      "seconds": 16.204508541,
+      "cap": 900000000000,
+      "text": "2 + 3 = 5"
+    }
+  ]
+}
