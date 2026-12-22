@@ -55,4 +55,6 @@ For the same two short prompts, v16 used 72.4% fewer eth_call requests. Results 
 
 [v36](v36/) reduces inner gas by 7.20% and 7.65% on the two v35 stock predictions and removes 10,502,220 bytes of position and catalog data. These are local measurements.
 
+[v37](v37/) uses fixed temporary addresses and byte-scaled corrections to lower inner gas by 5.19% and 5.54% on the two stock v36 reads. The model data layout is unchanged.
+
 Start with the [v25 comparison](v25/) for executable storage and latency tradeoffs, the [v23 compact model](v23/) for the projection kernel, the [v22 contract and results](v22/) for the smallest client, the [v20 results and replay instructions](v20/) for standard EVM execution or [v17](v17/) for the customized interpreter. The [v15 reproduction guide](v15/REPLAY.md) explains checkpoint setup. The v20 and v17 paths use a host to orchestrate calls and maintain conversation state. The v22 path keeps history inside the call. These timings apply to a local fixture. They do not establish performance on public Ethereum providers or mainnet deployment costs.

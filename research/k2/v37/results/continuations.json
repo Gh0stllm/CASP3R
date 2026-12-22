@@ -1,0 +1,131 @@
+{
+  "catalog": "c4aaedfceef623f23e5d935e2e08711f7b36b2612e5255088c30f2c92f0d9db7",
+  "root": "1fd6da3cffab81510d8a3b641612a7d062cf72ee03f4be0c8b6674e08548e283",
+  "programs": [
+    "0f583a9ae0cbc66cc7fa7a9499ee3ba8278eac0de12ae2bc57bcffa1bd59bd60",
+    "56e9949a6fdf2685ac2e12e90451c7f7dcbe62a2a87fd5c0f475474c073a03d4",
+    "63b2073e35bdae6f9dcc02322ba302b9fdbcf2db18d594267b49c4da3e9a1d43",
+    "d8a61e640eb827b39c6ccfe7a80133ee060655d5bf45c3bbf958e55926547754"
+  ],
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "backend": "optional accelerated revm loopback",
+  "cases": [
+    {
+      "seconds": 12.535601250000001,
+      "http_request_body": 1054,
+      "http_response_body": 1606379,
+      "prior": 0,
+      "input_tokens": 6,
+      "processed": 7,
+      "output_tokens": 2,
+      "count": 2,
+      "calldata_bytes": 452,
+      "result_bytes": 803168,
+      "delta_bytes": 802816,
+      "digest": "a6f654833a577f5fa4e5218aa321a05bf8daec91d481b22df1d6fd8d40cb923a",
+      "states": "168e1441061bfaf4b02131a6a03b5c9798af3971e4fbc4cd3c76b7960a9d3be9",
+      "logits": "f8295a5f2c67b7719e86d0d608826eccade1a361481f32c645e7dedc8d9582bf",
+      "inner_gas": 148469397316,
+      "last_position_gas": 36786564269,
+      "gas": 148479722985,
+      "accelerated": 3720609792,
+      "ids": [
+        0,
+        717,
+        1085,
+        222,
+        813,
+        468
+      ],
+      "tokens": [
+        222,
+        921
+      ],
+      "name": "addition",
+      "prompt": "17 + 28 =",
+      "text": " 45"
+    },
+    {
+      "seconds": 22.449800833999998,
+      "http_request_body": 1118,
+      "http_response_body": 2524075,
+      "prior": 0,
+      "input_tokens": 7,
+      "processed": 11,
+      "output_tokens": 5,
+      "count": 5,
+      "calldata_bytes": 484,
+      "result_bytes": 1262016,
+      "delta_bytes": 1261568,
+      "digest": "65d857305ad33693120b8dd2078926555e7ba1047f62a9a932df9854fb0761c5",
+      "states": "fee6122f045f7da0e9a28ebf4efeb2704442a74ea41f0591d6f7979cfdd03f52",
+      "logits": "ffc24a9a9fa7e8d42f2ced5c83f074e2cf4bba46af094d6fb757dd5f840b8abf",
+      "inner_gas": 292336356655,
+      "last_position_gas": 36882069662,
+      "gas": 292363030503,
+      "accelerated": 7539916800,
+      "ids": [
+        0,
+        1883,
+        13283,
+        40730,
+        1464,
+        326,
+        1149
+      ],
+      "tokens": [
+        2033,
+        962,
+        2033,
+        492,
+        1883
+      ],
+      "name": "code",
+      "prompt": "def square(number):\n    return",
+      "text": " number * number\n\ndef"
+    },
+    {
+      "seconds": 27.756737833000003,
+      "http_request_body": 1438,
+      "http_response_body": 3441515,
+      "prior": 0,
+      "input_tokens": 12,
+      "processed": 15,
+      "output_tokens": 4,
+      "count": 4,
+      "calldata_bytes": 644,
+      "result_bytes": 1720736,
+      "delta_bytes": 1720320,
+      "digest": "a40ad6a845f864d30c2b2a93edb5634160a67ce3153c8801a256956fe4ac6cca",
+      "states": "3cf6bd8b4042337bc1f5c0867e12d6d904852395d48d2a01501bfd5c5bba7415",
+      "logits": "1edc410bb73119564271e1f59f0a75ca995925d0ae045d8836e600deeddca983",
+      "inner_gas": 331650849924,
+      "last_position_gas": 36975994675,
+      "gas": 331701484969,
+      "accelerated": 8322023424,
+      "ids": [
+        0,
+        20,
+        13,
+        222,
+        23,
+        13,
+        222,
+        573,
+        13,
+        222,
+        739,
+        13
+      ],
+      "tokens": [
+        222,
+        984,
+        13,
+        2193
+      ],
+      "name": "sequence",
+      "prompt": "3, 6, 12, 24,",
+      "text": " 48, ..."
+    }
+  ]
+}
