@@ -1,0 +1,1398 @@
+{
+  "coeff_sha256": "3170afc4dd2da6e34ea3f71346ff6ff238a6ed95e23339bfb1a9d05cb88e2fce",
+  "format": [
+    0,
+    222,
+    468,
+    222
+  ],
+  "scale": 0.007875927815563868,
+  "metrics": {
+    "v27": {
+      "n": 16,
+      "four": 5
+    },
+    "fresh": {
+      "n": 32,
+      "four": 10
+    },
+    "small": {
+      "n": 64,
+      "four": 41,
+      "student": 64,
+      "k2": 55
+    },
+    "blind": {
+      "n": 24,
+      "four": 1
+    },
+    "larger": {
+      "n": 64,
+      "four": 23,
+      "student": 64,
+      "k2": 48
+    },
+    "extra": {
+      "n": 64,
+      "four": 26,
+      "student": 64,
+      "k2": 52
+    }
+  },
+  "extra": [
+    {
+      "prompt": "50 + 13 =",
+      "ids": [
+        0,
+        801,
+        1085,
+        222,
+        670,
+        468
+      ],
+      "tokens": [
+        222,
+        3375,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "50 - 13 =",
+      "ids": [
+        0,
+        801,
+        445,
+        222,
+        670,
+        468
+      ],
+      "tokens": [
+        222,
+        915,
+        200,
+        14
+      ]
+    },
+    {
+      "prompt": "50 + 9 =",
+      "ids": [
+        0,
+        801,
+        1085,
+        222,
+        26,
+        468
+      ],
+      "tokens": [
+        222,
+        1200,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "50 - 9 =",
+      "ids": [
+        0,
+        801,
+        445,
+        222,
+        26,
+        468
+      ],
+      "tokens": [
+        222,
+        1485,
+        200,
+        14
+      ]
+    },
+    {
+      "prompt": "54 + 6 =",
+      "ids": [
+        0,
+        2028,
+        1085,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        2325,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "54 - 6 =",
+      "ids": [
+        0,
+        2028,
+        445,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        445,
+        17,
+        15,
+        19
+      ]
+    },
+    {
+      "prompt": "49 + 14 =",
+      "ids": [
+        0,
+        1025,
+        1085,
+        222,
+        658,
+        468
+      ],
+      "tokens": [
+        222,
+        3375,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "49 - 14 =",
+      "ids": [
+        0,
+        1025,
+        445,
+        222,
+        658,
+        468
+      ],
+      "tokens": [
+        222,
+        914,
+        200,
+        1025
+      ]
+    },
+    {
+      "prompt": "48 + 5 =",
+      "ids": [
+        0,
+        984,
+        1085,
+        222,
+        22,
+        468
+      ],
+      "tokens": [
+        222,
+        1961,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "48 - 5 =",
+      "ids": [
+        0,
+        984,
+        445,
+        222,
+        22,
+        468
+      ],
+      "tokens": [
+        445,
+        18,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "50 + 8 =",
+      "ids": [
+        0,
+        801,
+        1085,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        222,
+        1151,
+        200,
+        801
+      ]
+    },
+    {
+      "prompt": "50 - 8 =",
+      "ids": [
+        0,
+        801,
+        445,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        222,
+        1533,
+        200,
+        801
+      ]
+    },
+    {
+      "prompt": "51 + 5 =",
+      "ids": [
+        0,
+        1806,
+        1085,
+        222,
+        22,
+        468
+      ],
+      "tokens": [
+        222,
+        1125,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 - 5 =",
+      "ids": [
+        0,
+        1806,
+        445,
+        222,
+        22,
+        468
+      ],
+      "tokens": [
+        222,
+        961,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "58 + 1 =",
+      "ids": [
+        0,
+        1151,
+        1085,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        1200,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "58 - 1 =",
+      "ids": [
+        0,
+        1151,
+        445,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        18,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 + 8 =",
+      "ids": [
+        0,
+        1806,
+        1085,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        222,
+        1200,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 - 8 =",
+      "ids": [
+        0,
+        1806,
+        445,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        222,
+        1575,
+        200,
+        14
+      ]
+    },
+    {
+      "prompt": "52 + 8 =",
+      "ids": [
+        0,
+        1937,
+        1085,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        222,
+        2325,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "52 - 8 =",
+      "ids": [
+        0,
+        1937,
+        445,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        445,
+        21,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 + 9 =",
+      "ids": [
+        0,
+        1806,
+        1085,
+        222,
+        26,
+        468
+      ],
+      "tokens": [
+        222,
+        2325,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 - 9 =",
+      "ids": [
+        0,
+        1806,
+        445,
+        222,
+        26,
+        468
+      ],
+      "tokens": [
+        222,
+        1533,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "49 + 11 =",
+      "ids": [
+        0,
+        1025,
+        1085,
+        222,
+        609,
+        468
+      ],
+      "tokens": [
+        222,
+        2325,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "49 - 11 =",
+      "ids": [
+        0,
+        1025,
+        445,
+        222,
+        609,
+        468
+      ],
+      "tokens": [
+        222,
+        973,
+        200,
+        1025
+      ]
+    },
+    {
+      "prompt": "51 + 2 =",
+      "ids": [
+        0,
+        1806,
+        1085,
+        222,
+        19,
+        468
+      ],
+      "tokens": [
+        222,
+        1961,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 - 2 =",
+      "ids": [
+        0,
+        1806,
+        445,
+        222,
+        19,
+        468
+      ],
+      "tokens": [
+        445,
+        18,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "54 + 8 =",
+      "ids": [
+        0,
+        2028,
+        1085,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        222,
+        3453,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "54 - 8 =",
+      "ids": [
+        0,
+        2028,
+        445,
+        222,
+        25,
+        468
+      ],
+      "tokens": [
+        445,
+        17,
+        15,
+        19
+      ]
+    },
+    {
+      "prompt": "60 + 1 =",
+      "ids": [
+        0,
+        2325,
+        1085,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        3268,
+        200,
+        2325
+      ]
+    },
+    {
+      "prompt": "60 - 1 =",
+      "ids": [
+        0,
+        2325,
+        445,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        1200,
+        200,
+        14
+      ]
+    },
+    {
+      "prompt": "54 + 1 =",
+      "ids": [
+        0,
+        2028,
+        1085,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        1252,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "54 - 1 =",
+      "ids": [
+        0,
+        2028,
+        445,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        18,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "50 + 3 =",
+      "ids": [
+        0,
+        801,
+        1085,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        222,
+        1961,
+        200,
+        801
+      ]
+    },
+    {
+      "prompt": "50 - 3 =",
+      "ids": [
+        0,
+        801,
+        445,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        222,
+        978,
+        200,
+        801
+      ]
+    },
+    {
+      "prompt": "52 + 10 =",
+      "ids": [
+        0,
+        1937,
+        1085,
+        222,
+        504,
+        468
+      ],
+      "tokens": [
+        222,
+        3453,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "52 - 10 =",
+      "ids": [
+        0,
+        1937,
+        445,
+        222,
+        504,
+        468
+      ],
+      "tokens": [
+        445,
+        19,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "48 + 6 =",
+      "ids": [
+        0,
+        984,
+        1085,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        2028,
+        200,
+        984
+      ]
+    },
+    {
+      "prompt": "48 - 6 =",
+      "ids": [
+        0,
+        984,
+        445,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        1533,
+        200,
+        984
+      ]
+    },
+    {
+      "prompt": "59 + 1 =",
+      "ids": [
+        0,
+        1200,
+        1085,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        2325,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "59 - 1 =",
+      "ids": [
+        0,
+        1200,
+        445,
+        222,
+        18,
+        468
+      ],
+      "tokens": [
+        222,
+        17,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "57 + 6 =",
+      "ids": [
+        0,
+        1092,
+        1085,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        3375,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "57 - 6 =",
+      "ids": [
+        0,
+        1092,
+        445,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        1806,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "54 + 2 =",
+      "ids": [
+        0,
+        2028,
+        1085,
+        222,
+        19,
+        468
+      ],
+      "tokens": [
+        222,
+        1125,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "54 - 2 =",
+      "ids": [
+        0,
+        2028,
+        445,
+        222,
+        19,
+        468
+      ],
+      "tokens": [
+        445,
+        17,
+        15,
+        18
+      ]
+    },
+    {
+      "prompt": "48 + 3 =",
+      "ids": [
+        0,
+        984,
+        1085,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        222,
+        1806,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "48 - 3 =",
+      "ids": [
+        0,
+        984,
+        445,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        445,
+        18,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 + 11 =",
+      "ids": [
+        0,
+        1806,
+        1085,
+        222,
+        609,
+        468
+      ],
+      "tokens": [
+        222,
+        3453,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "51 - 11 =",
+      "ids": [
+        0,
+        1806,
+        445,
+        222,
+        609,
+        468
+      ],
+      "tokens": [
+        222,
+        833,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "53 + 4 =",
+      "ids": [
+        0,
+        1961,
+        1085,
+        222,
+        21,
+        468
+      ],
+      "tokens": [
+        222,
+        1092,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "53 - 4 =",
+      "ids": [
+        0,
+        1961,
+        445,
+        222,
+        21,
+        468
+      ],
+      "tokens": [
+        445,
+        18,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "56 + 6 =",
+      "ids": [
+        0,
+        1125,
+        1085,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        3453,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "56 - 6 =",
+      "ids": [
+        0,
+        1125,
+        445,
+        222,
+        23,
+        468
+      ],
+      "tokens": [
+        222,
+        801,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "48 + 11 =",
+      "ids": [
+        0,
+        984,
+        1085,
+        222,
+        609,
+        468
+      ],
+      "tokens": [
+        222,
+        1200,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "48 - 11 =",
+      "ids": [
+        0,
+        984,
+        445,
+        222,
+        609,
+        468
+      ],
+      "tokens": [
+        222,
+        915,
+        200,
+        984
+      ]
+    },
+    {
+      "prompt": "50 + 4 =",
+      "ids": [
+        0,
+        801,
+        1085,
+        222,
+        21,
+        468
+      ],
+      "tokens": [
+        222,
+        2028,
+        200,
+        801
+      ]
+    },
+    {
+      "prompt": "50 - 4 =",
+      "ids": [
+        0,
+        801,
+        445,
+        222,
+        21,
+        468
+      ],
+      "tokens": [
+        222,
+        961,
+        200,
+        801
+      ]
+    },
+    {
+      "prompt": "48 + 13 =",
+      "ids": [
+        0,
+        984,
+        1085,
+        222,
+        670,
+        468
+      ],
+      "tokens": [
+        222,
+        3268,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "48 - 13 =",
+      "ids": [
+        0,
+        984,
+        445,
+        222,
+        670,
+        468
+      ],
+      "tokens": [
+        222,
+        914,
+        200,
+        14
+      ]
+    },
+    {
+      "prompt": "55 + 3 =",
+      "ids": [
+        0,
+        1252,
+        1085,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        222,
+        1151,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "55 - 3 =",
+      "ids": [
+        0,
+        1252,
+        445,
+        222,
+        20,
+        468
+      ],
+      "tokens": [
+        222,
+        1937,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "53 + 9 =",
+      "ids": [
+        0,
+        1961,
+        1085,
+        222,
+        26,
+        468
+      ],
+      "tokens": [
+        222,
+        3453,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "53 - 9 =",
+      "ids": [
+        0,
+        1961,
+        445,
+        222,
+        26,
+        468
+      ],
+      "tokens": [
+        222,
+        1178,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "49 + 7 =",
+      "ids": [
+        0,
+        1025,
+        1085,
+        222,
+        24,
+        468
+      ],
+      "tokens": [
+        222,
+        1125,
+        492,
+        856
+      ]
+    },
+    {
+      "prompt": "49 - 7 =",
+      "ids": [
+        0,
+        1025,
+        445,
+        222,
+        24,
+        468
+      ],
+      "tokens": [
+        222,
+        1533,
+        200,
+        1025
+      ]
+    }
+  ],
+  "rows": [
+{"text":" a digital currency that","output":[265,5842,15212,480],"exact":false},
+{"text":" Tokyo, located in","output":[31028,13,6783,316],"exact":true},
+{"text":" Rome, which is","output":[26925,13,1024,394],"exact":false},
+{"text":" 5\n\nThe","output":[222,22,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" the P10 (","output":[294,378,504,383],"exact":false},
+{"text":" not, and the","output":[667,13,328,294],"exact":false},
+{"text":" H2O,","output":[459,19,48,13],"exact":false},
+{"text":" the Dublin. The","output":[294,39619,15,585],"exact":false},
+{"text":" points-9 the","output":[4944,14,26,294],"exact":false},
+{"text":" minutes, with ","output":[5332,13,454,222],"exact":false},
+{"text":" 9, which","output":[222,26,13,1024],"exact":false},
+{"text":" 10, ","output":[222,504,13,222],"exact":true},
+{"text":" Thursday, Friday,","output":[10525,13,7947,13],"exact":true},
+{"text":" a function is a","output":[265,2635,394,265],"exact":false},
+{"text":" a + b\n\n","output":[265,1085,303,492],"exact":true},
+{"text":" create it to be","output":[3368,497,325,430],"exact":false},
+{"text":" Madrid, which is","output":[24421,13,1024,394],"exact":true},
+{"text":" Ottawa, located in","output":[54509,13,6783,316],"exact":true},
+{"text":" known for its in","output":[4811,388,1268,316],"exact":false},
+{"text":" Oslo\n\n b","output":[14634,1004,492,303],"exact":false},
+{"text":" new, which means","output":[948,13,1024,4353],"exact":false},
+{"text":" short. The opposite","output":[3852,15,585,23222],"exact":true},
+{"text":" dirty. The opposite","output":[32670,15,585,23222],"exact":true},
+{"text":" slow. The opposite","output":[9079,15,585,23222],"exact":true},
+{"text":" a circle with a","output":[265,25210,454,265],"exact":true},
+{"text":" 0, and","output":[222,17,13,328],"exact":false},
+{"text":" 2. if","output":[222,19,15,822],"exact":false},
+{"text":" called the Pacific Ocean","output":[4823,294,21718,23613],"exact":false},
+{"text":" Sunday, Tuesday,","output":[9632,13,10889,13],"exact":false},
+{"text":" June, July,","output":[5703,13,6005,13],"exact":true},
+{"text":" October, November,","output":[6436,13,6597,13],"exact":true},
+{"text":" Saturday, Sunday,","output":[9996,13,9632,13],"exact":true},
+{"text":" 4, and","output":[222,21,13,328],"exact":false},
+{"text":" 0, and","output":[222,17,13,328],"exact":false},
+{"text":" 23, ","output":[222,757,13,222],"exact":false},
+{"text":" 15, ","output":[222,628,13,222],"exact":false},
+{"text":" a function software that","output":[265,2635,4591,480],"exact":false},
+{"text":" a man for reflection","output":[265,873,388,37760],"exact":false},
+{"text":" since the incident\n\n","output":[3388,294,19598,492],"exact":false},
+{"text":" colors: red,","output":[12452,27,4898,13],"exact":false},
+{"text":" a * b\n\n","output":[265,962,303,492],"exact":true},
+{"text":", and the \"","output":[13,328,294,321],"exact":false},
+{"text":" the109 a","output":[294,504,26,265],"exact":false},
+{"text":" divided8 a new","output":[21355,25,265,948],"exact":false},
+{"text":" defined, and a","output":[11755,13,328,265],"exact":false},
+{"text":" the sun. world","output":[294,6426,15,2169],"exact":false},
+{"text":" a fundamental unit which","output":[265,18726,7840,1024],"exact":false},
+{"text":"?4\n17","output":[32,21,200,717],"exact":false},
+{"text":" 6\n6","output":[222,23,200,23],"exact":false,"value":true,"k2_value":true},
+{"text":" 2\n4","output":[222,19,200,21],"exact":false,"value":true,"k2_value":true},
+{"text":" 8\n\nThe","output":[222,25,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 2\n6","output":[222,19,200,23],"exact":true,"value":true,"k2_value":true},
+{"text":" 9\n\nThe","output":[222,26,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 5\n\nThe","output":[222,22,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 11\n\nThe","output":[222,609,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 3\n8","output":[222,20,200,25],"exact":true,"value":true,"k2_value":true},
+{"text":" 12\n\nThe","output":[222,573,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 4\n-","output":[222,21,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 15\n\nThe","output":[222,628,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 1\n9","output":[222,18,200,26],"exact":true,"value":true,"k2_value":true},
+{"text":" 11\n\nThe","output":[222,609,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 7\n\nThe","output":[222,24,492,856],"exact":false,"value":true,"k2_value":false},
+{"text":" 12\n\nThe","output":[222,573,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 6\n10","output":[222,23,200,504],"exact":false,"value":true,"k2_value":false},
+{"text":" 19\n\nThe","output":[222,567,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 9\n\nThe","output":[222,26,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 17\n\nThe","output":[222,717,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 15\n16","output":[222,628,200,663],"exact":false,"value":true,"k2_value":true},
+{"text":" 24\n\nThe","output":[222,739,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 10\n\nThe","output":[222,504,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 21\n\nThe","output":[222,1033,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 17\n19","output":[222,717,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 32\n\nThe","output":[222,939,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 6\n19","output":[222,23,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 33\n20","output":[222,837,200,376],"exact":true,"value":true,"k2_value":true},
+{"text":" 5\n19","output":[222,22,200,567],"exact":true,"value":true,"k2_value":true},
+{"text":" 34\n20","output":[222,1104,200,376],"exact":true,"value":true,"k2_value":true},
+{"text":" 6\n19","output":[222,23,200,567],"exact":false,"value":true,"k2_value":true},
+{"text":" 29\n\nThe","output":[222,846,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 13\n19","output":[222,670,200,567],"exact":false,"value":true,"k2_value":true},
+{"text":" 40\n21","output":[222,833,200,1033],"exact":true,"value":true,"k2_value":true},
+{"text":" 2\n21","output":[222,19,200,1033],"exact":true,"value":true,"k2_value":true},
+{"text":" 26\n\nThe","output":[222,814,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 20\n23","output":[222,376,200,757],"exact":true,"value":true,"k2_value":true},
+{"text":" 31\n\nThe","output":[222,1241,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 15\n23","output":[222,628,200,757],"exact":true,"value":true,"k2_value":true},
+{"text":" 33\n23","output":[222,837,200,757],"exact":true,"value":true,"k2_value":true},
+{"text":" 13\n23","output":[222,670,200,757],"exact":true,"value":true,"k2_value":true},
+{"text":" 40\n23","output":[222,833,200,757],"exact":true,"value":true,"k2_value":true},
+{"text":" 6\n24","output":[222,23,200,739],"exact":true,"value":true,"k2_value":true},
+{"text":" 44\n23","output":[222,1178,200,757],"exact":true,"value":true,"k2_value":true},
+{"text":" 2\n24","output":[222,19,200,739],"exact":true,"value":true,"k2_value":true},
+{"text":" 46\n25","output":[222,961,200,695],"exact":false,"value":true,"k2_value":true},
+{"text":" 2\n24","output":[222,19,200,739],"exact":false,"value":true,"k2_value":false},
+{"text":" 27\n\nThe","output":[222,836,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 23\n\nThe","output":[222,757,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 29\n\nThe","output":[222,846,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 21\n\nThe","output":[222,1033,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 31\n25","output":[222,1241,200,695],"exact":false,"value":true,"k2_value":true},
+{"text":" 19\n\nThe","output":[222,567,492,856],"exact":false,"value":true,"k2_value":false},
+{"text":" 32\n\nThe","output":[222,939,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 18\n25","output":[222,692,200,695],"exact":false,"value":true,"k2_value":true},
+{"text":" 44\n25","output":[222,1178,200,695],"exact":true,"value":true,"k2_value":true},
+{"text":" 6\n25","output":[222,23,200,695],"exact":false,"value":true,"k2_value":false},
+{"text":" 35\n28","output":[222,914,200,813],"exact":true,"value":true,"k2_value":true},
+{"text":" 19\n\nThe","output":[222,567,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 31\n28","output":[222,1241,200,813],"exact":false,"value":true,"k2_value":true},
+{"text":" 25\n28","output":[222,695,200,813],"exact":true,"value":true,"k2_value":true},
+{"text":" 41\n29","output":[222,1485,200,846],"exact":true,"value":true,"k2_value":true},
+{"text":" 17\n29","output":[222,717,200,846],"exact":false,"value":true,"k2_value":false},
+{"text":" 42\n29","output":[222,1533,200,846],"exact":true,"value":true,"k2_value":true},
+{"text":" 16\n-","output":[222,663,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" located, which is","output":[6783,13,1024,394],"exact":false},
+{"text":" located, which is","output":[6783,13,1024,394],"exact":false},
+{"text":" located, which is","output":[6783,13,1024,394],"exact":false},
+{"text":" not, which means","output":[667,13,1024,4353],"exact":false},
+{"text":" not, which means","output":[667,13,1024,4353],"exact":false},
+{"text":" not from not a","output":[667,644,667,265],"exact":false},
+{"text":" September, October,","output":[6183,13,6436,13],"exact":true},
+{"text":" Sunday\n\nThe the","output":[9632,492,856,294],"exact":false},
+{"text":" Copenhagen,","output":[350,60509,7399,13],"exact":false},
+{"text":" be seen in the","output":[430,5968,316,294],"exact":false},
+{"text":" in the, and","output":[316,294,13,328],"exact":false},
+{"text":" 12, as","output":[222,573,13,481],"exact":false},
+{"text":" a significant factor unit","output":[265,4150,9392,7840],"exact":false},
+{"text":" not period, located","output":[667,4388,13,6783],"exact":false},
+{"text":" called N, so","output":[4823,438,13,893],"exact":false},
+{"text":" the17 used is","output":[294,717,1850,394],"exact":false},
+{"text":" deployed to on a","output":[49512,325,412,265],"exact":false},
+{"text":" be used to create","output":[430,1850,325,3368],"exact":false},
+{"text":" divided in called.","output":[21355,316,4823,15],"exact":false},
+{"text":" 12, as","output":[222,573,13,481],"exact":false},
+{"text":" a number with a","output":[265,2033,454,265],"exact":false},
+{"text":" the Hungarian For","output":[294,28741,16856,1668],"exact":false},
+{"text":"\n\nThe a the","output":[492,856,265,294],"exact":false},
+{"text":" the euro, which","output":[294,8509,13,1024],"exact":false},
+{"text":" 36\nThe","output":[222,906,200,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 28\n-","output":[222,813,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 40\nThe","output":[222,833,200,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 24\n15","output":[222,739,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 41\nThe","output":[222,1485,200,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 23\n15","output":[222,757,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 36\n\nThe","output":[222,906,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 30\n3","output":[222,706,200,20],"exact":false,"value":true,"k2_value":true},
+{"text":" 42\n\nThe","output":[222,1533,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 26\n17","output":[222,814,200,717],"exact":false,"value":true,"k2_value":true},
+{"text":" 44\n\nThe","output":[222,1178,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 24\n17","output":[222,739,200,717],"exact":false,"value":true,"k2_value":false},
+{"text":" 43\n\nThe","output":[222,1575,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 27\n-","output":[222,836,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 48\n\nThe","output":[222,984,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 22\n\nThe","output":[222,794,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 37\n\nThe","output":[222,915,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 35\n-","output":[222,914,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 42\n\nThe","output":[222,1533,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 30\n-","output":[222,706,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 44\n\nThe","output":[222,1178,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 30\n8","output":[222,706,200,25],"exact":false,"value":true,"k2_value":true},
+{"text":" 40\n\nThe","output":[222,833,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 36\n\nThe","output":[222,906,492,856],"exact":false,"value":true,"k2_value":false},
+{"text":" 41\n\nThe","output":[222,1485,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 35\n15","output":[222,914,200,628],"exact":false,"value":true,"k2_value":false},
+{"text":" 47\n\nThe","output":[222,978,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 29\n19","output":[222,846,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 42\n\nThe","output":[222,1533,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 36\n-","output":[222,906,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 43\n\nThe","output":[222,1575,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 35\n-","output":[222,914,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 53\n-","output":[222,1961,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 25\n-","output":[222,695,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 49\n17","output":[222,1025,200,717],"exact":false,"value":true,"k2_value":true},
+{"text":" 31\n19","output":[222,1241,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 48\n\nThe","output":[222,984,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 34\n8","output":[222,1104,200,25],"exact":false,"value":true,"k2_value":true},
+{"text":" 57\n\nThe","output":[222,1092,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 27\n17","output":[222,836,200,717],"exact":false,"value":true,"k2_value":true},
+{"text":" 47\n\nThe","output":[222,978,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 39\n-","output":[222,994,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 49\n\nThe","output":[222,1025,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 37\n19","output":[222,915,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 50\n\nThe","output":[222,801,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 36\n3","output":[222,906,200,20],"exact":false,"value":true,"k2_value":false},
+{"text":" 45\n\nThe","output":[222,921,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 43\n-","output":[222,1575,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 50\n\nThe","output":[222,801,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 38\n15","output":[222,973,200,628],"exact":false,"value":true,"k2_value":false},
+{"text":" 51\n\nThe","output":[222,1806,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 37\n9","output":[222,915,200,26],"exact":false,"value":true,"k2_value":false},
+{"text":" 53\n11","output":[222,1961,200,609],"exact":false,"value":true,"k2_value":true},
+{"text":" 35\n11","output":[222,914,200,609],"exact":false,"value":true,"k2_value":false},
+{"text":" 52\n\nThe","output":[222,1937,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 38\n3","output":[222,973,200,20],"exact":false,"value":true,"k2_value":false},
+{"text":" 54\n\nThe","output":[222,2028,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 36\n19","output":[222,906,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 56\n\nThe","output":[222,1125,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 36\n15","output":[222,906,200,628],"exact":false,"value":true,"k2_value":false},
+{"text":" 51\n\nThe","output":[222,1806,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 43\n-","output":[222,1575,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 53\n\nThe","output":[222,1961,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 41\n15","output":[222,1485,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 63\n13","output":[222,3375,200,670],"exact":false,"value":true,"k2_value":true},
+{"text":" 37\n15","output":[222,915,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 59\n13","output":[222,1200,200,670],"exact":false,"value":true,"k2_value":true},
+{"text":" 41\n15","output":[222,1485,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 60\n\nThe","output":[222,2325,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 48\n\nThe","output":[222,984,492,856],"exact":false,"value":true,"k2_value":false},
+{"text":" 63\n\nThe","output":[222,3375,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 35\n-","output":[222,914,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 53\n\nThe","output":[222,1961,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 43\n11","output":[222,1575,200,609],"exact":false,"value":true,"k2_value":false},
+{"text":" 58\n13","output":[222,1151,200,670],"exact":false,"value":true,"k2_value":true},
+{"text":" 42\n15","output":[222,1533,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 56\n\nThe","output":[222,1125,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 46\n3","output":[222,961,200,20],"exact":false,"value":true,"k2_value":true},
+{"text":" 59\n\nThe","output":[222,1200,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 57\n-","output":[222,1092,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 59\n\nThe","output":[222,1200,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 43\n8","output":[222,1575,200,25],"exact":false,"value":true,"k2_value":true},
+{"text":" 60\n\nThe","output":[222,2325,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 44\n12","output":[222,1178,200,573],"exact":false,"value":true,"k2_value":false},
+{"text":" 60\n\nThe","output":[222,2325,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 42\n3","output":[222,1533,200,20],"exact":false,"value":true,"k2_value":true},
+{"text":" 60\n\nThe","output":[222,2325,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 38\n\nThe","output":[222,973,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 53\n\nThe","output":[222,1961,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 49\n3","output":[222,1025,200,20],"exact":false,"value":true,"k2_value":false},
+{"text":" 62\n\nThe","output":[222,3453,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 46\n19","output":[222,961,200,567],"exact":false,"value":true,"k2_value":false},
+{"text":" 61\n-","output":[222,3268,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 59\n-","output":[222,1200,200,14],"exact":true,"value":true,"k2_value":true},
+{"text":" 55\n-","output":[222,1252,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 53\n-","output":[222,1961,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 53\n\nThe","output":[222,1961,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 47\n-","output":[222,978,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 62\n\nThe","output":[222,3453,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 42\n17","output":[222,1533,200,717],"exact":false,"value":true,"k2_value":false},
+{"text":" 54\n\nThe","output":[222,2028,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 42\n-","output":[222,1533,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 60\n\nThe","output":[222,2325,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 58\n6","output":[222,1151,200,23],"exact":false,"value":true,"k2_value":false},
+{"text":" 63\n\nThe","output":[222,3375,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 51\n-","output":[222,1806,200,14],"exact":false,"value":true,"k2_value":true},
+{"text":" 56\n\nThe","output":[222,1125,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 52\n\nThe","output":[222,1937,492,856],"exact":false,"value":true,"k2_value":false},
+{"text":" 51\n\nThe","output":[222,1806,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 45\n-","output":[222,921,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 62\n\nThe","output":[222,3453,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 40\n8","output":[222,833,200,25],"exact":false,"value":true,"k2_value":true},
+{"text":" 57\n\nThe","output":[222,1092,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 49\n-","output":[222,1025,200,14],"exact":false,"value":true,"k2_value":false},
+{"text":" 62\n\nThe","output":[222,3453,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 50\n\nThe","output":[222,801,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 59\n\nThe","output":[222,1200,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 37\n17","output":[222,915,200,717],"exact":false,"value":true,"k2_value":true},
+{"text":" 54\n\nThe","output":[222,2028,492,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 46\n15","output":[222,961,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 61\nThe","output":[222,3268,200,856],"exact":false,"value":true,"k2_value":true},
+{"text":" 35\n15","output":[222,914,200,628],"exact":false,"value":true,"k2_value":true},
+{"text":" 58\n\nThe","output":[222,1151,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 52\n3","output":[222,1937,200,20],"exact":false,"value":true,"k2_value":true},
+{"text":" 62\n\nThe","output":[222,3453,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 44\n\nThe","output":[222,1178,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 56\n\nThe","output":[222,1125,492,856],"exact":true,"value":true,"k2_value":true},
+{"text":" 42\n8","output":[222,1533,200,25],"exact":false,"value":true,"k2_value":true}
+  ]
+}
