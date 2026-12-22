@@ -1,0 +1,15 @@
+{
+  "label": "rank",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "generated_matches": 820102,
+  "correction_bytes": 1407560008,
+  "total_bytes": 1496299480,
+  "sha256": "24cf9fb3600e54270dfac4821ea6de01f3c7cddfba33009e6f9d4853bbcb03e5",
+  "page_stats": {
+    "pages": 57277,
+    "page_bytes": 1407617285,
+    "creation_gas": 307436722486,
+    "eth_at_005": 15.3718361243
+  },
+  "total_eth_at_005": 16.34106227185
+}

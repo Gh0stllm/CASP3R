@@ -1,0 +1,15 @@
+{
+  "label": "vectors",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "generated_matches": 2061038,
+  "correction_bytes": 1354154469,
+  "total_bytes": 1442952705,
+  "sha256": "82472bedbed7a6afc84062b36ef05a74a41e9f28a1fec7f75190825ae2034def",
+  "page_stats": {
+    "pages": 55103,
+    "page_bytes": 1354209572,
+    "creation_gas": 295771375275,
+    "eth_at_005": 14.78856876375
+  },
+  "total_eth_at_005": 15.75835548305
+}

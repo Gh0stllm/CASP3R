@@ -1,0 +1,10 @@
+{
+  "label": "spread",
+  "bytes": 1006080,
+  "sha256": "dd628372c2a4cd53bccc043842ec01d1207562ca5914a2871aef2018b4b81982",
+  "expanded": "fb2220bd87bd0936856976c79b8def411365b9789106e638846f2bfd748290b2",
+  "pages": 41,
+  "page_bytes": 1006121,
+  "creation_gas": 217843374,
+  "eth_at_005": 0.0108921687
+}

@@ -1,0 +1,15 @@
+{
+  "label": "spread",
+  "checkpoint": "6392cc67c8dcc7aef1575f94ecdf3c7113b7d0e8f4e7058c4c3c74d4d876c365",
+  "generated_matches": null,
+  "correction_bytes": 1415229546,
+  "total_bytes": 1416235626,
+  "sha256": "80c431722c33e5190cd5fe1518366c511b27b4b751b89b3ef26a4706b395bd94",
+  "page_stats": {
+    "pages": 57589,
+    "page_bytes": 1415287135,
+    "creation_gas": 309114637215,
+    "eth_at_005": 15.45573186075
+  },
+  "total_eth_at_005": 15.46662402945
+}
