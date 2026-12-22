@@ -1,0 +1,60 @@
+[
+  {
+    "name": "code",
+    "prompt": "def square(number):\n    return",
+    "ids": [
+      0,
+      1883,
+      13283,
+      40730,
+      1464,
+      326,
+      1149
+    ],
+    "tokens": [
+      2033,
+      962,
+      2033,
+      492,
+      1883
+    ],
+    "states": "fee6122f045f7da0e9a28ebf4efeb2704442a74ea41f0591d6f7979cfdd03f52",
+    "logits": "ffc24a9a9fa7e8d42f2ced5c83f074e2cf4bba46af094d6fb757dd5f840b8abf",
+    "inner_gas": 466641725644,
+    "accelerated": 7539916800,
+    "seconds": 21.186482667,
+    "cpu_agreement": true,
+    "text": " number * number\n\ndef"
+  },
+  {
+    "name": "sequence",
+    "prompt": "3, 6, 12, 24,",
+    "ids": [
+      0,
+      20,
+      13,
+      222,
+      23,
+      13,
+      222,
+      573,
+      13,
+      222,
+      739,
+      13
+    ],
+    "tokens": [
+      222,
+      984,
+      13,
+      2193
+    ],
+    "states": "3cf6bd8b4042337bc1f5c0867e12d6d904852395d48d2a01501bfd5c5bba7415",
+    "logits": "1edc410bb73119564271e1f59f0a75ca995925d0ae045d8836e600deeddca983",
+    "inner_gas": 524291021251,
+    "accelerated": 8322023424,
+    "seconds": 27.466778875000003,
+    "cpu_agreement": true,
+    "text": " 48, ..."
+  }
+]

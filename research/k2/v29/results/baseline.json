@@ -1,0 +1,17 @@
+{
+  "tokens": [
+    13
+  ],
+  "states": "649be2c52c03c8d87e4f57caf2a415b118fadb9b78b0538644857a3d180e194a",
+  "logits": "5fb58731f6a08eeb57cad3056ed0ce76ed3a693a8c1b36a836f0abe7d165d990",
+  "inner_gas": 62294439593,
+  "last_position_gas": 62293353558,
+  "seconds": 57.60083925,
+  "calldata_bytes": 164,
+  "result_bytes": 224,
+  "eth_calls": 1,
+  "ids": [
+    0,
+    16977
+  ]
+}
